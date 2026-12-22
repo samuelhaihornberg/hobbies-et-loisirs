@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="fr" dir="ltr">
+<html lang="fr" dir="tltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hobbies & Loisirs - ESO & Gaming</title>
+  <title>Hobbies & Loisirs - ESO Guide Interactif</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,361 +14,195 @@
     <div class="logo">Hobbies & Loisirs</div>
     <nav class="main-nav">
       <ul>
-        <li><a href="#architecture" class="active">Architecture</a></li>
-        <li><a href="#eso">The Elder Scrolls Online</a></li>
-        <li><a href="#simulateur">Simulateur</a></li>
-        <li><a href="#checklist">Checklist</a></li>
-      </ul>
+        <li><a href="#accueil" class="active">Accueil</a></li>
+        <li><a href="#personnages">Personnages</a></li>
+        <li><a href="#encyclopedie">Encyclopédie</a></li>
+        <li><a href="#economie">Économie</a></li>
+        <li><a href="#forum">Forum & Blog</a></li>
+      </nav>
     </nav>
   </header>
 
   <main class="hud-container">
-    <!-- Section Architecture Loisirs -->
-    <section id="architecture" class="card-panel">
-      <h2>Architecture Loisirs &amp; Hobbies</h2>
-      <p class="subtle">Espace de suivi pour vos activités de loisirs.</p>
-      <div class="badge important">⚠️ Création de jeux vidéo excluse — reste dans les projets pros</div>
-      <ul class="list-features">
-        <li>Suivi de personnages de jeux</li>
-        <li>Gestion de compétences et sets</li>
-        <li>Simulateur de spécialisations</li>
-        <li>Filtrage de quêtes</li>
-      </ul>
-    </section>
-
-    <!-- Section ESO The Elder Scrolls Online -->
-    <section id="eso" class="card-panel">
-      <h2>The Elder Scrolls Online</h2>
-      <p class="subtle">Gestion de personnages ESO — Socle commun : Pêche & poissons, Cuisine, Alchimie</p>
-
-      <!-- Fiches RP éditables -->
-      <div class="rp-section">
-        <h3>Fiches RP & Identités Éditables</h3>
-
-        <!-- Saï usalem (Argonien, Sorcier) -->
-        <div class="rp-card">
-          <h4>Saï usalem <small>(Argonien, Sorcier, niv. 1-50)</small></h4>
-          <div class="rp-fields">
-            <div class="field">
-              <label>Spécialité</label>
-              <span>Tout apprendre sur la magie et l'histoire de Tamriel</span>
-            </div>
-            <div class="field">
-              <label>Centre d'intérêt</label>
-              <span>Lieux magnifiques, style Wonderland, exploration profonde, vestiges mystérieux</span>
-            </div>
-            <div class="field">
-              <label>Recherche magique</label>
-              <span>Zudela dsns tout The Elder Scrolls Online, étude complète de chaque école, statistique mage</span>
-            </div>
-          </div>
-          <button class="btn-edit">Modifier</button>
+    <!-- Section Accueil -->
+    <section id="accueil" class="card-panel">
+      <h2>Bienvenue sur le Guide ESO Interactif</h2>
+      <p class="subtle">Guide RPG complet du niveau 1 à 50 pour vos trois personnages</p>
+      <div class "intro-blocs">
+        <div class="intro-bloc">
+          <h3>Saï Usalem</h3>
+          <p>Argonian | Sorcier | Apprenti</p>
+          <p>Exploration, magie ancestrale, histoire de Tamriel</p>
         </div>
-
-        <!-- Saïvage samintox (Khajiit, Lame noire) - Mode fufu + trésors cachés + mobs ciblés -->
-        <div class="rp-card">
-          <h4>Saïvage samintox <small>(Khajiit, Lame noire)</small></h4>
-          <div class="rp-fields">
-            <div class="field">
-              <label>Style</label>
-              <span>Chasseur de trésors chers/collectionnables</span>
-            </div>
-            <div class="field">
-              <label>Banque de collection</label>
-              <span>Objets uniques, éclats célestes, coffres mondiaux</span>
-            </div>
-            <div class="field">
-              <label>Donjons ciblés</label>
-              <span>Boss ciblés sans gros packs, fufu</span>
-            </div>
-          </div>
-          <button class="btn-edit">Modifier</button>
+        <div class="intro-bloc">
+          <h3>Saïvage Samintox</h3>
+          <p>Khajiit | Lame noire | Vétéran/Vestige</p>
+          <p>Mode fufu, chasseur de trésors, monstres épiques</p>
         </div>
-
-        <!-- Usalem leherault (Nordique, Dragon Chevalier) -->
-        <div class="rp-card">
-          <h4>Usalem leherault <small>(Nordique, Dragon Chevalier, niveau 1-50)</small></h4>
-          <div class="rp-fields">
-            <div class="field">
-              <label>Style</label>
-              <span>Épreuves de force vétérans, combat pur avec Dragon Chevalier, boost stats continu, trésors vétérans sélectionnés</span>
-            </div>
-            <div class="field">
-              <label>Rôle Dragon Knight</label>
-              <span>Tanque/DPS hybride, equipement 2H+légère, force pure, donjons vétérans, amélioration stats puissantes</span>
-            </div>
-            <div class="field">
-              <label>Veteran & Trésors</label>
-              <span>Épreuves de force vétérans, meilleurs trésors du jeu, boost stats significatifs, progression Dragon Knight</span>
-            </div>
-          </div>
-          <button class="btn-edit">Modifier</button>
+        <div class="intro-bloc">
+          <h3>Usalem leherault</h3>
+          <p>Nordique | Dragon Chevalier | Vétéran/Vestige</p>
+          <p>Épreuves de force, boss, donjons, forge</p>
         </div>
-      </div>
-
-      <!-- Groupe de quêtes ESO filtres -->
-      <div class="quests-section">
-        <h3>Groupe de quêtes ESO</h3>
-        <div class="filters">
-          <select class="filter-char">
-            <option value="all">Tous les personnages</option>
-            <option value="saï-usalem">Saï usalem</option>
-            <option value="saïvage-samintox">Saïvage samintox</option>
-            <option value="Usalem leherault">Usalem leherault</option>
-          </select>
-          <select class="filter-status">
-            <option value="all">Tous statuts</option>
-            <option value="a-faire">À faire</option>
-            <option value="en-cours">En cours</option>
-            <option value="fait">Fait</option>
-          </select>
-        </div>
-        <ul class="quests-list">
-          <li class="quest-item" data-char="Saï usalem" data-status="a-faire">
-            <span class="quest-name">Recherche de trésor magique</span>
-            <span class="quest-char">Saï usalem</span>
-            <span class="quest-status">À faire</span>
-          </li>
-          <li class="quest-item" data-char="saïveg-samantox" data-status="en-cours">
-            <span class="quest-name">Localiser éclats célestes</span>
-            <span class="quest-char">Saïvage samintox</span>
-            <span class="quest-status">En cours</span>
-          </li>
-          <li class="quest-item" data-char="Usalem leherault" data-status="fait">
-            <span class="quest-name">Maîtrise arène vétéran</span>
-            <span class="quest-char">Usalem leherault</span>
-            <span class="quest-status">Fait</span>
-          </li>
-          <li class="quest-item" data-char="Saï usalem" data-status="a-faire">
-            <span class="quest-name">Glyphes d'enchantement</span>
-            <span class="quest-char">Saï usalem</span>
-            <span class="quest-status">À faire</span>
-          </li>
-        </ul>
-      </div>
-
-      <!-- Fonctions & améliorations + checklist -->
-      <div class="improvements-section">
-        <h3>Fonctions &amp; Améliorations par personnage</h3>
-        <p>Progression : <span id="progression-compteur">0/12</span> <button class="btn-reset">Réinitialiser</button></p>
-        <ul class="checklist">
-          <li>
-            <input type="checkbox" class="check-item" data-task="peche">
-            <span>Maîtrise pêche & poissons</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="cuisine">
-            <span>Expertise cuisine</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="alchimie">
-            <span>Maîtrise alchimie</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="sets">
-            <span>Optimisation sets armes</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="quêtes">
-            <span>Completion groupe quêtes</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="spécialisation">
-            <span>Simulateur de specs complété</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="rp">
-            <span>Fiche RP actualisée</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="compte">
-            <span>Compte de progression à jour</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="influence">
-            <span>Suivi influence guildes</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="équipement">
-            <span>Gestion équipement complet</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="raids">
-            <span>Préparation raids/vétérans</span>
-          </li>
-          <li>
-            <input type="checkbox" class="check-item" data-task="socio">
-            <span>Activités sociales guildes</span>
-          </li>
-        </ul>
       </div>
     </section>
 
-    <!-- Section Simulateur de spé complet -->
-    <section id="simulateur" class="card-panel">
-      <h2>Simulateur de spé complet</h2>
-      <p class="subtle">Sélecteur de personnage et presets de builds ESO</p>
+    <!-- Section Personnages -->
+    <section id="personnages" class="card-panel">
+      <h2>Guides de Progression par Personnage</h2>
+      
+      <!-- Saï usalem -->
+      <div class="personnage-card" data-personnage="saï-usalem">
+        <h3>Saï Usalem <small>(Argonian, Sorcier, Apprenti)</small></small></h3>
+        <div class "progression-stats">
+          <div class="stat">
+            <span class="valeur">1-50</span>
+            <span class="libelle">Niveaux</span>
+          </div>
+          <div class="stat">
+            <span class="valeur">10 chapitres</span>
+            <span class="libelle">Progression</span>
+          </div>
+          <div class="stat">
+            <span class="valeur">Apprenti</span>
+            <span class="libelle">Difficulté</span>
+          </div>
+        </div>
+        <div class="description-card">
+          <p>Exploration, aventures, magie ancestrale, histoire de Tamriel, quêtes principales et secondaires, découverte des civilisations, ruines et mystères magiques.</p>
+        </div>
+        <button class="btn-view" data-charge="saï-usalem">Voir la progression détaillée</button>
+      </div>
+      
+      <!-- Saïvage samintox -->
+      <div class="personnage-card" data-personnage="saïvage-samintox">
+        <h3>Saïvage Samintox <small>(Khajiit, Lame noire, Vétéran/Vestige)</small></h3>
+        <div class="progression-stats">
+          <div class="stat">
+            <span class="valeur">1-50</span>
+            <span class="libelle">Niveaux</span>
+          </div>
+          <div class="stat">
+            <span class="valeur">10 chapitres</span>
+            <span class="libelle">Progression</span>
+          </div>
+          <div class="stat">
+            <span class="valeur">Vétéran/Vestige</span>
+            <span class="libelle">Difficulté</span>
+          </div>
+        </div>
+        <div class="description-card">
+          <p>Mode fufu : chasse au trésor épique, donjons direct vers trésors cachés, mobs ciblés, bestioles à chasser, but: collectionner l'épic même s'il kill ce qu'il a kill avec son chevalier dragon en épreuve de force.</p>
+        </div>
+        <button class="btn-view" data-charge="saïvage-samintox">Voir la progression détaillée</button>
+      </div>
+      
+      <!-- Usalem leherault -->
+      <div class="personnage-card" data-personnage="usalem-leherault">
+        <h3>Usalem leherault <small>(Nordique, Dragon Chevalier, Vétéran/Vestige)</small></h3>
+        <div class="progression-stats">
+          <div class="stat">
+            <span class="valeur">1-50</span>
+            <span class="libelle">Niveaux</span>
+          </div>
+          <div class="stat">
+            <span class="valeur">10 chapitres</span>
+            <span class="libelle">Progression</span>
+          </div>
+          <div class="stat">
+            <span class="valeur">Vétéran/Vestige</span>
+            <span class="libelle">Difficulté</span>
+          </div>
+        </div>
+        <div class="description-card">
+          <p>Épreuves de force vétérans, combat rapproché, boss, donjons, forge, équipement lourd et maîtrise des armes. Guerrier DPS résistant, combat rapproché.</p>
+        </div>
+        <button class="btn-view" data-charge="usalem-leherault">Voir la progression détaillée</button>
+      </div>
+    </section>
 
-      <div class="preset-selector">
-        <label for="perso-select">Personnage :</label>
-        <select id="perso-select">
-          <option value="Saï usalem">Saï usalem (Argonien, Sorcier)</option>
-          <option value="saïveg-samantox">Saïvage samintox (Khajiit, Lame noire) - Mode fufu + trésors cachés + mobs ciblés</option>
-          <option value="usalem-leherault">Usalem leherault (Nordique, Dragon Chevalier)</option>
+    <!-- Section Encyclopédie -->
+    <section id="encyclopedie" class="card-panel">
+      <h2>Encyclopédie ESO</h2>
+      <div class="encyclopedia-filtres">
+        <select id="encyclopedia-filter">
+          <option value="tout">Tout afficher</option>
+          <option value="combat">Combat</option>
+          <option value="exploration">Exploration</option>
+          <option value="mounts">Montures</option>
+          <option value="companions">Companions</option>
+          <option value="guildes">Guildes</option>
+          <option value="pve">PvE</option>
+          <option value="pvp">PvP</option>
+          <option value="antiquites">Antiquités</option>
+          <option value="peche">Pêche</option>
+          <option value="crochetage">Crochetage</option>
+          <option value="tresors">Trésors</option>
+          <option value="housing">Housing</option>
+          <option value="collections">Collections</option>
+          <option value="succes">Succès</option>
+          <option value="pierre_mundus">Pierres de Mundus</option>
+          <option value="enchantements">Enchantements</option>
+          <option value="nourriture">Nourriture</option>
+          <option value="competences">Compétences</option>
+          <option value="points_champion">Points Champion</option>
         </select>
       </div>
-
-      <!-- Set d'armes principal -->
-      <div class="weapon-set main-set">
-        <h4>Set d'armes principal</h4>
-        <div class="set-slots">
-          <div class="slot">
-            <label>Barre principale <small>(5 compétences + Ultime)</small></label>
-            <div class="skill-slot">
-              <input type="checkbox" class="skill-check" data-slot="main-1" disabled>
-              <span>Compétence 1</span>
-            </div>
-            <div class="skill-slot">
-              <input type="checkbox" class="skill-check" data-slot="main-2" disabled>
-              <span>Compétence 2</span>
-            </div>
-            <div class="skill-slot">
-              <input type="checkbox" class="skill-check" data-slot="main-3" disabled>
-              <span>Compétence 3</span>
-            </div>
-            <div class="skill-slot">
-              <input type="checkbox" class="skill-check" data-slot="main-4" disabled>
-              <span>Compétence 4</span>
-            </div>
-            <div class="skill-slot ult-slot">
-              <input type="checkbox" class="skill-check" data-slot="main-ult" disabled>
-              <span>Ultime</span>
-            </div>
-          </div>
-          <div class="slot">
-            <label>Barre secondaire <small>(5 compétences + Ultime)</small></label>
-            <div class="skill-slot">
-              <input type="checkbox" class="skill-check" data-slot="sec-1" disabled>
-              <span>Compétence 1</span>
-            </div>
-            <div class="skill-slot">
-              <input type="checkbox" class="skill-check" data-slot="sec-2" disabled>
-              <span>Compétence 2</span>
-            </div>
-            <div class="skill-slot">
-              <input type="checkbox" class="skill-check" data-slot="sec-3" disabled>
-              <span>Compétence 3</span>
-            </div>
-            <div class="skill-slot">
-              <input type="checkbox" class="skill-check" data-slot="sec-4" disabled>
-              <span>Compétence 4</span>
-            </div>
-            <div class="skill-slot ult-slot">
-              <input type="checkbox" class="skill-check" data-slot="sec-ult" disabled>
-              <span>Ultime</span>
-            </div>
-          </div>
-        </div>
+      <div id="encyclopedia-content">
+        <!-- Contenu chargé par JS -->
       </div>
+    </section>
 
-      <!-- Mapping manette -->
-      <div class="controller-mapping">
-        <h3>Mapping manette interactif</h3>
-        <p>Règles strictes d'exécution :</p>
-        <ul class="mapping-rules">
-          <li><span class="rule-tag">Gauche / Droite :</span> exécution la plus rapide (priorité burst/réflexe)</li>
-          <li><span class="rule-tag">Haut / Bas :</span> exécution légèrement plus lente</li>
-          <li><span class="rule-tag">LR :</span> rapide si bien maîtrisé <small>(ignorer L1/L2/R1/R2 sauf 2 slots max en L1 et R1, marqués inconfortables)</small></li>
-          <li><span class="rule-tag">B / X :</span> utilisables <small>(pas de bouton A)</small></li>
-          <li><span class="rule-tag">Y :</span> survie <small>(heal, blocage, défense, rapidité)</small></li>
-          <li><span class="rule-tag">R2 :</span> attaque basique légère/lourde <small>(gestion/vigueur & magie)</small></li>
-          <li><span class="rule-tag">Flèche haut (maintenir) :</span> raccourcis objets/potions par défaut <small>(verrouillé/inchangé)</small></li>
-          <li><span class="rule-tag">Flèche gauche :</span> changement de set d'armes <small>(verrouillé/inchangé)</small></li>
-        </ul>
-        <div class="controller-diagram">
-          <div class="btn-controller btn-l"></div>
-          <div class="btn-controller btn-r"></div>
-          <div class="btn-controller btn-u"></div>
-          <div class="btn-controller btn-d"></div>
-          <div class="btn-controller btn-lr"></div>
-          <div class="btn-controller btn-b"></div>
-          <div class="btn-controller btn-x"></div>
-          <div class="btn-controller btn-y"></div>
-          <div class="btn-controller btn-r2"></div>
-        </div>
+    <!-- Section Économie -->
+    <section id="economie" class="card-panel">
+      <h2>Encyclopédie Économique ESO</h2>
+      <div class "economy-filtres">
+        <select id="economy-filter">
+          <option value="tout">Tout afficher</option>
+          <option value="quest-rewards">Récompenses de quêtes</option>
+          <option value="items">Objets et raretés</option>
+          <option value="craft">Rentabilité des crafts</option>
+          <option value="farm">Meilleurs circuits de farm</option>
+          <option value="systemes">Système de vente</option>
+          <option value="prix-estimes">Prix estimés</option>
+          <option value="restrictions">Restrictions de vente</option>
+        </select>
+      </div>
+      <div id="economie-content">
+        <!-- Contenu chargé par JS -->
+      </div>
+    </section>
+
+    <!-- Section Forum & Blog -->
+    <section id="forum" class="card-panel">
+      <h2>Forum & Blog ESO</h2>
+      <div class="forum-filtres">
+        <select id="forum-filter">
+          <option value="tout">Tous les sujets</option>
+          <option value="tutoriel">Tutoriels</option>
+          <option value="astuces">Astuces</option>
+          <option value="guide">Guides</option>
+          <option value="news">Nouvelles</option>
+          <option value="progression">Progression</option>
+        </select>
+      </div>
+      <div id="forum-content">
+        <!-- Contenu chargé par JS -->
+      </div>
+      <div class "forum-actions">
+        <button class="btn-new-post">Nouvel article</button>
+        <button class="btn-import">Importer sauvegarde</button>
+        <button class="btn-export">Exporter sauvegarde</button>
       </div>
     </section>
   </main>
 
-  <!-- Section Collection ESO -->
-<section id="collection-system" class="card-panel">
-  <h2>Ma Collection ESO</h2>
-  
-  <!-- Résumé par personnage -->
-  <div class="collection-summary">
-    <div class="char-summary" data-persona="Saï usalem">
-      <h4>Saï usalem</h4>
-      <p>Gardés : <span class="kept-count">0</span></p>
-      <p>Vendus : <span class="sold-count">0</span></p>
-      <p>Utilisés : <span class="used-count">0</span></p>
-      <p>Total XP : <span class="xp-total">0</span></p>
-    </div>
-    
-    <div class="char-summary" data-persona="Saïvage samintox">
-      <h4>Saïvage samintox</h4>
-      <p>Gardés : <span class="kept-count">0</span></p>
-      <p>Vendus : <span class="sold-count">0</span></p>
-      <p>Utilisés : <span class="used-count">0</span></p>
-      <p>Total XP : <span class="xp-total">0</span></p>
-    </div>
-    
-    <div class="char-summary" data-persona="Usalem leherault">
-      <h4>Usalem leherault</h4>
-      <p>Gardés : <span class="kept-count">0</span></p>
-      <p>Vendus : <span class="sold-count">0</span></p>
-      <p>Utilisés : <span class="used-count">0</span></p>
-      <p>Total XP : <span class="xp-total">0</span></p>
-    </div>
-  </div>
-  
-  <!-- Onglets de catégorie -->
-  <div class="collection-tabs">
-    <button class="tab active" data-category="weapons">Armes</button>
-    <button class="tab" data-category="armor">Armures</button>
-    <button class="tab" data-category="materials">Matériaux</button>
-    <button class="tab" data-category="mounts">Montures</button>
-  </div>
-  
-  <!-- Liste par catégorie -->
-  <div class="collection-lists">
-    <div class="collection-list" data-category="weapons">
-      <h3>Armes <span class="collection-progress">0/50</span></h3>
-      <ul class="collection-items">
-        <!-- Items générés par JS -->
-      </ul>
-    </div>
-    
-    <div class="collection-list" data-category="armor">
-      <h3>Armures <span class="collection-progress">0/40</span></h3>
-      <ul class="collection-items"></ul>
-    </div>
-    
-    <div class="collection-list" data-category="materials">
-      <h3>Matériaux <span class="collection-progress">0/100</span></h3>
-      <ul class="collection-items"></ul>
-    </div>
-    
-    <div class="collection-list" data-category="mounts">
-      <h3>Montures <span class="collection-progress">0/50</span></h3>
-      <ul class="collection-items"></ul>
-    </div>
-  </div>
-</section>
-<footer class="hud-footer">
-    <p>Hobbies & Loisirs — Suivi ESO & Gaming Personnel</p>
-    <p>Données sauvegardées dans localStorage</p>
+  <footer class="hud-footer">
+    <p>Hobbies & Loisirs - Guide ESO Interactif</p>
+    <p>Données sauvegardées dans localStorage | Export/JSON compatible</p>
   </footer>
 
   <script src="script.js"></script>
+  <script src="data.js"></script>
 </body>
 </html>

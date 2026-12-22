@@ -177,97 +177,114 @@ section {
   left: 0;
 }
 
-/* RP Section */
-.rp-section {
-  margin-bottom: 2rem;
+/* Accueil intro-blocs */
+.intro-blocs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
 }
 
-.rp-section h3 {
-  color: var(--accent-amber);
-  font-size: 1.1rem;
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border-base);
+.intro-bloc {
+  background: var(--bg-hover);
+  padding: 1rem;
+  border-radius: var(--radius);
+  text-align: center;
 }
 
-.rp-card {
+.intro-bloc h3 {
+  color: var(--accent-cyan);
+  margin-bottom: 0.5rem;
+}
+
+.intro-bloc p {
+  color: var(--fg-muted);
+  font-size: 0.9rem;
+}
+
+/* Personnage cards */
+.personnage-card {
   background: var(--bg-hover);
   border: 1px solid var(--border-base);
   border-radius: var(--radius);
-  padding: 1rem;
-  margin-bottom: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
   transition: var(--transition);
 }
 
-.rp-card:hover {
-  border-color: var(--accent-amber);
+.personnage-card:hover {
+  border-color: var(--accent-cyan);
 }
 
-.rp-card h4 {
-  font-size: 0.9rem;
-  margin: 0 0 0.5rem 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
+.personnage-card h3 {
+  color: var(--accent-cyan);
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
 }
 
-.rp-card h4 small {
+.personnage-card small {
+  color: var(--fg-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.personnage-card .progression-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.personnage-card .stat {
+  background: var(--bg-dark);
+  padding: 0.5rem;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.personnage-card .stat .valeur {
+  color: var(--accent-cyan);
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.personnage-card .stat .libelle {
   color: var(--fg-muted);
   font-size: 0.7rem;
   text-transform: uppercase;
 }
 
-.rp-fields {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.5rem 1rem;
-  margin-bottom: 0.5rem;
-}
-
-.rp-fields .field {
-  font-size: 0.75rem;
-}
-
-.rp-fields .field label {
-  display: block;
-  margin-bottom: 0.2rem;
-  color: var(--fg-muted);
-  font-size: 0.65rem;
-  text-transform: uppercase;
-}
-
-.rp-fields .field span {
+.personnage-card .description-card {
   color: var(--fg-primary);
+  font-size: 0.85rem;
+  line-height: 1.4;
 }
 
-/* Buttons */
-.btn-edit, .btn-reset, .btn-main-nav {
-  background: none;
-  border: 1px solid var(--fg-muted);
-  color: var(--fg-primary);
-  padding: 0.5rem 1rem;
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+.personnage-card .btn-view {
+  width: 100%;
+  padding: 0.5rem;
+  background: var(--accent-cyan);
+  color: var(--bg-dark);
+  border: none;
   cursor: pointer;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
   border-radius: 4px;
-  transition: var(--transition);
 }
 
-.btn-edit:hover, .btn-reset:hover, .btn-main-nav:hover {
-  border-color: var(--accent-cyan);
-  color: var(--accent-cyan);
+.personnage-card .btn-view:hover {
+  background: var(--accent-amber);
 }
 
-/* Filters */
-.filters {
-  display: flex;
-  gap: 1rem;
+/* Encyclopédie */
+.encyclopedia-filtres {
   margin-bottom: 1rem;
-  flex-wrap: wrap;
 }
 
-.filters select {
+.encyclopedia-filtres select {
   background: var(--bg-hover);
   border: 1px solid var(--border-base);
   color: var(--fg-primary);
@@ -277,13 +294,18 @@ section {
   cursor: pointer;
 }
 
-.filters select:focus {
-  outline: none;
-  border-color: var(--accent-cyan);
-  box-shadow: 0 0 5px rgba(0, 212, 255, 0.3);
+.encyclopedia-section {
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-base);
 }
 
-/* Quests list */
+.encyclopedia-section h3 {
+  color: var(--accent-cyan);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
 .quests-list {
   list-style: none;
   padding: 0;
@@ -307,62 +329,12 @@ section {
   color: var(--fg-primary);
 }
 
-.quests-list .quest-char {
-  color: var(--accent-amber);
-  font-size: 0.7rem;
-  text-transform: uppercase;
+/* Économie */
+.economy-filtres {
+  margin-bottom: 1rem;
 }
 
-.quests-list .quest-status {
-  color: var(--accent-magenta);
-  font-weight: bold;
-  font-size: 0.7rem;
-}
-
-/* Checklist */
-.checklist {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.checklist li {
-  display: flex;
-  align-items: center;
-  padding: 0.5rem 0;
-  font-size: 0.8rem;
-  border-bottom: 1px solid var(--border-base);
-}
-
-.checklist li:last-child {
-  border-bottom: none;
-}
-
-.check-item {
-  accent-color: var(--accent-cyan);
-  margin-right: 0.5rem;
-  width: 18px;
-  height: 18px;
-}
-
-.checklist .task-name {
-  color: var(--fg-primary);
-  flex: 1;
-}
-
-.checklist .task-name:hover {
-  color: var(--accent-cyan);
-}
-
-/* Simulation section */
-.preset-selector {
-  margin-bottom: 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--border-base);
-}
-
-#perso-select {
-  width: 100%;
+.economy-filtres select {
   background: var(--bg-hover);
   border: 1px solid var(--border-base);
   color: var(--fg-primary);
@@ -372,126 +344,130 @@ section {
   cursor: pointer;
 }
 
-/* Weapon sets */
-.main-set h4 {
-  color: var(--accent-amber);
-  font-size: 0.9rem;
+.economy-section {
   margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-base);
 }
 
-.set-slots {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-}
-
-.skill-slot {
-  background: var(--bg-hover);
-  border: 1px solid var(--border-base);
-  border-radius: 4px;
-  padding: 0.75rem;
-  position: relative;
-}
-
-.skill-slot input {
-  width: 100%;
-  height: 1.2rem;
-  opacity: 0;
-  cursor: pointer;
-}
-
-.skill-slot span {
-  color: var(--fg-muted);
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  display: block;
-  margin-top: 0.2rem;
-}
-
-.skill-slot:hover span {
+.economy-section h3 {
   color: var(--accent-cyan);
-}
-
-/* Controller mapping */
-.controller-mapping {
-  margin-top: 2rem;
-}
-
-.controller-mapping h3 {
-  color: var(--accent-amber);
-  font-size: 1rem;
-  margin-bottom 1.5rem;
-}
-
-.controller-mapping p {
-  color: var(--fg-muted);
-  margin-bottom: 1rem;
-  font-size: 0.75rem;
-}
-
-.mapping-rules {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 1.5rem 0;
-  font-size: 0.75rem;
-}
-
-.mapping-rules li {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+  font-size: 1.1rem;
   margin-bottom: 0.5rem;
 }
 
-.mapping-rules li .rule-tag {
-  color: var(--accent-cyan);
-  font-weight: bold;
-  width: 40px;
+.economy-section h4 {
+  color: var(--accent-amber);
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
 }
 
-.controller-diagram {
-  display: grid;
-  grid-template-columns: auto auto auto;
-  gap: 0.5rem;
-  justify-items: center;
-  align-items: center;
+.economy-section p {
+  color: var(--fg-primary);
+  margin-bottom: 0.5rem;
 }
 
-.btn-controller {
-  width: 40px;
-  height: 40px;
+.economy-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.economy-section li {
+  margin-bottom: 0.5rem;
+  color: var(--fg-primary);
+}
+
+/* Forum */
+.forum-filtres {
+  margin-bottom: 1rem;
+}
+
+.forum-filtres select {
   background: var(--bg-hover);
   border: 1px solid var(--border-base);
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 0.6rem;
-  text-transform: uppercase;
+  color: var(--fg-primary);
+  padding: 0.5rem;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.forum-sujet {
+  background: var(--bg-card);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-base);
+}
+
+.forum-sujet h4 {
+  color: var(--accent-cyan);
+  margin-bottom: 0.5rem;
+}
+
+.forum-sujet p {
   color: var(--fg-muted);
+  margin-bottom: 0.5rem;
+}
+
+.forum-sujet .vue {
+  color: var(--fg-muted);
+  font-size: 0.8rem;
+}
+
+.forum-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.forum-actions .btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--fg-muted);
+  color: var(--fg-primary);
+  background: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  text-transform: uppercase;
   transition: var(--transition);
 }
 
-.btn-controller:hover {
+.forum-actions .btn:hover {
   border-color: var(--accent-cyan);
   color: var(--accent-cyan);
 }
 
-/* Footer */
-.hud-footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: var(--bg-dark);
-  border-top: 1px solid var(--border-base);
-  padding: 1rem 2rem;
-  font-size: 0.75rem;
-  color: var(--fg-muted);
-  text-align: center;
+/* Forum nouveau post */
+.forum-new-post input,
+.forum-new-post textarea {
+  width: 100%;
+  padding: 0.5rem;
+  background: var(--bg-hover);
+  border: 1px solid var(--border-base);
+  color: var(--fg-primary);
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
 }
 
-/* Mobile adjustments */
+.forum-actions .btn-save {
+  background: var(--accent-cyan);
+  color: var(--bg-dark);
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+}
+
+.forum-actions .btn-save:hover {
+  background: var(--accent-amber);
+}
+
+/* Responsive */
 @media (max-width: 768px) {
   .hud-header {
     padding: 0.5rem 1rem;
@@ -505,16 +481,10 @@ section {
     padding: 1rem;
   }
 
-  .rp-fields {
-    grid-template-columns: 1fr;
-  }
-
-  .set-slots {
-    grid-template-columns: 1fr;
-  }
-
-  .controller-diagram {
-    grid-template-columns: auto auto;
+  .encyclopedia-filtres select,
+  .economy-filtres select,
+  .forum-filtres select {
+    width: 100%;
   }
 }
 

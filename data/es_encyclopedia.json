@@ -1,0 +1,273 @@
+{
+  "encyclopedia": {
+    "combat": {
+      "title": "Combat ESO",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Système de combat",
+          "content": "Le combat ESO se joue en temps réel avec une interface orientée touche. Chaque classe possède des rotations spécifiques et des compétences à maîtriser."
+        },
+        {
+          "title": "Rotations de combat",
+          "content": "Chaque classe dispose d'une rotation optimale à différents niveaux de jeu. Les rotations varient selon le PvE, PvP et les dongeons."
+        },
+        {
+          "title": "Compétences passives",
+          "content": "Les compétences passives sont automatiquement débloquées au niveau et améliorent les statistiques de base du personnage."
+        }
+      ]
+    },
+    "exploration": {
+      "title": "Exploration",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Zones du jeu",
+          "content": "ESO propose plus de 30 zones explorables à travers Tamriel, chacune avec ses propres trésors, donjons et histoire."
+        },
+        {
+          "title": "Cartes et repères",
+          "content": "Chaque zone possède une carte détaillée avec des repères pour les ressources, les donjons, les secrets et les marchands."
+        }
+      ]
+    },
+    "mounts": {
+      "title": "Montures",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Types de montures",
+          "content": "ESO propose de nombreuses montures : chevaux, dragons, squelettes, animaux fantastiques. Chaque monture a des attributs uniques."
+        },
+        {
+          "title": "Obtention",
+          "content": "Les montures se débloquent via quêtes, crafts, marchands, coffres ou événements spéciaux du jeu."
+        }
+      ]
+    },
+    "companions": {
+      "title": "Companions",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Système de companions",
+          "content": "Les companions sont des personnages IA qui combattent à vos côtés, apportent des soins ou des dégâts selon leur classe."
+        },
+        {
+          "title": "Débloquer",
+          "content": "Les companions se débloquent principalement via l'histoire principale, la boutique ou des événements spéciaux."
+        }
+      ]
+    },
+    "guildes": {
+      "title": "Guildes",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Types de guildes",
+          "content": "ESO compte 5 guildes majeures : Mages, Voleurs, Guerriers, Cromatiques et Necromanciennes. Chacune propose des compétences uniques."
+        },
+        {
+          "title": "Avantages",
+          "content": "Rejoindre une guilde offre des compétences passives, des donjons exclusifs, du commerce et une communauté de joueurs."
+        }
+      ]
+    },
+    "pve": {
+      "title": "PvE",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Donjons",
+          "content": "Les donjons sont des donjons à 4 joueurs avec des mécaniques uniques, des bosses et des trésors. Mode normal et vétéran disponible."
+        },
+        {
+          "title": "Arènes",
+          "content": "Les arènes sont des combats à 4 joueurs avec des vagues d'ennemis et des mécaniques spéciales."
+        }
+      ]
+    },
+    "pvp": {
+      "title": "PvP",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Champs de bataille",
+          "content": "Les champs de bataille sont des combats à 4 contre 4 avec objectifs variés (capturer des points, ramener des reliques)."
+        },
+        {
+          "title": "Cyrodiil",
+          "content": "Cyrodiil est le royaume du PvP à grande échelle (jusqu'à 200 joueurs par alliance) avec des châteaux, des objectifs et des quêtes de guerre."
+        }
+      ]
+    },
+    "antiquites": {
+      "title": "Antiquités",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Système d'antiquités",
+          "content": "Les antiquités sont des objets de collection historique à découvrir via le système de fouille. Chaque découverte rapporte de l'XP et des informations sur l'histoire de Tamriel."
+        },
+        {
+          "title": "Fouille",
+          "content": "La fouille se pratique avec une pelle sur des sites archéologiques disséminés dans les zones du jeu. La qualité de la fouille dépend du niveau et des compétences."
+        }
+      ]
+    },
+    "peche": {
+      "title": "Pêche",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Système de pêche",
+          "content": "La pêche est un métier secondaire qui permet de pêcher divers poissons, crustacés et trésors dans les plans d'eau d'ESO. Les poissons peuvent être cuisinés ou vendus."
+        },
+        {
+          "title": "Emplacements",
+          "content": "Les poissons varient selon la zone, l'heure et les conditions météo. Certaines zones offrent des poissons rares et précieux."
+        }
+      ]
+    },
+    "crochetage": {
+      "title": "Crochetage",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Système de crochetage",
+          "content": "Le crochetage permet d'ouvrir des coffres fermés, des containers et des serrures à travers le jeu. Compétence utile pour obtenir des trésors cachés."
+        },
+        {
+          "title": "Niveaux",
+          "content": "Le crochetage s'améliore avec le niveau et certaines fournitures spéciales permettent d'ouvrir des coffres de qualité supérieure."
+        }
+      ]
+    },
+    "tresors": {
+      "title": "Trésors",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Types de trésors",
+          "content": "ESO propose de nombreux trésors : coffres de donjon, coffres mondiaux, trésors cachés, éclats célestes, motifs rares, ensembles d'équipement."
+        },
+        {
+          "title": "Obtention",
+          "content": "Les trésors s'obtiennent en ouvrant des coffres, en complétant des quêtes, en défaisant des donjons, en participant à des événements ou via le commerce."
+        }
+      ]
+    },
+    "housing": {
+      "title": "Housing (Logement)",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Système de logement",
+          "content": "Le logement permet d'acheter et de décorer un logement (maison, appartement, château) avec meubles, décoration et systèmes de stockage."
+        },
+        {
+          "title": "Meubles",
+          "content": "Les meubles se obtiennent via crafts, marchands, coffres, événements ou la boutique. Chaque meuble a des attributs décoratifs uniques."
+        }
+      ]
+    },
+    "collections": {
+      "title": "Collections",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Collections de joueurs",
+          "content": "ESO propose de nombreuses collections à compléter : motifs, montures, titres, réalisations, équipements, livres, antiquités. Chaque collection offre des récompenses à mesure qu'on progresse."
+        },
+        {
+          "title": "Suivi",
+          "content": "Le journal de collection suit vos progrès et indique quels objets il vous manque pour compléter chaque collection."
+        }
+      ]
+    },
+    "succes": {
+      "title": "Succès",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Système de succès",
+          "content": "ESO compte plus de 400 succès à débloquer. Ils couvrent tous les aspects du jeu : combat, exploration, craft, PvP, donjons, etc."
+        },
+        {
+          "title": "Récompenses",
+          "content": "Chaque succes rapporte des points de mérite, de l'XP ou des objets précieux. Certains succès donnent accès à des titres ou des montures exclusifs."
+        }
+      ]
+    },
+    "pierre_mundus": {
+      "title": "Pierres de Mundus",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Pierres de Mundus",
+          "content": "Les pierres de Mundus sont des artefacts puissants qui accordent des bonus passifs au personnage. Chaque personnage ne peut en porter qu'une à la fois, mais peut en changer selon les besoins."
+        },
+        {
+          "title": "Types",
+          "content": "Il existe plusieurs pierres de Mundus : le Archer, le Mage, le Voleur, le Guerrier, le Seigneur, etc. Chacune offre des bonus différents selon le style de jeu."
+        }
+      ]
+    },
+    "enchantements": {
+      "title": "Enchantements",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Système d'enchantement",
+          "content": "L'enchantement permet d'ajouter des effets magiques à l'équipement. Il nécessite des runes potentielles et des glyphes de enchantement."
+        },
+        {
+          "title": "Runes et glyphes",
+          "content": "Les runes déterminent l'effet de l'enchantement tandis que les glyphes déterminent la puissance. Les runes et glyphes se obtiennent via le jeu ou le crafting."
+        }
+      ]
+    },
+    "nourriture": {
+      "title": "Nourriture et Consommables",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Nourriture",
+          "content": "La nourriture et les consumables fournissent des effets temporaires tels que la restauration de vie, de mana, des boucliers ou des bonus de statistiques pendant un temps limité."
+        },
+        {
+          "title": "Potions",
+          "content": "Les potions sont des consommables qui restaurent immédiatement les points de vie, de mana ou fournissent des effets spéciaux selon leur type."
+        }
+      ]
+    },
+    "compétences": {
+      "title": "Compétences et Points",
+      "level": "1-50",
+      "sections": [
+        {
+          "title": "Compétences",
+          "content": "Chaque classe possède un grimoire de compétences à débloquer avec les points de compétence gagnés au niveau. Les compétences sont divisées en catégories : armes, armes de transformation, classe, champion."
+        },
+        {
+          "title": "Points de compétence",
+          "content": "Les points de compétence se gagnent au niveau et permettent de débloquer de nouvelles compétences ou d'améliorer celles déjà possédées."
+        }
+      ]
+    },
+    "points_champion": {
+      "title": "Points Champion",
+      "level": "50+",
+      "sections": [
+        {
+          "title": "Points Champion",
+          "content": "Après avoir atteint le niveau 50, les joueurs gagnent des points champion (CP) qui permettent d'améliorer les statistiques, débloquer de nouvelles compétences et devenir plus puissant en mode vétéran."
+        },
+        {
+          "title": "Arbre de progression",
+          "content": "L'arbre de points champion est divisé en trois branches : Santé, Mana et Endurance. Chaque branche offre des bonus passifs et des améliorations de statistiques."
+      ]
+    }
+  }
+}

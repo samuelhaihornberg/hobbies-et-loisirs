@@ -1,0 +1,725 @@
+{
+  "quest_progressions": {
+    "saï-usalem": {
+      "character": "Saï Usalem",
+      "race": "Argonian",
+      "class": "Sorcier",
+      "difficulty": "Apprenti",
+      "chapters": [
+        {
+          "chapter": 1,
+          "niveaux": "1-5",
+          "titre": "L'Entrée dans la Magie",
+          "quêtes_principales": [
+            "MQ101: L'Apprenti Sorcier",
+            "MQ102: Les Bases de la Conjuration"
+          ],
+          "quêtes_secondaires": [
+            "Collecter 5 essences de mana",
+            "Invoquer 2 atronachs"
+          ],
+          "zones_recommandées": ["Mourning City", "Premières ruines"],
+          "compétences_débloquées": ["Flèche de Magie", "Surcharge"],
+          "équipement_recommandé": ["Épée en bois", "Bouclier en cuir"],
+          "attributs": {"sagesse": 5, "volonté": 3},
+          "passifs": ["Conjuration de base"],
+          "morfs": [],
+          "boss_monstres": ["Atronach débutant"],
+          "donjons": ["Donjon débutant"],
+          "récompenses": {"xp": 800, "or": 200},
+          "succès": ["Premier sort"],
+          "conseils_survie": "Gérer votre mana attentivement, les sbires sont plus dangereux qu'ils n'y paraissent",
+          "objectifs_maîtrise": "Débloquer les 2 compétences de base et survivre premier combat"
+        },
+        {
+          "chapter": 2,
+          "niveaux": "6-10",
+          "titre": "Exploration Initiale",
+          "quêtes_principales": [
+            "MQ201: L'Enquête des Disparus",
+            "MQ202: Les Glyphes Ancestraux"
+          ],
+          "quêtes_secondaires": [
+            "Trouver 3 glyphes anciennes",
+            "Explorer 2 localisations secrètes"
+          ],
+          "zones_recommandées": ["Ruines de Mourning", "Côte Ouest"],
+          "compétences_débloquées": ["Glyphes d'enchantement"],
+          "équipement_recommandé": ["Arme en acier", "Armure en cuir améliorée"],
+          "attributs": {"intelligence": 8, "sagesse": 3},
+          "passifs": ["Glyphes mineures"],
+          "morfs": ["Glyphe de protection"],
+          "boss_monstres": ["Gardien de ruine"],
+          "donjons": ["Donjon des grottes"],
+          "récompenses": {"xp": 1200, "or": 350},
+          "succès": ["Explorateur débutant"],
+          "conseils_survie": "Explorez chaque recoin, les glyphes donnent des bonus statistiques permanents",
+          "objectifs_maîtrise": "Obtenir première glyphe et l'appliquer sur une arme"
+        },
+        {
+          "chapter": 3,
+          "niveaux": "11-15",
+          "titre": "Histoire Ancienne",
+          "quêtes_principales": [
+            "MQ301: L'Héritage de Morihaus",
+            "MQ302: L'Île de Vivec (partiel)"
+          ],
+          "quêtes_secondaires": [
+            "Collecter 5 livres anciens",
+            "Rencontrer un être mystérieux"
+          ],
+          "zones_recommandées": ["Régions célestes accessibles"],
+          "compétences_débloquées": ["Grimoire niveau 2"],
+          "équipement_recommandé": ["Arme en fer", "Armure en fer"],
+          "attributs": {"intelligence": 12, "sagesse": 5},
+          "passifs": ["Maîtrise élémentaire"],
+          "morfs": ["Rune d'agilité"],
+          "boss_monstres": ["Mage ennemi"],
+          "donjons": ["Donjon cryptes"],
+          "récompenses": {"xp": 1800, "or": 500},
+          "succès": ["Chercheur d'histoire"],
+          "conseils_survie": "Les livres anciens donnent des bonus permanents, en collecte intensive",
+          "objectifs_maîtrise": "Débloquer Grimoire niveau 2 et collector 5 livres"
+        },
+        {
+          "chapter": 4,
+          "niveaux": "16-20",
+          "titre": "Renfort Enchantement",
+          "quêtes_principales": [
+            "MQ401: Recherche de trésors magiques",
+            "MQ402: Optimisation de puissance"
+          ],
+          "quêtes_secondaires": [
+            "Améliorer 5 objets avec glyphes",
+            "Collecter 10 essences d'enchantement"
+          ],
+          "zones_recommandées": ["Zones magiques"],
+          "compétences_débloquées": ["Enchantement niveau 3"],
+          "équipement_recommandé": ["Arme en acier améliorée"],
+          "attributs": {"intelligence": 18, "sagesse": 8},
+          "passifs": ["Enchantement intermédiaire"],
+          "morfs": ["Rune de puissance"],
+          "boss_monstres": ["Mage puissant"],
+          "donjons": ["Donjon amélioration"],
+          "récompenses": {"xp": 2500, "or": 600},
+          "succès": ["Maître en amélioration"],
+          "conseils_survie": "L'enchantement améliore significativement votre puissance, ne négligez pas vos glyphes",
+          "objectifs_maîtrise": "Atteindre Enchantement niveau 3 et améliorer 5 objets"
+        },
+        {
+          "chapter": 5,
+          "niveaux": "21-25",
+          "titre": "Recherche Avancée",
+          "quêtes_principales": [
+            "MQ501: Recherche de trésors magiques",
+            "MQ502: La Voix du Vestige"
+          ],
+          "quêtes_secondaires": [
+            "Localiser 5 coffres magiques anciens",
+            "Collecter des stats magiques uniques"
+          ],
+          "zones_recommandées": ["Régions magiques"],
+          "compétences_débloquées": ["ULTIME 1", "ULTIME 2"],
+          "équipement_recommandé": ["Arme en or"],
+          "attributs": {"intelligence": 25, "sagesse": 15},
+          "passifs": ["Maîtrise magique avancée"],
+          "morfs": ["Sigilège majeur"],
+          "boss_monstres": ["Daedra Prince"],
+          "donjons": ["Donjon vétéran débutant"],
+          "récompenses": {"xp": 3500, "or": 1000},
+          "succès": ["Conjureur avancé"],
+          "conseils_survie": "Les coffres magiques contiennent des stats uniques, ouvrez-les tous",
+          "objectifs_maîtrise": "Obtenir ULTIME 1 et ULTIME 2, localiser 5 coffres"
+        },
+        {
+          "chapter": 6,
+          "niveaux": "26-30",
+          "titre": "Mystères Magiques",
+          "quêtes_principales": [
+            "MQ601: La Recherche de Morihaus",
+            "MQ602: L'Île de Vivec (Wonderland partiel)"
+          ],
+          "quêtes_secondaires": [
+            "Explorer les régions célestes",
+            "Trouver le Cœur de l'Altmer"
+          ],
+          "zones_recommandées": ["Régions célestes", "Zones magiques"],
+          "compétences_débloquées": ["Grimoire niveau 3", "ULTIME 3"],
+          "équipement_recommandé": ["Ensemble Glyphes d'Entrée (2 pieces)"],
+          "attributs": {"intelligence": 35, "sagesse": 22},
+          "passifs": ["Maîtrise élémentaire avancée"],
+          "morfs": ["Rune majeure"],
+          "boss_monstres": ["Mythique Mage"],
+          "donjons": ["Donjon vétéran"],
+          "récompenses": {"xp": 5000, "or": 1500},
+          "succès": ["Mystère résolu"],
+          "conseils_survie": "Les régions célestes offrent certains des meilleurs butins, explorez intensivement",
+          "objectifs_maîtrise": "Débloquer ULTIME 3 et explorer les régions célestes"
+        },
+        {
+          "chapter": 7,
+          "niveaux": "31-35",
+          "titre": "Recherche de Trésors Magiques",
+          "quêtes_principales": [
+            "MQ701: Recherche de trésors magiques",
+            "MQ702: Maîtrise Totale"
+          ],
+          "quêtes_secondaires": [
+            "Localiser 5 coffres magiques anciens",
+            "Collecter des stats magiques uniques"
+          ],
+          "zones_recommandées": ["Coffres magiques"],
+          "compétences_débloquées": ["ULTIME 4"],
+          "équipement_recommandé": ["Ensemble Molag Kilt"],
+          "attributs": {"intelligence": 45, "sagesse": 30},
+          "passifs": ["Maîtrise totale"],
+          "morfs": ["Sigilège légendaire"],
+          "boss_monstres": ["Boss donjon vétéran"],
+          "donjons": ["Donjon vétéran complet"],
+          "récompenses": {"xp": 7000, "or": 2000},
+          "succès": ["Chercheur de trésor"],
+          "conseils_survie": "Les coffres magiques anciens contiennent des stats uniques, ouvrez-les tous",
+          "objectifs_maîtrise": "Obtenir ULTIME 4 et localiser 5 coffres magiques"
+        },
+        {
+          "chapter": 8,
+          "niveaux": "36-40",
+          "titre": "Optimisation de Puissance",
+          "quêtes_principales": [
+            "MQ801: Raid Enchantement",
+            "MQ802: Recherche de trésors magiques"
+          ],
+          "quêtes_secondaires": [
+            "Améliorer 10 objets avec glyphes",
+            "Collecter 20 essences d'enchantement"
+          ],
+          "zones_recommandées": ["Zones d'enchantement"],
+          "compétences_débloquées": ["ULTIME 5"],
+          "équipement_recommandé": ["Ensemble Willpower"],
+          "attributs": {"intelligence": 55, "sagesse": 40},
+          "passifs": ["Puissance absolue"],
+          "morfs": ["Sigilège divin"],
+          "boss_monstres": ["Boss vet avec mécaniques"],
+          "donjons": ["Donjon vet complet 2"],
+          "récompenses": {"xp": 9000, "or": 3000},
+          "succès": ["Puissance maximale"],
+          "conseils_survie": "L'enchantement à haut niveau demande des ressources, farmez les glyphes à l'avance",
+          "objectifs_maîtrise": "Atteindre ULTIME 5 et améliorer 10 objets"
+        },
+        {
+          "chapter": 9,
+          "niveaux": "41-45",
+          "titre": "Recherche Complète",
+          "quêtes_principales": [
+            "MQ901: Tout apprendre sur la magie",
+            "MQ902: Recherche de trésors magiques"
+          ],
+          "quêtes_secondaires": [
+            "Collecter 50 livres anciens",
+            "Apprendre toutes les écoles de magie"
+          ],
+          "zones_recommandées": ["Zones magiques complètes"],
+          "compétences_débloquées": ["Tout grimoire"],
+          "équipement_recommandé": ["Ensemble complet mage"],
+          "attributs": {"intelligence": 65, "sagesse": 50},
+          "passifs": ["Sagesse absolue"],
+          "morfs": ["Sigilège divin parfait"],
+          "boss_monstres": ["Boss fin de campagne"],
+          "donjons": ["Veteran mode complet"],
+          "récompenses": {"xp": 12000, "or": 5000},
+          "succès": ["Maître sorcier"],
+          "conseils_survie": "Avoir un équipement complet mage facilite tous les combats, ne négligez pas le sauvegarde",
+          "objectifs_maîtrise": "Obtenir tout le grimoire et collecter 50 livres anciens"
+        },
+        {
+          "chapter": 10,
+          "niveaux": "46-50",
+          "titre": "Maître Sorcier",
+          "quêtes_principales": [
+            "MQ101: La Voix du Vestige",
+            "MQ102: Recherche de trésors magiques"
+          ],
+          "quêtes_secondaires": [
+            "Maîtriser 3ULTIMEs différents",
+            "Défaites un Daedra Prince en combat magique"
+          ],
+          "zones_recommandées": ["Tout Tamriel"],
+          "compétences_débloquées": ["Tout grimoire", "ULTIME 5"],
+          "équipement_recommandé": ["Build de DPS magique complet"],
+          "attributs": {"intelligence": 80, "sagesse": 60},
+          "passifs": ["Maîtrise sorcier"],
+          "morfs": ["Sigilège divin parfait"],
+          "boss_monstres": ["Daedra Prince ultime"],
+          "donjons": ["Veteran mode final"],
+          "récompenses": {"xp": 15000, "or": 8000, "vp": 50},
+          "succès": ["Mage de Haut Vol"],
+          "conseils_survie": "Vétéran mode offre les meilleurs défis et récompenses, équipez-vous pour le défi",
+          "objectifs_maîtrise": "Atteindre le niveau 50 en mode apprenti, obtenir titre Mage de Haut Vol"
+        }
+      ]
+    },
+    "saïvage-samintox": {
+      "character": "Saïvage Samintox",
+      "race": "Khajiit",
+      "class": "Lame noire (Nightblade)",
+      "difficulty": "Vétéran à Vestige",
+      "chapters": [
+        {
+          "chapter": 1,
+          "niveaux": "1-5",
+          "titre": "Premium Treasure Hunter",
+          "quêtes_principales": [
+            "MQ101: Premium Treasure Hunter",
+            "MQ102: Donjons en Fufu"
+          ],
+          "quêtes_secondaires": [
+            "Trouver votre premier coffre caché",
+            "Identifier 3 objets rares"
+          ],
+          "zones_recommandées": ["Zone débutante"],
+          "compétences_débloquées": ["Discrétion"],
+          "compétences_débloquées": ["Poison débutant"],
+          "équipement_recommandé": ["Dague en fer"],
+          "attributs": {"agilité": 5, "intelligence": 2},
+          "passifs": ["Infiltration"],
+          "morfs": [],
+          "boss_monstres": ["Rats"],
+          "donjons": ["Donjon débutant"],
+          "récompenses": {"xp": 200, "or": 100},
+          "succès": ["Débutant chasseur"],
+          "conseils_survie": "Mode fufu : gérez votre survie sans packs de soins massifs",
+          "objectifs_maîtrise": "Trouver premier coffre et identifier 3 objets rares"
+        },
+        {
+          "chapter": 2,
+          "niveaux": "6-10",
+          "titre": "Banque de Collection",
+          "quêtes_principales": [
+            "MQ201: Banque de Collection",
+            "MQ202: Boss Ciblés"
+          ],
+          "quêtes_secondaires": [
+            "Débloquer 5 slots de banque supplémentaires",
+            "Classer 20 objets par catégorie"
+          ],
+          "zones_recommandées": ["Zone banque"],
+          "compétences_débloquées": ["Collectionneur niveau 1"],
+          "équipement_recommandé": ["Lame en acier"],
+          "attributs": {"agilité": 8, "intelligence": 4},
+          "passifs": ["Collectionneur"],
+          "morfs": [],
+          "boss_monstres": ["Guards"],
+          "donjons": ["Donjons normaux"],
+          "récompenses": {"xp": 400, "or": 200},
+          "succès": ["Collecteur débutant"],
+          "conseils_survie": "Organisez votre banque par catégories pour trouver rapidement vos trésors",
+          "objectifs_maîtrise": "Débloquer 5 slots banque et classifier 20 objets"
+        },
+        {
+          "chapter": 3,
+          "niveaux": "11-15",
+          "titre": "Boss Ciblés",
+          "quêtes_principales": [
+            "MQ301: Boss Ciblés",
+            "MQ302: Coffres du Monde"
+          ],
+          "quêtes_secondaires": [
+            "Défaire 5 boss ciblés sans packs",
+            "Ouvrir 10 coffres mondiaux"
+          ],
+          "zones_recommandées": ["Zones de boss"],
+          "compétences_débloquées": ["Ombre"],
+          "équipement_recommandé": ["Lame en acier +"],
+          "attributs": {"agilité": 12, "intelligence": 6},
+          "passifs": ["Attaques empoisonnées"],
+          "morfs": [],
+          "boss_monstres": ["Boss spécifiques"],
+          "donjons": ["Donjons ciblés"],
+          "récompenses": {"xp": 700, "or": 350},
+          "succès": ["Chasseur de boss"],
+          "conseils_survie": "Mode fufu : gérez votre survie sans packs de soin massifs, apprenez les mécaniques de chaque boss",
+          "objectifs_maîtrise": "Défaire 5 boss ciblés sans packs de soins"
+        },
+        {
+          "chapter": 4,
+          "niveaux": "16-20",
+          "titre": "Compétences Avancées",
+          "quêtes_principales": [
+            "MQ401: Compétences Avancées",
+            "MQ402: Lames Vives"
+          ],
+          "quêtes_secondaires": [
+            "Maîtrisez 3 compétences d'ombre",
+            "Collectez 10 éclats célestes"
+          ],
+          "zones_recommandées": ["Zones d'ombres"],
+          "compétences_débloquées": ["Lames Vives"],
+          "équipement_recommandé": ["Lame en acier +"],
+          "attributs": {"agilité": 18, "intelligence": 10},
+          "passifs": ["Maîtrise des lames"],
+          "morfs": [],
+          "boss_monstres": ["Boss à éclats célestes"],
+          "donjons": ["Donjon avancé"],
+          "récompenses": {"xp": 900, "or": 500},
+          "succès": ["Maîtrise des lames"],
+          "conseils_survie": "Mode fufu : les éclats célestes sont rares, farmez les donjons ciblés",
+          "objectifs_maîtrise": "Maîtriser 3 compétences d'ombre et collecter 10 éclats célestes"
+        },
+        {
+          "chapter": 5,
+          "niveaux": "21-25",
+          "titre": "Collectionneur Confirmé",
+          "quêtes_principales": [
+            "MQ501: Banque de Collection",
+            "MQ502: Sans Gros Packs"
+          ],
+          "quêtes_secondaires": [
+            "Débloquer 10 slots de banque supplémentaires",
+            "Classer 50 objets par catégorie"
+          ],
+          "zones_recommandées": ["Zones bancaires"],
+          "compétences_débloquées": ["Collectionneur niveau 2"],
+          "équipement_recommandé": ["Ensemble Collectionneur"],
+          "attributs": {"agilité": 25, "intelligence": 15},
+          "passifs": ["Expert collectionneur"],
+          "morfs": [],
+          "boss_monstres": ["Mobs spécifiques"],
+          "donjons": ["Donjons vétérans"],
+          "récompenses": {"xp": 1100, "or": 600},
+          "succès": ["Collectionneur confirmé"],
+          "conseils_survie": "Plus vous collectionnez, plus vos trouvailles deviennent précieuses, tenez un journal",
+          "objectifs_maîtrise": "Débloquer 10 slots banque supplémentaires et classifier 50 objets"
+        },
+        {
+          "chapter": 8,
+          "niveaux": "26-30",
+          "titre": "Boss Ciblés Excellence",
+          "quêtes_principales": [
+            "MQ801: Boss Ciblés Excellence",
+            "MQ802: Sans Gros Packs"
+          ],
+          "quêtes_secondaires": [
+            "Défaire 10 boss ciblés sans packs",
+            "Collecter 20 éclats célestes"
+          ],
+          "zones_recommandées": ["Zones de boss vétéran"],
+          "compétences_débloquées": ["Ombre avancée"],
+          "équipement_recommandé": ["Ensemble Tir Ciblé (3 pièces)"],
+          "attributs": {"agilité": 30, "intelligence": 20},
+          "passifs": ["Expert chasseur"],
+          "morfs": [],
+          "boss_monstres": ["Boss vet avec éclats"],
+          "donjons": ["Donjon vet difficile"],
+          "récompenses": {"xp": 1500, "or": 800},
+          "succès": ["Excellence du chasseur"],
+          "conseils_survie": "Mode fufu vétéran : demande une gestion parfaite des ressources",
+          "objectifs_maîtrise": "Défaire 10 boss ciblés sans packs et collecter 20 éclats célestes"
+        },
+        {
+          "chapter": 9,
+          "niveaux": "31-35",
+          "titre": "Légende des Trésors",
+          "quêtes_principales": [
+            "MQ901: Légende des Trésors",
+            "MQ902: Objets du Monde"
+          ],
+          "quêtes_secondaires": [
+            "Collecter 100 objets uniques",
+            "Créer votre propre banque thématique"
+          ],
+          "zones_recommandées": ["Zones de collection"],
+          "compétences_débloquées": ["Collectionneur niveau 3"],
+          "équipement_recommandé": ["Ensemble Maître Collectionneur"],
+          "attributs": {"agilité": 40, "intelligence": 25},
+          "passifs": ["Légende du collectionneur"],
+          "morfs": [],
+          "boss_monstres": ["Boss collection finale"],
+          "donjons": ["Vétéran mode complet"],
+          "récompenses": {"xp": 2000, "vp": 100, "or": 2500},
+          "succès": ["Maître Collectionneur"],
+          "conseils_survie": "100 objets uniques représente un engagement considérable, assurez-vous d'avoir un système d'organisation",
+          "objectifs_maîtrise": "Collecter 100 objets uniques et créer votre banque thématique"
+        },
+        {
+          "chapter": 10,
+          "niveaux": "36-50",
+          "titre": "Maître Collectionneur",
+          "quêtes_principales": [
+            "MQ101: Sans Gros Packs",
+            "MQ102: Objets du Monde"
+          ],
+          "quêtes_secondaires": [
+            "Réaliser 20 donjons vet sans soins massifs",
+            "Trouver tous les objets cachés de Tamriel"
+          ],
+          "zones_recommandées": ["Vétéran mode complet"],
+          "compétences_débloquées": ["Tout Nightblade"],
+          "équipement_recommandé": ["Build complet Nightblade"],
+          "attributs": {"agilité": 60, "intelligence": 40},
+          "passifs": ["Maître Nightblade"],
+          "morfs": [],
+          "boss_monstres": ["Tous les boss du jeu"],
+          "donjons": ["Vétéran mode final"],
+          "récompenses": {"xp": 5000, "vp": 200, "or": 5000},
+          "succès": ["Maître Collectionneur"],
+          "conseils_survie": "Le mode vétéran offre les meilleurs défis et récompenses, équipez-vous pour le défi",
+          "objectifs_maîtrise": "Atteindre le niveau 50 en mode vétéran, collectionner l'épic même avec chevalier dragon en épreuve de force"
+        }
+      ]
+    },
+    "usalem-leherault": {
+      "character": "Usalem leherault",
+      "race": "Nordique",
+      "class": "Dragon Chevalier (Dragon Knight)",
+      "difficulty": "Vétéran à Vestige",
+      "chapters": [
+        {
+          "chapter": 1,
+          "niveaux": "1-5",
+          "titre": "Initier au Combat",
+          "quêtes_principales": [
+            "MQ101: Initier au Combat",
+            "MQ102: Solo de Packs"
+          ],
+          "quêtes_secondaires": [
+            "Maîtrisez l'attaque lourde et légère",
+            "Bloquez 10 attaques adverses"
+          ],
+          "zones_recommandées": ["Zone débutante"],
+          "compétences_débloquées": ["Blocage"],
+          "compétences_débloquées": ["Compétences de guérison mineures"],
+          "équipement_recommandé": ["Arme à une main + Bouclier"],
+          "attributs": {"force": 5, "stamina": 3},
+          "passifs": ["Blocage"],
+          "morfs": [],
+          "boss_monstres": ["Ennemis débutants"],
+          "donjons": ["Donjon débutant"],
+          "récompenses": {"xp": 200, "or": 50},
+          "succès": ["Débutant combat"],
+          "conseils_survie": "Équilibrez votre force et votre endurance pour survivre aux premiers combats",
+          "objectifs_maîtrise": "Maîtrisez attaque lourde/légère et bloquez 10 attaques"
+        },
+        {
+          "chapter": 2,
+          "niveaux": "6-10",
+          "titre": "Solo de Packs",
+          "quêtes_principales": [
+            "MQ201: Solo de Packs",
+            "MQ202: Armes et Protection"
+          ],
+          "quêtes_secondaires": [
+            "Défaites 5 packs d'ennemis seul",
+            "Améliorez votre bouclier au niveau 2"
+          ],
+          "zones_recommandées": ["Zone débutante"],
+          "compétences_débloquées": ["Bouclier Divin"],
+          "équipement_recommandé": ["Arme à une main + Bouclier"],
+          "attributs": {"force": 8, "stamina": 5},
+          "passifs": ["Blocage amélioré"],
+          "morfs": [],
+          "boss_monstres": ["Pack d'ennemis"],
+          "donjons": ["Donjon débutant"],
+          "récompenses": {"xp": 400, "or": 150},
+          "succès": ["Solo de packs"],
+          "conseils_survie": "Les packs d'ennemis nécessitent une bonne gestion de vos ressources, ne gaspillez pas vos potions",
+          "objectifs_maîtrise": "Défaites 5 packs seul et améliorez bouclier niveau 2"
+        },
+        {
+          "chapter": 3,
+          "niveaux": "11-15",
+          "titre": "Équilibre Tank/DPS",
+          "quêtes_principales": [
+            "MQ301: Hybride Tank/DPS",
+            "MQ302: Arènes Vétérans"
+          ],
+          "quêtes_secondaires": [
+            "Atteindre un équilibre 60% Tank / 40% DPS",
+            "Réalisez 10 donjons en mode vétéran léger"
+          ],
+          "zones_recommandées": ["Zones équilibrées"],
+          "compétences_débloquées": ["Compétences Tank"],
+          "équipement_recommandé": ["Ensemble Hybrid Tank/DPS"],
+          "attributs": {"force": 12, "stamina": 8},
+          "passifs": ["Hybridation"],
+          "morfs": [],
+          "boss_monstres": ["Boss hybridé"],
+          "donjons": ["Donjon léger vétéran"],
+          "récompenses": {"xp": 700, "or": 300, "vp": 10},
+          "succès": ["Hybride équilibré"],
+          "conseils_survie": "L'équilibre Tank/DPS demande une rotation attentive, pratiquez sur des donjons faciles d'abord",
+          "objectifs_maîtrise": "Atteindre l'équilibre 60/40 Tank/DPS et réaliser 10 donjons vétérans légers"
+        },
+        {
+          "chapter": 4,
+          "niveaux": "16-20",
+          "titre": "Secondary Set",
+          "quêtes_principales": [
+            "MQ401: Secondary Set",
+            "MQ402: Set Secondaire Complet"
+          ],
+          "quêtes_secondaires": [
+            "Équipez votre set secondaire (arme à deux mains)",
+            "Comprenez la synergie avec votre set principal"
+          ],
+          "zones_recommandées": ["Zones de set"],
+          "compétences_débloquées": ["Secondary Set"],
+          "équipement_recommandé": ["Set 2H + Set Principal"],
+          "attributs": {"force": 15, "stamina": 10},
+          "passifs": ["Synergie des sets"],
+          "morfs": [],
+          "boss_monstres": ["Boss set"],
+          "donjons": ["Donjon set"],
+          "récompenses": {"xp": 800, "or": 400},
+          "succès": ["Set Complet"],
+          "conseils_survie": "Le set secondaire doit compléter votre set principal, pas le remplacer complètement",
+          "objectifs_maîtrise": "Équipez set secondaire et comprenez la synergie avec set principal"
+        },
+        {
+          "chapter": 5,
+          "niveaux": "21-25",
+          "titre": "Arènes Vétérans",
+          "quêtes_principales": [
+            "MQ501: Arènes Vétérans",
+            "MQ502: Maîtrise des Arènes"
+          ],
+          "quêtes_secondaires": [
+            "Réalisez votre première arène vétérane",
+            "Survivez aux 3 premiers boss"
+          ],
+          "zones_recommandées": ["Arènes vétérans"],
+          "compétences_débloquées": ["Compétences arène"],
+          "équipement_recommandé": ["Ensemble Arène Vétérans"],
+          "attributs": {"force": 25, "stamina": 15},
+          "passifs": ["Maîtrise arène"],
+          "morfs": [],
+          "boss_monstres": ["Boss arène"],
+          "donjons": ["Arène vétérane"],
+          "récompenses": {"xp": 1200, "vp": 25, "or": 600},
+          "succès": ["Vétéran de l'arène"],
+          "conseils_survie": "Les arènes vétérans ont des mécaniques uniques, pratiquez les mécaniques de survie",
+          "objectifs_maîtrise": "Réalisez votre première arène vétérane et survivez aux 3 premiers boss"
+        },
+        {
+          "chapter": 6,
+          "niveaux": "26-30",
+          "titre": "Épreuves de Force",
+          "quêtes_principales": [
+            "MQ601: Épreuves de Force",
+            "MQ602: Boss"
+          ],
+          "quêtes_secondaires": [
+            "Réalisez 30 donjons vétéran seul ou en petit groupe",
+            "Gérez votre équilibre Tank/DPS à chaque donjon"
+          ],
+          "zones_recommandées": ["Zones vétérans"],
+          "compétences_débloquées": ["Compétences vet"],
+          "équipement_recommandé": ["Ensemble Force"],
+          "attributs": {"force": 35, "stamina": 25},
+          "passifs": ["Force Pure"],
+          "morfs": [],
+          "boss_monstres": ["Boss donjon vétéran"],
+          "donjons": ["Donjon vétéran"],
+          "récompenses": {"xp": 1800, "vp": 50, "or": 800},
+          "succès": ["Épreuve de Force"],
+          "conseils_survie": "Mode vétéran demande une gestion parfaite des ressources, pratiquez le kiting",
+          "objectifs_maîtrise": "Réalisez 30 donjons vétéran seul ou en petit groupe"
+        },
+        {
+          "chapter": 7,
+          "niveaux": "31-35",
+          "titre": "Optimisation",
+          "quêtes_principales": [
+            "MQ701: Optimisation",
+            "MQ702: Maître de l'Équilibre"
+          ],
+          "quêtes_secondaires": [
+            "Optimisez votre build à 100%",
+            "Créez votre propre rotative de combat"
+          ],
+          "zones_recommandées": ["Zones optimisation"],
+          "compétences_débloquées": ["Compétences optimisation"],
+          "équipement_recommandé": ["Ensemble Maître"],
+          "attributs": {"force": 50, "stamina": 35},
+          "passifs": ["Maîtrise complète"],
+          "morfs": [],
+          "boss_monstres": ["Boss fin de campagne"],
+          "donjons": ["Vétéran mode complet"],
+          "récompenses": {"xp": 2500, "vp": 75, "or": 1200},
+          "succès": ["Optimisation Maximale"],
+          "conseils_survie": "L'équipement parfait demande du farm, ne cherchez pas à avoir tout d'un coup",
+          "objectifs_maîtrise": "Optimisez votre build à 100% et créez votre rotative"
+        },
+        {
+          "chapter": 7,
+          "niveaux": "36-40",
+          "titre": "Maîtrise Totale",
+          "quêtes_principales": [
+            "MQ801: Maître de l'Équilibre",
+            "MQ802: Final"
+          ],
+          "quêtes_secondaires": [
+            "Créez votre propre rotative de combat",
+            "Équipez équipement parfait : Arme principale + Secondary Set"
+          ],
+          "zones_recommandées": ["Zones maîtrise"],
+          "compétences_débloquées": ["Compétences maîtrise"],
+          "équipement_recommandé": ["Ensemble Maître Complet"],
+          "attributs": {"force": 65, "stamina": 45},
+          "passifs": ["Maîtrise Totale"],
+          "morfs": [],
+          "boss_monstres": ["Boss final vétéran"],
+          "donjons": ["Vétéran mode final"],
+          "récompenses": {"xp": 4000, "vp": 100, "or": 2000},
+          "succès": ["Maîtrise Totale"],
+          "conseils_survie": "L'équipement parfait demande du farm, ne cherchez pas à avoir tout d'un coup",
+          "objectifs_maîtrise": "Créez votre rotative de combat et équipez équipement parfait"
+        },
+        {
+          "chapter": 9,
+          "niveaux": "41-45",
+          "titre": "Final", "quests_secondaires": [
+            "Finalisez votre build",
+            "Équipez équipement parfait : Arme principale + Secondary Set"
+          ],
+          "zones_recommandées": ["Zones finales"],
+          "compétences_débloquées": ["Compétences finales"],
+          "équipement_recommandé": ["Ensemble Final"],
+          "attributs": {"force": 75, "stamina": 55},
+          "passifs": ["Maîtrise Finale"],
+          "morfs": [],
+          "boss_monstres": ["Boss ultime"],
+          "donjons": ["Vétéran mode final"],
+          "récompenses": {"xp": 5000, "vp": 150, "or": 3000},
+          "succès": ["Final"],
+          "conseils_survie": "Le mode vétéran final offre les meilleurs défis et récompenses",
+          "objectifs_maîtrise": "Finalisez votre build et équipez équipement parfait"
+        },
+        {
+          "chapter": 10,
+          "niveaux": "46-50",
+          "titre": "Héros Vétéran",
+          "quêtes_principales": [
+            "MQ101: Héros Templier",
+            "MQ102: Final"
+          ],
+          "quêtes_secondaires": [
+            "Atteignez le Rang Veteran 10",
+            "Optimisez votre build à 100%"
+          ],
+          "zones_recommandées": ["Tout Tamriel"],
+          "compétences_débloquées": ["Tout Dragon Knight"],
+          "équipement_recommandé": ["Build Dragon Knight complet"],
+          "attributs": {"force": 80, "stamina": 60},
+          "passifs": ["Héros Dragon Knight"],
+          "morfs": [],
+          "boss_monstres": ["Boss ultime vétéran"],
+          "donjons": ["Vétéran mode final"],
+          "récompenses": {"xp": 8000, "vp": 200, "or": 5000},
+          "succès": ["Héros Vétéran"],
+          "conseils_survie": "Le mode vétéran final offre les meilleurs défis et récompenses, équipez-vous pour le défi",
+          "objectifs_maîtrise": "Atteignez le niveau 50 en mode vétéran, obtenez titre Héros Dragon Knight"
+        }
+      ]
+    }
+  }
+}
