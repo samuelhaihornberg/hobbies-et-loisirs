@@ -133,7 +133,7 @@
       cb.checked = false;
     });
     if (ELEMENTS.presetSelect) {
-      ELEMENTS.presetSelect.value = 'saï-ussalem';
+      ELEMENTS.presetSelect.value = 'Saï usalem';
     }
   }
 
