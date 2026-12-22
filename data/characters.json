@@ -1,0 +1,18 @@
+{
+  "characters": {
+    "saivedge-usalem": {
+      "name": "Saïvedge Usalem",
+      "race": "Orc",
+      "class": "Templier",
+      " specialization": "Hache à deux mains et doubles épées enchantées de foudre, DPS solo, magie solaire, soins et résistance",
+      "difficulty": "Apprenti au début, progresse vers Vestige",
+      "background": "Un orc templier qui a rejeté la voie guerrière traditionnelle au profit d'un style de combat hybride alliant puissance divine et éclairs enchantés. Il protège ses alliés par la lumière sacrée tout en infligeant d'importants dégâts aux ennemis avec ses armes enchantées.",
+      "roleplay_focus": "Solaire / Divine / Combat hybride",
+      "xp_system": "Kiff XP",
+      "level": 1,
+      "veteran_vestige": "Vestige",
+      "achievements": [],
+      "created": "2026-12-23"
+    }
+  }
+}

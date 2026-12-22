@@ -3,29 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hobbies & Loisirs - ESO Guide Interactif</title>
+  <title>Saïvedge Usalem - Guide ESO Orc Templier</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Micro-grille de fond -->
-  <div class="grid-overlay"></div>
-
-  <!-- === BARRE RP IMPERMANENT EN HAUT === -->
-  <div class="rpg-header">
+  <!-- Barre RPG Permanente en Haut -->
+  <div class="rpg-permanent-header">
     <div class="rpg-header-left">
-      <div class="rpg-header-title">
-        <span class="rpg-title-text">KIFF STATION</span>
-        <span class="rpg-subtitle">RP Leveling System</span>
-      </div>
-      <div class="rpg-header-identity">
-        <span class="rpg-player-name">Saï Usalem</span>
-        <span class="rpg-level-indicator">Niveau 1</span>
+      <div class="rpg-title-zone">
+        <h1 class="rpg-title">KIFF STATION</h1>
+        <p class="rpg-subtitle">RP Leveling System - Saïvedge Usalem</p>
       </div>
     </div>
     <div class="rpg-header-center">
-      <!-- Kiff XP Global -->
       <div class="rpg-xp-global">
-        <span class="rpg-xp-label">Kiff XP Global</span>
+        <span class="rpg-xp-label">Kiff Global</span>
         <div class="rpg-xp-bar-container">
           <div class="rpg-xp-bar" id="rpg-xp-global-bar" style="width: 0%;"></div>
         </div>
@@ -33,9 +25,8 @@
       </div>
     </div>
     <div class="rpg-header-center">
-      <!-- Kiff XP Roleplay Solo -->
-      <div class="rpg-xp-solo">
-        <span class="rpg-xp-label">Kiff XP Solo</span>
+      <div class="rpg-xp-roleplay-solo">
+        <span class="rpg-xp-label">Kiff Solo</span>
         <div class="rpg-xp-bar-container">
           <div class="rpg-xp-bar" id="rpg-xp-solo-bar" style="width: 0%;"></div>
         </div>
@@ -43,9 +34,8 @@
       </div>
     </div>
     <div class="rpg-header-center">
-      <!-- Kiff XP Sociableur -->
-      <div class="rpg-xp-social">
-        <span class="rpg-xp-label">Kiff XP Sociableur</span>
+      <div class="rpg-xp-sociableur">
+        <span class="rpg-xp-label">Kiff Sociableur</span>
         <div class="rpg-xp-bar-container">
           <div class="rpg-xp-bar" id="rpg-xp-social-bar" style="width: 0%;"></div>
         </div>
@@ -53,9 +43,8 @@
       </div>
     </div>
     <div class="rpg-header-center">
-      <!-- Kiff XP Loisirs -->
       <div class="rpg-xp-loisirs">
-        <span class="rpg-xp-label">Kiff XP Loisirs</span>
+        <span class="rpg-xp-label">Kiff Loisirs</span>
         <div class="rpg-xp-bar-container">
           <div class="rpg-xp-bar" id="rpg-xp-loisirs-bar" style="width: 0%;"></div>
         </div>
@@ -63,9 +52,15 @@
       </div>
     </div>
     <div class="rpg-header-right">
-      <div class="rpg-character-badge" id="rpg-character-badge">
-        <span class="rpg-character-icon">☆</span>
-        <span class="rpg-character-name">Saï Usalem</span>
+      <div class="rpg-character-info">
+        <div class="rpg-character-portrait">
+          <span class="rpg-character-icon">☾</span>
+          <span class="rpg-character-name">Saïvedge Usalem</span>
+        </div>
+        <div class="rpg-level-info">
+          <span class="rpg-eso-level">ESO Niveau: 1</span>
+          <span class="rpg-kiff-level">Kiff Niveau: 1</span>
+        </div>
       </div>
       <div class="rpg-theme-toggle">
         <select class="rpg-theme-select" id="rpg-theme-select">
@@ -86,22 +81,19 @@
     </div>
   </div>
 
-  <!-- === FIN BARRE RP === -->
-
   <!-- Micro-grille de fond -->
   <div class="grid-overlay"></div>
 
+  <!-- En-tête HUD -->
   <header class="hud-header">
-    <div class="logo">Hobbies & Loisirs</div>
+    <div class="logo">Saïvedge Usalem</div>
     <nav class="main-nav">
       <ul>
         <li><a href="#accueil" class="active">Accueil</a></li>
-        <li><a href="#personnages">Personnages</a></li>
-        <li><a href="#rp-leveling">RP Leveling</a></li>
         <li><a href="#encyclopedie">Encyclopédie</a></li>
-        <li><a href="#economie">Économie</a></li>
-        <li><a href="#forum">Forum & Blog</a></li>
-        <li><a href="#loisirs">Loisirs</a></li>
+        <li><a href="#progression">Progression</a></li>
+        <li><a href="#kiff-xp">Kiff XP</a></li>
+        <li><a href="#forum">Forum</a></li>
       </ul>
     </nav>
   </header>
@@ -109,161 +101,56 @@
   <main class="hud-container">
     <!-- Section Accueil -->
     <section id="accueil" class="card-panel">
-      <h2>Bienvenue sur le Guide ESO Interactif</h2>
-      <p class="subtle">Guide RPG complet du niveau 1 à 50 pour vos trois personnages</p>
+      <h2>Bienvenue, Saïvedge Usalem</h2>
+      <p class="subtle">Orc Templier | DPS Solo | Magie Solaire | Soins et Résistance</p>
       <div class="intro-blocs">
         <div class="intro-bloc">
-          <h3>Saï Usalem</h3>
-          <p>Argonian | Sorcier | Apprenti</p>
+          <h3>Profil Character</h3>
+          <p>Race: Orc | Classe: Templier</p>
+          <p>Specialisation: Hache à deux mains & Doubles épées enchantées de foudre</p>
+          <p>Style: DPS solo avec capacités de soutien divine</p>
         </div>
         <div class="intro-bloc">
-          <h3>Saïvage Samintox</h3>
-          <p>Khajiit | Lame noire | Vétéran/Vestige</p>
+          <h3>Niveau Actuel</h3>
+          <p>ESO Niveau: 1</p>
+          <p>Kiff Niveau: 1</p>
+          <p>Voie principale: Templier</p>
         </div>
         <div class="intro-bloc">
-          <h3>Usalem leherault</h3>
-          <p>Nordique | Dragon Chevalier | Vétéran/Vestige</p>
+          <h3>Objectifs</h3>
+          <p>Atteindre le niveau 50 ESO</p>
+          <p>Devenir Héros Templier</p>
+          <p>Maîtriser les ULTIMEs solaires</p>
         </div>
-      </div>
-    </section>
-
-    <!-- Section Personnages -->
-    <section id="personnages" class="card-panel">
-      <h2>Guides de Progression par Personnage</h2>
-      
-      <!-- Saï usalem -->
-      <div class="personnage-card" data-personnage="saï-usalem">
-        <h3>Saï Usalem <small>(Argonian, Sorcier, Apprenti)</small></h3>
-        <div class="progression-stats">
-          <div class="stat">
-            <span class="valeur">1-50</span>
-            <span class="libelle">Niveaux</span>
-          </div>
-          <div class="stat">
-            <span class="valeur">10 chapitres</span>
-            <span class="libelle">Progression</span>
-          </div>
-          <div class="stat">
-            <span class="valeur">Apprenti</span>
-            <span class="libelle">Difficulté</span>
-          </div>
-        </div>
-        <div class="description-card">
-          <p>Exploration, aventures, magie ancestrale, histoire de Tamriel, quêtes principales et secondaires, découverte des civilisations, ruines et mystères magiques.</p>
-        </div>
-        <button class="btn-view" data-charge="saï-usalem">Voir la progression détaillée</button>
-      </div>
-      
-      <!-- Saïvage samintox -->
-      <div class="personnage-card" data-personnage="saïvage-samintox">
-        <h3>Saïvage Samintox <small>(Khajiit, Lame noire, Vétéran/Vestige)</small></h3>
-        <div class="progression-stats">
-          <div class="stat">
-            <span class="valeur">1-50</span>
-            <span class="libelle">Niveaux</span>
-          </div>
-          <div class="stat">
-            <span class="valeur">10 chapitres</span>
-            <span class="libelle">Progression</span>
-          </div>
-          <div class="stat">
-            <span class="valeur">Vétéran/Vestige</span>
-            <span class="libelle">Difficulté</span>
-          </div>
-        </div>
-        <div class="description-card">
-          <p>Mode fufu : chasse au trésor épique, donjons direct vers trésors cachés, mobs ciblés, bestioles à chasser</p>
-        </div>
-        <button class="btn-view" data-charge="saïvage-samintox">Voir la progression détaillée</button>
-      </div>
-      
-      <!-- Usalem leherault -->
-      <div class="personnage-card" data-personnage="usalem-leherault">
-        <h3>Usalem leherault <small>(Nordique, Dragon Chevalier, Vétéran/Vestige)</small></h3>
-        <div class="progression-stats">
-          <div class="stat">
-            <span class="valeur">1-50</span>
-            <span class="libelle">Niveaux</span>
-          </div>
-          <div class="stat">
-            <span class="valeur">10 chapitres</span>
-            <span class="libelle">Progression</span>
-          </div>
-          <div class-ckeckpoint>
-            <span class="valeur">Vétéran/Vestige</span>
-            <span class="libelle">Difficulté</span>
-          </div>
-        </div>
-        <div class="description-card">
-          <p>Épreuves de force vétérans, combat rapproché, boss, donjons, forge, équipement lourd et maîtrise des armes</p>
-        </div>
-        <button class="btn-view" data-charge="usalem-leherault">Voir la progression détaillée</button>
-      </div>
-    </section>
-
-    <!-- Section RP Leveling -->
-    <section id="rp-leveling" class="card-panel">
-      <h2>Système de Leveling Roleplay</h2>
-      <p class="subtle">XP Roleplay personnalisé, distinct de l'XP officielle ESO, avec grades, médailles, objectifs, statistiques et cases à cocher</p>
-      
-      <!-- Onglets personnages -->
-      <div class="rp-tabs">
-        <button class="rp-tab active" data-personnage="saï-usalem">Saï Usalem</button>
-        <button class="rp-tab" data-personnage="saïvage-samintox">Saïvage Samintox</button>
-        <button class="rp-tab" data-personnage="usalem-leherault">Usalem leherault</button>
-      </div>
-      
-      <!-- Zone de affichage RP -->
-      <div class="rp-zone">
-        <!-- Contenu chargé par JS -->
-      </div>
-      
-      <!-- Système XP Roleplay -->
-      <div class="rp-xp-system">
-        <h3>Système XP Roleplay</h3>
-        <div class="xp-progress">
-          <div class="xp-bar" id="rpg-xp-progress-bar" style="width: 0%;"></div>
-          <span class="xp-text">XP: 0 / 100</span>
-        </div>
-        <div class="xp-details">
-          <span class="grade">Grade: Apprenti</span>
-          <span class="medaille">Médaille: Apprenti</span>
-        </div>
-        <div class="xp-objectifs">
-          <span class="objectif">Objectif: 0 / 5 objets</span>
-        </div>
-        <div class="xp-checklist">
-          <!-- Checkboxes chargées par JS -->
-        </div>
-        <button class="btn-save-xp">Sauvegarder XP</button>
       </div>
     </section>
 
     <!-- Section Encyclopédie -->
     <section id="encyclopedie" class="card-panel">
-      <h2>Encyclopédie ESO</h2>
+      <h2>Encyclopédie ESA Interactive</h2>
       <div class="encyclopedia-filtres">
         <select id="encyclopedia-filter">
-          <option value="tout">Tout afficher</option>
-          <option value="combat">Combat</option>
-          <option value="exploration">Exploration</option>
-          <option value="mounts">Montures</option>
-          <option value="companions">Companions</option>
-          <option value="guildes">Guildes</option>
-          <option value="pve">PvE</option>
-          <option value="pvp">PvP</option>
-          <option value="antiquites">Antiquités</option>
-          <option value="peche">Pêche</option>
-          <option value="crochetage">Crochetage</option>
-          <option value="tresors">Trésors</option>
-          <option value="housing">Housing</option>
-          <option value="collections">Collections</option>
-          <option value="succes">Succès</option>
-          <option value="pierre_mundus">Pierres de Mundus</option>
-          <option value="enchantements">Enchantements</option>
-          <option value="nourriture">Nourriture</option>
-          <option value="competences">Compétences</option>
-          <option value="points_champion">Points Champion</option>
+          <option value="tout">Toutes rubriques</option>
+          <option value="creation">Création du personnage</option>
+          <option value="leveling">Leveling 1-50 + Champion</option>
+          <option value="competences">Compétences & Morphes</option>
+          <option value="armes">Armes & Enchantements</option>
+          <option value="armures">Armures & Ensembles</option>
+          <option value="histoire">Histoire & Quêtes</option>
+          <option value="exploration">Exploration & Cartes</option>
+          <option value="bibliothèque">Bibliothèque & Livres</option>
+          <option value="donjons">Donjons & Bosses</option>
+          <option value="collection">Collection & Monstres rares</option>
+          <option value="trésors">Trésors & Antiquités</option>
+          <option value="cambriolages">Cambriolages & Infiltration</option>
+          <option value="commerce">Commerce & Économie</option>
+          <option value="sociabilité">Sociabilité & Guildes</option>
+          <option value="peche">Pêche & Poissons</option>
+          <option value="cuisine">Cuisine & Recettes</option>
+          <option value="recolte">Récolte & Farm</option>
+          <option value="metiers">Métiers Artisanaux</option>
+          <option value="alchimie">Alchimie & Potions</option>
+          <option value="enchantement">Enchantement & Glyphes</option>
         </select>
       </div>
       <div id="encyclopedia-content">
@@ -271,29 +158,36 @@
       </div>
     </section>
 
-    <!-- Section Économie -->
-    <section id="economie" class="card-panel">
-      <h2>Encyclopédie Économique ESO</h2>
-      <div class="economy-filtres">
-        <select id="economy-filter">
-          <option value="tout">Tout afficher</option>
-          <option value="quest-rewards">Récompenses de quêtes</option>
-          <option value="items">Objets et raretés</option>
-          <option value="craft">Rentabilité des crafts</option>
-          <option value="farm">Meilleurs circuits de farm</option>
-          <option value="systemes">Système de vente</option>
-          <option value="prix-estimes">Prix estimés</option>
-          <option value="restrictions">Restrictions de vente</option>
-        </select>
-      </div>
-      <div id="economie-content">
-        <!-- Contenu chargé par JS -->
+    <!-- Section Progression -->
+    <section id="progression" class="card-panel">
+      <h2>Plan de Progression Saïvedge Usalem</h2>
+      <p class="subtle">50 étapes en 10 chapitres du niveau 1 à 50, avec progression Kiff XP</p>
+      <div class="progression-grille">
+        <!-- Chapitres chargés par JS -->
       </div>
     </section>
 
-    <!-- Section Forum & Blog -->
+    <!-- Section Kiff XP -->
+    <section id="kiff-xp" class="card-panel">
+      <h2>Système Kiff XP - 12 Voies Independantes</h2>
+      <p class="subtle">12 chemins de progression avec 100 niveaux chacun, grades, médailles, titres</p>
+      <div class="kiff-voies-grid">
+        <!-- Voies Kiff chargées par JS -->
+      </div>
+      <div class="kiff-statistiques">
+        <h3>Statistiques Générales</h3>
+        <div class="kiff-stats-row">
+          <div class="kiff-stat">Kiff Global: <span id="kiff-global-stat">0</span>/100</div>
+          <div class="kiff-stat">Kiff Solo: <span id="kiff-solo-stat">0</span>/100</div>
+          <div class="kiff-stat">Kiff Sociableur: <span id="kiff-social-stat">0</span>/100</div>
+          <div class="kiff-stat">Kiff Loisirs: <span id="kiff-loisirs-stat">0</span>/100</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Forum -->
     <section id="forum" class="card-panel">
-      <h2>Forum & Blog ESO</h2>
+      <h2>Forum & Blog Saïvedge Usalem</h2>
       <div class="forum-filtres">
         <select id="forum-filter">
           <option value="tout">Tous les sujets</option>
@@ -315,140 +209,9 @@
     </section>
   </main>
 
-  <!-- Section Loisirs Communs -->
-  <section id="loisirs" class="card-panel">
-    <h2>Six Loisirs Communs</h2>
-    <div class="loisirs-grid">
-      <div class="loisir-card">
-        <h3>Sociableur</h3>
-        <p>Rejoindre guildes, événements communautaires, activités sociales</p>
-        <div class="progression">
-          <div class="barre-progression">
-            <div class="remplissage" style="width: 0%;"></div>
-          </div>
-          <span class="pourcentage">0%</span>
-        </div>
-      </div>
-      <div class="loisir-card">
-        <h3>Pêcheur</h3>
-        <p>Fishing spots, espèces de poissons, techniques, conservation</div>
-        <div class="progression">
-          <div class="barre-progression">
-            <div class="remplissage" style="width: 0%;"></div>
-          </span><span class="pourcentage">0%</span>
-        </div>
-      </div>
-      <div class="loisir-card">
-        <h3>Cuisinier</h3>
-        <p>Recettes, ingrédients, effets des plats, conservation</div>
-        <div class="progression">
-          <div class="barre-progression">
-            <div class="remplissage" style="width: 0%;"></div>
-          </span><span class="pourcentage">0%</span>
-        </div>
-      </div>
-      <div class="loisir-card">
-        <h3>Récolteur</h3>
-        <p>Mines, herbes, ressources naturelles, circuits de farm</div>
-        <div class="progression">
-          <div class="barre-progression">
-            <div class="remplissage" style="width: 0%;"></div>
-          </span><span class="pourcentage">0%</span>
-        </div>
-      </div>
-      <div class="loisir-card">
-        <h3>Alchimiste</h3>
-        <p>Potions, consommables, recettes, ingrédients, effets</div>
-        <div class="progression">
-          <div class="barre-progression">
-            <div class="remplissage" style="width: 0%;"></div>
-          </span><span class="pourcentage">0%</span>
-        </div>
-      </div>
-      <div class="loisir-card">
-        <h3>Enchanteur</h3>
-        <p>Enchantements, glyphes, runes, amélioration équipement</div>
-        <div class="progression">
-          <div class="barre-progression">
-            <div class="remplissage" style="width: 0%;"></div>
-          </span><span class="pourcentage">0%</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <!-- Section Loisirs Communs -->
-<section id="loisirs" class="card-panel">
-  <h2>Six Loisirs Communs</h2>
-  <div class="loisirs-grid">
-    <!-- Sociableur -->
-    <div class="loisir-card">
-      <h3>Sociableur</h3>
-      <p>Rencontres entre joueurs, guildes, tavernes, discussions, emotes, événements communautaires, entraide, commerce et activités collectives.</div>
-      <div class="progression">
-        <div class="barre-progression">
-          <div class="remplissage" style="width: 0%;"></div>
-        </div>
-        <span class="pourcentage">0%</span>
-      </div>
-    </div>
-    <!-- Pêcheur -->
-    <div class="loisir-card">
-      <h3>Pêcheur</h3>
-      <p>Lieux de pêche, types d'eau, appâts, poissons rares, collections, succès, circuits de pêche et rentabilité des poissons.</div>
-      <div class="progression">
-        <div class="barre-progression">
-          <div class="remplissage" style="width: 0%;"></div>
-        </div>
-        <span class="pourcentage">0%</span>
-      </div>
-    </div>
-    <!-- Cuisinier -->
-    <div class="loisir-card">
-      <h3>Cuisinier</h3>
-      <p>Recettes, ingrédients, nourriture, boissons, bonus statistiques, recettes rares et rentabilité.</div>
-      <div class="progression">
-        <div class="barre-progression">
-          <div class="remplissage" style="width: 0%;"></div>
-        </span><span class="pourcentage">0%</span>
-      </div>
-    </div>
-    <!-- Récolteur -->
-    <div class="loisir-card">
-      <h3>Récolteur</h3>
-      <p>Plantes, minerais, bois, fibres, runes, matériaux rares, circuits de récolte et optimisation du farm.</div>
-      <div class="progression">
-        <div class="barre-progression">
-          <div class="remplissage" style="width: 0%;"></div>
-        </span><span class="pourcentage">0%</span>
-      </div>
-    </div>
-    <!-- Alchimiste -->
-    <div class="loisir-card">
-      <h3>Alchimiste</h3>
-      <p>Fabrication de potions et poisons, propriétés des ingrédients, combinaisons, découverte des effets et rentabilité.</div>
-      <div class="progression">
-        <div class="barre-progression">
-          <div class="remplissage" style="width: 0%;"></div>
-        </span><span class="pourcentage">0%</span>
-      </div>
-    </div>
-    <!-- Enchanteur -->
-    <div class="loisir-card">
-      <h3>Enchanteur</h3>
-      <p>Collecte de runes, fabrication de glyphes, combinaisons, amélioration des armes, armures et bijoux.</div>
-      <div class="progression">
-        <div class="barre-progression">
-          <div class="remplissage" style="width: 0%;"></div>
-        </span><span class="pourcentage">0%</span>
-      </div>
-    </div>
-  </div>
-</section>
-<footer class="hud-footer">
-    <p>Hobbies & Loisirs - Guide ESO Interactif</p>
-    <p>Données sauvegardées dans localStorage | Export/JSON compatible</p>
+  <footer class="hud-footer">
+    <p>Saïvedge Usalem - Guide ESO Orc Templier | Kiff RP System</p>
+    <p>Données sauvegardées dans localStorage | Export/JSON compatible | Sources: ESO, UESP, ESO-Hub, AlcastHQ, TTCC</p>
   </footer>
 
   <script src="script.js"></script>

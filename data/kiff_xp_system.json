@@ -1,0 +1,306 @@
+{
+  "kiff_xp_system": {
+    "system_description": "Système Kiff XP Roleplay personnalisé, distinct des mécaniques officielles ESO",
+    "xp_base_formule": "niveau * 10 + (niveau * niveau * 0.5), arrondi entier supérieur",
+    "niveaux_maximaux": 100,
+    "chemins_indépendants": 12,
+    "chemins": {
+      "guerrier": {
+        "nom": "Guerrier",
+        "description": "Spécialisation en combat rapproché, armes lourdes, puissance brute.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": [
+          "Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître",
+          "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"
+        ],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Soldat", "Chevalier", "Guerrier", "Vétéran", "Champion", "Héros", "Légende", "Iconque", "Maître de Guerre", "Kiff-Guerrier"],
+        "statistiques_par_niveau": {"dégâts": 1, "résistance": 1, "santé": 2},
+        "sous_competences": [
+          "Maîtrise arme une main",
+          "Maîtrise arme deux mains",
+          "Blocage avancé",
+          "Attaques lourdes",
+          "Attaques légères",
+      "sauts combattants",
+          "Cri de guerre",
+          "Furie combattante"
+        ]
+      },
+      "templier": {
+        "nom": "Templier",
+        "description": "Maîtrise de la magie solaire, soins, résistance divine.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Détecteur divin", "Guérisseur", "Templier", "Vétéran divin", "Champion solaire", "Héros lumineux", "Légende divine", "Iconque sacré", "Maître templier", "Kiff-Templier"],
+        "statistiques_par_niveau": {"soins": 1, "dégâts": 1, "résistance": 1},
+        "sous_competences": [
+          "Lumière sacrée",
+          "Frappe sanctifiée",
+          "Frappe de la légion",
+          "Aura restaurative",
+          "Discipline divine",
+          "Morph lumière aube",
+          "Morph lever soleil",
+          "Pouvoirs solaires"
+        ]
+      },
+      "explorateur": {
+        "nom": "Explorateur",
+        "description": "Parcours de découverte, cartes, ruines, lieux secrets de Tamriel.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti explorateur", "Chercheur", "Voyageur", "Découvreur", "Champion des terres", "Héros des contrées", "Légende des contrées", "Iconque des cartes", "Maître explorateur", "Kiff-Explorateur"],
+        "statistiques_par_niveau": {"perception": 1, "finding": 1, "cartographie": 1},
+        "sous_competences": [
+          "Lecture de cartes",
+          "Repérage de ruines",
+          "Détection de secrets",
+          "Navigation",
+          "Survie sauvage",
+          "Localisation de ressources",
+          "Découverte de lieux",
+          "Cartographie détaillée"
+        ]
+      },
+      "érudit": {
+        "nom": "Érudit",
+        "description": "Bibliothèque, livres, religions, civilisations, lore de Tamriel.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti érudit", "Liseur", "Historien", "Savant", "Champion des savoirs", "Héros littéraire", "Légende des livres", "Iconque des bibliothèques", "Maître érudit", "Kiff-érudit"],
+        "statistiques_par_niveau": {"lore": 1, "recherche": 1, "connaissance": 1},
+        "sous_competences": [
+          "Lire livres anciens",
+          "Recherche d'histoire",
+          "Analyse civilisations",
+          "Collecte de lore",
+          "Gestion bibliothèque",
+          "Identification artefacts",
+          "Documentation",
+          "Preservation connaissances"
+        ]
+      },
+      "chasseur": {
+        "nom": "Chasseur",
+        "description": "Chasse aux monstres rares, trophées, bestiaire, compétences de survie.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti chasseur", "Traqueur", "Poursuiveur", "Chasseur", "Champion des bêtes", "Héros des bois", "Légende des chasseurs", "Iconque de la faune", "Maître chasseur", "Kiff-Chasseur"],
+        "statistiques_par_niveau": {"perception": 1, "dommages": 1, "survie": 1},
+        "sous_competences": [
+          "Traçage de monstres",
+          "Identification espèces",
+          "Collecte trophées",
+          "Survie sauvage",
+          "Chasse nocturne",
+          "Détection de pièges",
+          "Comportement monstre",
+          "Bestiaire complet"
+        ]
+      },
+      "cambrioleur": {
+        "nom": "Cambrioleur",
+        "description": "Crochetage, vol, infiltration, compétences discrétion.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti voleur", "Pickpocket", "Cambrioleur", "Vipère", "Champion des ombres", "Héros discret", "Légende des ombres", "Iconque du secret", "Maître cambrioleur", "Kiff-Cambrioleur"],
+        "statistiques_par_niveau": {"discrétion": 1, "crochetage": 1, "vol": 1},
+        "sous_competences": [
+          "Crochetage niveau 1-5",
+          "Vol à la tire",
+          "Infiltration",
+          "Distraction",
+          "Évasion",
+          "Masquerie",
+          "Prise de clés",
+          "Sécurité contournée"
+        ]
+      },
+      "marchand": {
+        "nom": "Marchand",
+        "description": "Commerce, recel, vendeurs de guilde, économie, prix selon serveur.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti marchand", "Commerçant", "Bourgeois", "Negociant", "Champion des affaires", "Héros du commerce", "Légende marchande", "Iconque du marché", "Maître marchand", "Kiff-Marchand"],
+        "statistiques_par_niveau": {"valeur": 1, "négociation": 1, "revente": 1},
+        "sous_competences": [
+          "Évaluation prix",
+          "Négociation marchand",
+          "Gestion inventaire",
+          "Recel d'objets",
+          "Vente auxenchères",
+          "ValeurMarché server",
+          "Comparaison prix",
+          "Optimisation recel"
+        ]
+      },
+      "sociableur": {
+        "nom": "Sociableur",
+        "description": "Guildes, rencontres, rôleplay, événements communautaires, entraide.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti sociable", "Camarade", "Allié", "Diplomate", "Champion des guildes", "Héros social", "Légende sociale", "Iconque des rencontres", "Maître sociableur", "Kiff-Sociableur"],
+        "statistiques_par_niveau": {"relations": 1, "charisme": 1, "entraide": 1},
+        "sous_competences": [
+          "Formation guilde",
+          "Événements communautaires",
+          "Roleplay interactions",
+          "Entraide joueur",
+          "Discours public",
+          "Médiation conflits",
+          "Organisation événements",
+          "Réseautage"
+        ]
+      },
+      "pêcheur": {
+        "nom": "Pêcheur",
+        "description": "Lieux de pêche, types d'eau, appâts, poissons rares, circuits de pêche.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti pêcheur", "Pêcheur", "Maître pêcheur", "Champion des eaux", "Héros des lacs", "Légende des fleuves", "Iconque des poissons", "Maître pêcheur", "Kiff-Pêcheur"],
+        "statistiques_par_niveau": {"patience": 1, "localisation": 1, "prise": 1},
+        "sous_competences": [
+          "Lancer ligne",
+          "Identifier poissons",
+          "Différents appâts",
+          "Zones de pêche",
+          "Collections poisson",
+          "Techniques spéciales",
+          "Poissons légendaires",
+          "Concours pêche"
+        ]
+      },
+      "cuisinier": {
+        "nom": "Cuisinier",
+        "description": "Recettes, ingrédients, nourriture, boissons, bonus statistiques.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti cuisinier", "Cook", "Maître cuisinier", "Champion des saveurs", "Héros gastronomique", "Légende culinaire", "Iconque des fourneaux", "Maître cuisinier", "Kiff-Cuisinier"],
+        "statistiques_par_niveau": {"recettes": 1, "ingrédients": 1, "effets": 1},
+        "sous_competences": [
+          "Recettes de base",
+          "Recettes avancées",
+          "Cuisine spéciale",
+          "Boissons buffs",
+          "Gestion ingredients",
+          "Cuisine maison",
+          "Création recettes",
+          "Banquets spéciaux"
+        ]
+      },
+      "artisan-récolteur": {
+        "nom": "Artisan-récolteur",
+        "description": "Plantes, minerais, bois, fibres, runes, matériaux rares, circuits de récolte.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti récolteur", "Ramasseur", "Expert récolte", "Champion des ressources", "Héros des champs", "Légende des ressources", "Iconque du farm", "Maître artisan-récolteur", "Kiff-Artisan-récolteur"],
+        "statistiques_par_niveau": {"efficacité": 1, "variété": 1, "optimisation": 1},
+        "sous_competences": [
+          "Herbes médicinales",
+          "Minerais et métaux",
+          "Bois et fibres",
+          "Runiques",
+          "Matériaux rares",
+          "Circuit farm optimal",
+          "Stockage organisation",
+          "Valeurs revente"
+        ]
+      },
+      "alchimiste-enchanteur": {
+        "nom": "Alchimiste-enchanteur",
+        "description": "Fabrication de potions et poisons, collecte runes, fabrication glyphes, amélioration armes/armures.",
+        "niveaux": 100,
+        "objectifs_par_niveau": 3,
+        "grades": ["Apprenti", "Intermédiaire", "Compétent", "Expert", "Maître", "Légende", "Héros", "Démigod", "Archimage", "Kiff-Légende"],
+        "medailles": ["Bronze", "Argent", "Or", "Platine", "Diamant", "Rubis", "Saphir", "Émeraude", "Topaze", "Kiff-Or"],
+        "titres": ["Apprenti alchimiste", "Mélangeur", "Maître alchimiste", "Champion des potions", "Héros des elixirs", "Légende des préparations", "Iconque de l'apothicaire", "Maître alchimiste-enchanteur", "Kiff-Alchimiste-enchanteur"],
+        "statistiques_par_niveau": {"potions": 1, "glyphes": 1, "effets": 1},
+        "sous_competences": [
+          "Potions soins",
+          "Potions endurance",
+          "Potions magie",
+          "Poisons armes",
+          "Glyphes armes",
+          "Glyphes armure",
+          "Recherche effets",
+          "Création légendaire"
+        ]
+      }
+    },
+    "quatre_jauges_principales": {
+      "kiff_global": {
+        "nom": "Kiff Global",
+        "description": "Progression générale du joueur à travers toutes les voies.",
+        "plage": "1-100",
+        "objectif": "Atteindre le niveau 100 Kiff Global",
+        "récompenses": ["Titres globaux", "Médailles spéciales", "Accès features exclusifs"],
+        "statistiques": {"total_xp": 0, "niveau_actuel": 1, "chemins_debloques": [], "realisations": []}
+      },
+      "roleplay_solo": {
+        "nom": "Kiff XP Roleplay Solo",
+        "description": "Progression via activités solos: leveling, donjons solo, exploration personnelle.",
+        "plage": "1-100",
+        "objectif": "Atteindre le niveau 100 en solo",
+        "récompenses": ["Titres solo", "Equipement solo", "Statistiques de survie"],
+        "statistiques": {"total_xp": 0, "niveau_actuel": 1, "donjons_solus": 0, "heures_solo": 0}
+      },
+      "sociableur": {
+        "nom": "Kiff XP Sociableur",
+        "description": "Progression via activités sociales: guildes, rencontres, rôleplay, événements communautaires.",
+        "plage": "1-100",
+        "objectif": "Atteindre le niveau 100 en sociabilité",
+        "récompenses": ["Titres sociaux", "Rangs guilde", "Médailles communautaires"],
+        "statistiques": {"total_xp": 0, "niveau_actuel": 1, "événements_participés": 0, "heures_guilde": 0}
+      },
+      "loisirs": {
+        "nom": "Kiff XP Loisirs",
+        "description": "Progression via loisirs: pêche, cuisine, récolte, artisanat, alchimie.",
+        "plage": "1-100",
+        "objectif": "Atteindre le niveau 100 en loisirs",
+        "récompenses": ["Titres loisirs", "Recettes exclusives", "Outils spéciaux"],
+        "statistiques": {"total_xp": 0, "niveau_actuel": 1, "poissons_attrapés": 0, "repas_cuisinés": 0, "ressources_ramassées": 0}
+      }
+    },
+    "mécanique_attribution": {
+      "description": "Les actions cochées attribuent automatiquement des Kiff XP sans double comptage.",
+      "mécanisme": "Chaque action validée dans une voie ajoute des XP à cette voie spécifique ET au Kiff Global correspondant.",
+      "pas_double_comptage": "Chaque action ne compte qu'une seule fois dans sa voie désignée, même si elle contribue à plusieurs catégories.",
+      "personnalisation": "Autorise la personnalisation des barèmes, l'annulation des actions et la modification manuelle des progressions.",
+      "paramétrage": "Possibilité de modifier les coefficients seuils de niveaux, les récompenses et les objectifs selon préférences.",
+      "modification_manuelle": "Les administrateurs peuvent ajuster manuellement les progressions individuelles selon besoins."
+    },
+    "sauvegarde_local": {
+      "stockage": "localStorage du navigateur",
+      "données_sauvées": "Toutes les statistiques Kiff, progression voies, jauges, préférences personnalisées.",
+      "import_export": "Fonctionnalités d'import/export JSON complet pour sauvegardes et partage.",
+      "cle_stockage": "kiff_xp_system_save"
+    },
+    "mode_animations": {
+      "réduit": "Mode animations réduites pour Android et optimisation performance.",
+      "normal": "Mode animations complet pour ordinateur et expérience immersive.",
+      "paramètres": ["phosphorescence", "particules", "effets sonores", "vitesse orbitale"]
+    }
+  }
+}
