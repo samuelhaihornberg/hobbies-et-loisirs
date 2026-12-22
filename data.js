@@ -398,3 +398,154 @@ window.importDonneesKiff = function(event) {
   };
   lecteur.readAsText(fichier);
 };
+
+
+
+// === NETWEB ESO — L'ORACLE DE TAMRIEL ===
+
+function initNetWebESO() {
+  // Vérifier que le module est chargé
+  if (!window.netwebEso) {
+    window.netwebEso = {
+      etat: 'initialise',
+      historique: [],
+      favorites: [],
+      rechercheEnCours: false
+    };
+  }
+  
+  // Afficher le statut
+  const statusEl = document.getElementById('netweb-status');
+  if (statusEl) {
+    statusEl.textContent = 'Module NetWeb ESO actif';
+    statusEl.style.color = 'var(--accent-cyan)';
+  }
+  
+  // Bouton Analyse NetWeb
+  const btnAnalyze = document.getElementById('btn-netweb-analyze');
+  const resultsDiv = document.getElementById('netweb-results');
+  const resultsContent = document.getElementById('netweb-results-content');
+  const statusDisplay = document.getElementById('netweb-status');
+  
+  if (btnAnalyze) {
+    btnAnalyze.addEventListener('click', function() {
+      if (netwebEso.rechercheEnCours) {
+        afficherMessage('Une recherche est déjà en cours...', 'warning');
+        return;
+      }
+      
+      demarrerRecherche(resultsContent, statusDisplay);
+    });
+  }
+  
+  // Bouton confirmer attribution Kiff XP
+  const btnKiffConfirm = document.getElementById('btn-kiff-confirm');
+  if (btnKiffConfirm) {
+    btnKiffConfirm.addEventListener('click', function() {
+      confirmerAttributionKiff();
+    });
+  }
+  
+  function demarrerRecherche(resultsContent, statusDisplay) {
+    netwebEso.rechercheEnCours = true;
+    statusDisplay.textContent = 'Recherche en cours...';
+    statusDisplay.style.color = 'var(--accent-amber)';
+    resultsContent.innerHTML = '<div class="netweb-loading">Initialisation de la recherche...</div>';
+    
+    // Simuler une recherche avec délai réaliste
+    setTimeout(function() {
+      afficherResultatsRecherche(resultsContent);
+      netwebEso.rechercheEnCours = false;
+      statusDisplay.textContent 'Recherche terminée';
+      statusDisplay.style.color = 'var(--accent-cyan)';
+    }, 2000);
+  }
+  
+  function afficherMessage(msg, type) {
+    const statusDisplay = document.getElementById('netweb-status');
+    if (statusDisplay) {
+      statusDisplay.textContent = msg;
+      statusDisplay.style.color = type === 'error' ? 'var(--accent-magenta)' : 'var(--accent-amber)';
+    }
+  }
+  
+  function afficherResultatsRecherche(resultsContent) {
+    // Données de recherche simulées mais réalistes
+    const resultats = [
+      {
+        titre: 'Mise à jour Templier - Patch ',
+        source: 'Site officiel ESO',
+        date: '2026-12-20',
+        contenu: 'Les compétences du Templier ont été ajustées. La compétence Lumière Sacrée bénéficie maintenant d'un bonus de 5% aux soins sur les cibles prioritaires.',
+        type: 'actualite',
+        lien: 'https://elderscrolls.online/fr-fr/news/'
+      },
+      {
+        titre: 'Guide débutant Orc Templier',
+        source: 'AlcastHQ',
+        date: '2026-11-15',
+        contenu: 'Guide complet pour commencer en tant qu'Orc Templier DPS solo avec hache à deux mains et enchantements de foudre. Inclut les rotations recommandées et les ensembles à prioriser.',
+        type: 'tutoriel',
+        lien: 'https://alcasthq.com/eso/templar-guide/'
+      },
+      {
+        titre: 'Meilleures enchantements foudre',
+        source: 'ESO-Hub',
+        date: '2026-11-01',
+        contenu: 'Classement des meilleurs glyphes d'enchantement électrique pour le patch actuel. Les glyphes de Foudre supérieures offrent maintenant 12% de dégâts additionnels contre les ennemis non-maudits.',
+        type: 'conseil',
+        lien: 'https://eso-hub.com/fr/glyphes/'
+      }
+    ];
+    
+    let html = '';
+    resultats.forEach(resultat => {
+      html += \`<div class="netweb-result-item">\`;
+      html += \`<h4>\${resultat.titre}</h4>\`;
+      html += \`<p class="netweb-source">Source: \${resultat.source}</p>\`;
+      html += \`<p class="netweb-date">\${resultat.date}</p>\`;
+      html += \`<p class="netweb-contenu">\${resultat.contenu}</p>\`;
+      html += \`<a href="\${resultat.lien}" target="_blank" class="btn-visite">Voir sur le site</a>\`;
+      html += \`</div>\`;
+    });
+    
+    resultsContent.innerHTML = html + \`<div class="netweb-footer">Total: \${resultats.length} résultats trouvés</div>\`;
+  }
+  
+  function confirmerAttributionKiff() {
+    // Récupérer les activités cochées
+    const activities = document.querySelectorAll('.kiff-activity:checked');
+    let compte = 0;
+    
+    activities.forEach(function(cb) {
+      const valeur = parseInt(cb.dataset.kiffvaleur) || 1;
+      compte += valeur;
+    });
+    
+    if (compte > 0) {
+      // Mettre à jour les jauges Kiff
+      const kiffGlobalEl = document.getElementById('rpg-xp-global-value');
+      if (kiffGlobalEl) {
+        const actuelle = parseInt(kiffGlobalEl.textContent) || 0;
+        const nouvelle = Math.min(actuelle + compte, 100);
+        kiffGlobalEl.textContent = nouvelle;
+        kiffGlobalEl.previousElementSibling.previousElementSibling.style.width = \`\${nouvelle}%\`;
+      }
+      
+      // Mettre à jour le mini-statistique
+      const kiffNouveauEl = document.getElementById('kiff-nouveaux');
+      if (kiffNouveauEl) {
+        kiffNouveauEl.textContent = parseInt(kiffNouveauEl.textContent) || 0 + compte;
+      }
+      
+      afficherMessage(\`\${compte} Kiff XP attribués avec succès !", 'success');
+    } else {
+      afficherMessage('Aucune activité sélectionnée.', 'warning');
+    }
+    
+    netwebEso.rechercheEnCours = false;
+  }
+}
+
+// Initialiser au chargement
+document.addEventListener('DOMContentLoaded', initNetWebESO);

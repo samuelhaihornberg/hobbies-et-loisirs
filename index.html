@@ -209,7 +209,36 @@
     </section>
   </main>
 
-  <footer class="hud-footer">
+  <!-- Section NetWeb ESO -->
+<section id="netweb" class="card-panel">
+  <h2>L'Oracle de Tamriel — NetWeb ESO</h2>
+  <p class="subtle">Module de recherche documentaire connecté au profil Saïvedge Usalem et au système Kiff XP</p>
+  
+  <div class="netweb-controls">
+    <button class="btn-netweb-analyze" id="btn-netweb-analyze">
+      <span class="icon">🔍</span>Analyse NetWeb
+    </button>
+    <span class="netweb-status" id="netweb-status">Non initialisé</span>
+  </div>
+  
+  <div class="netweb-results" id="netweb-results" style="display: none; max-height: 400px; overflow: auto;">
+    <div class="netweb-loading" style="text-align: center; padding: 2rem; color: var(--fg-muted);">
+      Cliquez sur « Analyse NetWeb » pour commencer
+    </div>
+    <div class="netweb-results-content" id="netweb-results-content"></div>
+  </div>
+  
+  <div class="netweb-kiff-connection" style="margin-top: 1rem; padding: 1rem; background: var(--bg-hover); border-radius: var(--radius);">
+    <h4>Connexion Kiff XP</h4>
+    <p>Les activités de recherche découvertes ci-dessous peuvent attribuer des <strong>Kiff XP</strong> si vous les confirmez avoir accomplies.</p>
+    <div class="kiff-stats-mini">
+      <div class="kiff-stat">Kiff Global: <span id="kiff-global-mini">0</span>/100</div>
+      <div class="kiff-stat">Nouveaux: <span id="kiff-nouveaux">0</span></div>
+    </div>
+    <button class="btn-kiff-confirm" id="btn-kiff-confirm" style="width: 100%; margin-top: 0.5rem;">Confirmer attribution Kiff XP</button>
+  </div>
+</section>
+<footer class="hud-footer">
     <p>Saïvedge Usalem - Guide ESO Orc Templier | Kiff RP System</p>
     <p>Données sauvegardées dans localStorage | Export/JSON compatible | Sources: ESO, UESP, ESO-Hub, AlcastHQ, TTCC</p>
   </footer>

@@ -1,0 +1,196 @@
+{
+  "atlas": {
+    "description": "Atlas interactif de Tamriel pour Saïvedge Usalem, Orc Templier",
+    "version": "1.0",
+    "mise_a_jour": "2026-12-23",
+    "source": "UESP Maps, ESO Official, Community Contributions",
+    
+    "zones": {
+      "mourning-city": {
+        "nom": "Mourning City",
+        "description": "Zone débutante pour les Orcs Templiers",
+        "niveaux": "1-5",
+        "coordonnees": {
+          "x_min": 0, "x_max": 20, "y_min": 0, "y_max": 20,
+          "origine": "haut-gauche"
+        },
+        "quêtes_principales": [
+          {"id": "MQ101", "titre": "Initiation Templier", "pnj": "Guide Templier", "statut": "non_commencée"},
+          {"id": "MQ102", "titre": "Bases de la Magie Divine", "pnj": "Erudite Templier", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Guide Templier", "Vendeur d'armes", "NPCorientation"],
+        "lieux_découverte": [
+          {"type": "oratoire", "nom": "Sanctuaire d'Arkay", "coordonnees": {"x": 5, "y": 5}, "description": "Premier oratoire accessible"},
+          {"type": "cave", "nom": "Caverne des premiers pas", "coordonnees": {"x": 15, "y": 10}, "description": "Grotte tutorielle"}
+        ],
+        "ressources": ["herbes_basses", "minerais_tendre", "fibres_simples"],
+        "boss_monstres": ["ennemi_debutant"],
+        "dangers": ["ennemis de niveau 1-3"],
+        "recompenses": ["xp_50", "or_100", "compétence_templier_1"]
+      },
+      
+      "glenumbra": {
+        "nom": "Glenumbra",
+        "description": "Zone intermédiaire pour les niveaux 6-10",
+        "coordonnees": {"x_min": 0, "x_max": 100, "y_min": 0, "y_max": 100},
+        "quêtes_principales": [
+          {"id": "MQ201", "titre": "Les Bases de la Conjuration", "pnj": "Mage de Guilde", "statut": "non_commencée"},
+          {"id": "MQ202", "titre": "Les Glyphes Ancestraux", "pnj": "Erudite", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Mage de Guilde", "Erudite", "PNJ_combat"],
+        "lieux_découverte": [
+          {"type": "ruines", "nom": "Ruines de Bthardamul", "coordonnees": {"x": 30, "y": 45}, "description": "Ruines dwemer niveau 6-10"},
+          {"type": "oratoire", "nom": "Autel de la Lumière", "coordonnees": {"x": 70, "y": 30}, "description": "Oratoire pour soins divins"}
+        ],
+        "ressources": ["herbes_intermédiaires", "minerais_acier", "fibres_supérieures"],
+        "boss_monstres": ["gardien_de_ruine"],
+        "dangers": ["ennemis niveau 6-10, pièges"],
+        "recompenses": ["xp_150", "or_300", "glyphe_enchantement_1"]
+      },
+      
+      "valebel": {
+        "nom": "Valenwood",
+        "description": "Zone avancée pour les niveaux 11-15",
+        "coordonnees": {"x_min": 0, "x_max": 150, "y_min": 0, "y_max": 150},
+        "quêtes_principales": [
+          {"id": "MQ301", "titre": "L'Héritage Divin", "pnj": "Historique Orque", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Historique Orque", "Garde Bois"], 
+        "lieux_découverte": [
+          {"type": "temple", "nom": "Temple de Marassa", "coordonnees": {"x": 50, "y": 80}, "description": "Temple elfe bosse"},
+          {"type": "grotte", "nom": "Antres des Rêves", "coordonnees": {"x": 100, "y": 50}, "description": "Grotte avec énigmes"}
+        ],
+        "ressources": ["herbes_vétérans", "minerais_fer", "fibres_rares"],
+        "boss_monstres": ["mage_ennemi"],
+        "dangers": ["ennemis niveau 11-15, assassinats"],
+        "recompenses": ["xp_400", "or_600", "compétence_divine_1"]
+      },
+      
+      "rivenspire": {
+        "nom": "Rivenspire",
+        "description": "Zone vétéran pour les niveaux 16-20",
+        "coordonnees": {"x_min": 0, "x_max": 200, "y_min": 0, "y_max": 200},
+        "quêtes_principales": [
+          {"id": "MQ401", "titre": "Recherche de trésors magiques", "pnj": "Maître Enchanté", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Maître Enchanté", "Vendeur Glyphes"],
+        "lieux_découverte": [
+          {"type": "donjon", "nom": "Fossoyeuse", "coordonnees": {"x": 40, "y": 60}, "description": "Donjon vétéran débutant"},
+          {"type": "oratoire", "nom": "Autel du Triomphe", "coordonnees": {"x": 150, "y": 40}, "description": "Oratoire puissant pour buffs"}
+        ],
+        "ressources": ["herbes_exotiques", "minerais_or", "fibres_légendaires"],
+        "boss_monstres": ["boss_donjon"],
+        "dangers": ["ennemis niveau 16-20, mécaniques complexes"],
+        "recompenses": ["xp_800", "or_1200", "ensemble_armure_1"]
+      },
+      
+      "deshaan": {
+        "nom": "Deshaan",
+        "description": "Zone guerrière pour les niveaux 21-25",
+        "coordonnees": {"x_min": 0, "x_max": 250, "y_min": 0, "y_max": 250},
+        "quêtes_principales": [
+          {"id": "MQ501", "titre": "Recherche de trésors magiques", "pnj": "Chercheur", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Chercheur", "Maître d'Armes"],
+        "lieux_découverte": [
+          {"type": "donjon", "nom": "Volenfell", "coordonnees": {"x": 60, "y": 90}, "description": "Donjon vétéran intermédiaire"},
+          {"type": "oratoire", "nom": "Sanctuaire de Talos", "coordonnees": {"x": 200, "y": 100}, "description": "Sanctuaire pour résistance"}
+        ],
+        "ressources": ["herbes_légendaires", "minerais_mithril", "fibres_légendaires"],
+        "boss_monstres": ["boss_vétéran"],
+        "dangers": ["ennemis niveau 21-25, champions mondiaux"],
+        "recompenses": ["xp_1500", "or_2000", "vp_1"]
+      },
+      
+      "stonefalls": {
+        "nom": "Stonefalls",
+        "description": "Zone minière pour les niveaux 26-30",
+        "coordonnees": {"x_min": 0, "x_max": 300, "y_min": 0, "y_max": 300},
+        "quêtes_principales": [
+          {"id": "MQ601", "titre": "Recherche de Morihaus", "pnj": "Prince Daedra", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Prince Daedra", "NPC_minier"],
+        "lieux_découverte": [
+          {"type": "caverne", "nom": "Caverne de Cristal", "coordonnees": {"x": 80, "y": 120}, "description": "Caverne cristalline"},
+          {"type": "oratoire", "nom": "Autel de Saint Artaeum", "coordonnees": {"x": 250, "y": 150}, "description": "Oratoire rare"}
+        ],
+        "ressources": ["minéraux_rares", "herbes_spéciales"],
+        "boss_monstres": ["boss_cristal"],
+        "dangers": ["ennemis niveau 26-30, environnements dangereux"],
+        "recompenses": ["xp_2500", "or_3000"]
+      },
+      
+      "nenalata": {
+        "nom": "Nemrala",
+        "description": "Zone nécromancienne pour les niveaux 31-35",
+        "coordonnees": {"x_min": 0, "x_max": 350, "y_min": 0, "y_max": 350},
+        "quêtes_principales": [
+          {"id": "MQ701", "titre": "Optimisation", "pnj": "Maître Sorcier", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Maître Sorcier", "NPC_occulte"],
+        "lieux_découverte": [
+          {"type": "tombeau", "nom": "Tombeau Ancien", "coordonnees": {"x": 100, "y": 100}, "description": "Tombeau avec énigmes"},
+          {"type": "boss_mondial", "nom": "Champion Nécromant", "coordonnees": {"x": 200, "y": 200}, "description": "Boss mondial aléatoire"}
+        ],
+        "ressources": ["essences_occulte", "runiques_légendaires"],
+        "boss_monstres": ["liches"],
+        "dangers": ["ennemis niveau 31-35, effets empoisonnés"],
+        "recompenses": ["xp_4000", "or_4000", "compétence_occulte_1"]
+      },
+      
+      "alcaire": {
+        "nom": "Alcaire",
+        "description": "Zone royale pour les niveaux 36-40",
+        "coordonnees": {"x_min": 0, "x_max": 400, "y_min": 0, "y_max": 400},
+        "quêtes_principales": [
+          {"id": "MQ801", "titre": "Maître de l'Équilibre", "pnj": "Roi", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Roi", "Conseiller Mage"],
+        "lieux_découverte": [
+          {"type": "palais", "nom": "Palais d'Alcaire", "coordonnees": {"x": 150, "y": 200}, "description": "Siège royal"},
+          {"type": "trésor", "nom": "Coffre Royal", "coordonnees": {"x": 300, "y": 100}, "description": "Trésor royal verrouillé"}
+        ],
+        "ressources": ["ressources_uniques"],
+        "boss_monstres": ["boss_roi"],
+        "dangers": ["ennemis niveau 36-40, sécurité renforcée"],
+        "recompenses": ["xp_5000", "or_5000", "titre_royal"]
+      },
+      
+      "cyrodiil": {
+        "nom": "Cyrodiil",
+        "description": "Zone PvP vétéran niveau 41-50",
+        "coordonnees": {"x_min": 0, "x_max": 500, "y_min": 0, "y_max": 500},
+        "quêtes_principales": [
+          {"id": "MQ901", "titre": "Tout apprendre sur la magie", "pnj": "Grand Vicaire", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Grand Vicaire", "Commandant Armée"],
+        "lieux_découverte": [
+          {"type": "camp", "nom": "Camp de la Légion", "coordonnees": {"x": 100, "y": 100}, "description": "Camp alliance"},
+          {"type": "oratoire", "nom": "Autel du Vestige", "coordonnees": {"x": 400, "y": 300}, "description": "Oratoire PvP majeur"}
+        ],
+        "ressources": ["ressources_guerre"],
+        "boss_monstres": ["boss_joueur"],
+        "dangers": ["ennemis niveau 41-50, PvP"],
+        "recompenses": ["xp_8000", "vp_100", "points_alliance"]
+      },
+      
+      "summerset": {
+        "nom": "Summerset",
+        "description": "Zone elfique haut niveau",
+        "coordonnees": {"x_min": 0, "x_max": 500, "y_min": 0, "y_max": 500},
+        "quêtes_principales": [
+          {"id": "MQ101", "titre": "La Voix du Vestige", "pnj": "Mage Haut-Elfe", "statut": "non_commencée"}
+        ],
+        "pnjs_important": ["Mage Haut-Elfe", "Gardien"],
+        "lieux_découverte": [
+          {"type": "tour", "nom": "Tour de Lune", "coordonnees": {"x": 200, "y": 200}, "description": "Tour elfique"},
+          {"type": "artefact", "nom": "Pierre de Mundus Céleste", "coordonnees": {"x": 350, "y": 100}, "description": "Pierre de Mundus légendaire"}
+        ],
+        "ressources": ["herbes_légendaires_mer"],
+        "boss_monstres": ["boss_elfe"],
+        "dangers": ["ennemis niveau 50+ contenu haut de gamme"],
+        "recompenses": ["xp_maximum", "objets_legendaires", "titre_haut"]
+      }
+    }
+  }
+}

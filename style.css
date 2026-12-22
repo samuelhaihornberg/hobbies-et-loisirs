@@ -833,3 +833,182 @@ section {
     animation: none;
   }
 }
+
+
+
+/* ========== NETWEB ESO ========== */
+.section-netweb {
+  padding: 1rem 0;
+}
+
+.btn-netweb-analyze {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-magenta));
+  color: var(--bg-dark);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  transition: var(--transition);
+  box-shadow: 0 2px 10px rgba(0, 212, 255, 0.3);
+}
+
+.btn-netweb-analyze:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 212, 255, 0.4);
+  background: linear-gradient(90deg, var(--accent-amber), var(--accent-magenta));
+}
+
+.netweb-controls {
+  background: var(--bg-card);
+  padding: 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-base);
+  margin-bottom: 1rem;
+}
+
+.netweb-status {
+  color: var(--fg-muted);
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.netweb-results {
+  background: var(--bg-card);
+  border: 1px solid var(--border-base);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.netweb-loading {
+  padding: 2rem;
+  text-align: center;
+  color: var(--fg-muted);
+}
+
+.netweb-results-content {
+  padding: 1rem;
+}
+
+.netweb-result-item {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border-base);
+}
+
+.netweb-result-item:last-child {
+  border-bottom: none;
+}
+
+.netweb-result-item h4 {
+  color: var(--accent-cyan);
+  margin: 0 0 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.netweb-result-item .netweb-source {
+  color: var(--fg-muted);
+  font-size: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.netweb-result-item .netweb-date {
+  color: var(--fg-muted);
+  font-size: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+
+.netweb-result-item .netweb-contenu {
+  color: var(--fg-primary);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin: 0.25rem 0;
+}
+
+.netweb-result-item .btn-visite {
+  display: inline-block;
+  margin-top: 0.25rem;
+  padding: 0.3rem 0.5rem;
+  background: var(--accent-cyan);
+  color: var(--bg-dark);
+  border: none;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.netweb-result-item .btn-visite:hover {
+  background: var(--accent-amber);
+  color: var(--bg-dark);
+}
+
+.netweb-kiff-connection {
+  background: var(--bg-hover);
+  padding: 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-base);
+  margin-top: 1rem;
+}
+
+.netweb-kiff-connection h4 {
+  color: var(--accent-cyan);
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.netweb-kiff-connection .kiff-stats-mini {
+  margin: 0.5rem 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.netweb-kiff-connection .kiff-stat {
+  color: var(--fg-primary);
+  font-size: 0.8rem;
+}
+
+.btn-kiff-confirm {
+  width: 100%;
+  padding: 0.75rem;
+  background: var(--accent-amber);
+  color: var(--bg-dark);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 0.5rem;
+  transition: var(--transition);
+}
+
+.btn-kiff-confirm:hover {
+  background: #ffb347;
+  box-shadow: 0 2px 10px rgba(255, 200, 89, 0.4);
+}
+
+/* Mode réduit */
+@media (max-width: 768px) {
+  .btn-netweb-analyze {
+    font-size: 0.75rem;
+    padding: 0.5rem;
+  }
+  
+  .netweb-kiff-connection {
+    padding: 0.75rem;
+  }
+  
+  .netweb-result-item .btn-visite {
+    display: block;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+}
