@@ -6,7 +6,116 @@
   <title>Saïvedge Usalem - Guide ESO Orc Templier</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-theme="royal" theme-mode="architectural">
+  <!-- Fond cosmique continu -- Layer 1: Nebuleuses translucides -->
+  <div class="cosmic-layer layer-1" aria-hidden="true">
+    <svg width="100%" height="100%" viewBox="0 0 100 100">
+      <defs>
+        <linearGradient id="nebulaGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#1a0a2e"/>
+          <stop offset="100%" style="stop-color:#0d051a"/>
+        </linearGradient>
+        <linearGradient id="nebulaGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#0f0723"/>
+          <stop offset="100%" style="stop-color:#080310"/>
+        </linearGradient>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#nebulaGrad1)"/>
+      <circle cx="20" cy="30" r="8" fill="rgba(173,20,87,0.15)" opacity="0.8"/>
+      <circle cx="45" cy="70" r="12" fill="rgba(138,43,226,0.1)" opacity="0.6"/>
+      <circle cx="80" cy="40" r="6" fill="rgba(255,215,0,0.08)" opacity="0.9"/>
+    </svg>
+  </div>
+
+  <!-- Layer 2: Étoiles et poussière stellaire -->
+  <div class="cosmic-layer layer-2" aria-hidden="true">
+    <svg width="100%" height="100%">
+      <defs>
+        <filter id="glow">
+          <feGaussianBlur stdDeviation="2" result="coloredBlurOuter"/>
+          <feMerge>
+            <feMergeNode/>
+            <feMergeNode-in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+      </defs>
+    </svg>
+  </div>
+
+  
+  
+  <!-- sélecteur de thèmes -- Layer 5 -->
+<div class="theme-selector" role="region" aria-label="Sélection des thèmes graphiques">
+  <button class="theme-btn active" data-theme="royal">Royal</button>
+  <button class="theme-btn" data-theme="celte">Celte</button>
+  <button class="theme-btn" data-theme="elfe">Elfe</button>
+  <button class="theme-btn" data-theme="feerique">Féa</button>
+  <button class="theme-btn" data-theme="demoniaque">Démon</button>
+  <button class="theme-btn" data-theme="orc">Orc</button>
+  <button class="theme-btn" data-theme="troll">Troll</button>
+  <button class="theme-btn" data-theme="dragon">Dragon</button>
+  <button class="theme-btn" data-theme="nordique">Nordique</button>
+  <button class="theme-btn" data-theme="gyptien">Égyptien</button>
+  <button class="theme-btn" data-theme="grec">Grec</button>
+  <button class="theme-btn" data-theme="oriental">Oriental</button>
+  <button class="theme-btn" data-theme="solaire">Solaire</button>
+  <button class="theme-btn" data-theme="wonderland">Wonderland</button>
+  <button class="theme-btn" data-theme="multivers">Multivers</button>
+</div>
+  <!-- Layer 4: Trou noir animé -- Layer 4 -->
+<div class="black-hole-container" aria-label="Trou noir animé de l'univers RPG" role="img">
+  <svg width="400" height="400" viewBox="0 0 400 400" class="black-hole-svg">
+    <defs>
+      <linearGradient id="accretionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1a0a2e"/>
+        <stop offset="40%" stop-color="#0d051a"/>
+        <stop offset="100%" stop-color="#000000"/>
+      </linearGradient>
+      <radialGradient id="eventHorizonGrad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffffff00"/>
+        <stop offset="30%" stop-color="#ffffff30"/>
+        <stop offset="50%" stop-color="#ffffff20"/>
+        <stop offset="70%" stop-color="#ffffff00"/>
+        <stop offset="100%" stop-color="#000000"/>
+      </radialGradient>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="4" result="blur"/>
+        <feMerge>
+          <feMergeNode/>
+          <feMergeNode-in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+    
+    <!-- Disque d'accrétion -->
+    <ellipse cx="200" cy="200" rx="180" ry="120" fill="url(#accretionGrad)" opacity="0.8"/>
+    
+    <!-- Trou noir (disque noir) -->
+    <circle cx="200" cy="200" r="80" fill="url(#eventHorizonGrad)"/>
+    
+    <!-- Anneaux énergétiques -->
+    <circle cx="200" cy="200" r="140" fill="none" stroke="rgba(255,215,0,0.4)" stroke-width="1" opacity="0.6"/>
+    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(255,105,180,0.3)" stroke-width="0.5" opacity="0.4"/>
+    
+    <!-- Étoiles en orbites elliptiques -->
+    <g class="orbits" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="0.5">
+    </g>
+    
+    <!-- Particules de l'accrétion -->
+    <g class="accretion-particles">
+      <circle cx="150" cy="200" r="2" fill="#ffd700" opacity="0.6"/>
+      <circle cx="250" cy="180" r="1.5" fill="#ff69b4" opacity="0.5"/>
+      <circle cx("300" cy"250" r="2" fill="#00ffff" opacity="0.5"/>
+    </g>
+  </svg>
+</div>
+  <!-- Layer 3: Constellations connectées -->
+  <div class="cosmic-layer layer-3" aria-hidden="true">
+    <svg width="100%" height="100%">
+      <g class="constellations" stroke="rgba(255,255,255,0.3)" stroke-width="0.5">
+      </g>
+    </svg>
+  </div>
   <!-- Barre RPG Permanente en Haut -->
   <div class="rpg-permanent-header">
     <div class="rpg-header-left">
@@ -82,10 +191,173 @@
   </div>
 
   <!-- Micro-grille de fond -->
-  <div class="grid-overlay"></div>
+  
 
   <!-- En-tête HUD -->
-  <header class="hud-header">
+  
+  <!-- ========== ARBRES DE COMPÉTENCES KIFF ========== -->
+<section class="kiff-radial-section">
+  <h2>Arbres de Compétences Kiff RP</h2>
+  <p class="subtle">12 voies radiales avec 100 niveaux chacune</p>
+  <div class="kiff-radial-tree kiff-voie-1"><div class="center"></div><div class="branch"></div><div class="node" data-voie="1" data-niveau="1"><div class="label">1</div><div class="skill-name">Guerrier</div></div><div class="node" data-voie="1" data-niveau="5"><div class="label">5</div><div class="skill-name">Maîtrise Arme</div></div><div class="node" data-voie="1" data-niveau="10"><div class="label">10</div><div class="skill-name">Vétéran</div></div></div></div>
+  <div class="kiff-radial-tree kiff-voie-2"><div class="center"></div><div class="branch"></div><div class="node" data-voie="2" data-niveau="1"><div class="label">1</div><div class="skill-name">Templier</div></div></div>
+  <div class="kiff-radial-tree kiff-voie-3"><div class="center"></div><div class="branch"></div><div class="node" data-voie="3" data-niveau="1"><div class="label">1</div><div class="skill-name">Explorateur</div></div></div>
+  <div class="kiff-radial-tree kiff-voie-4"><div class="center"></div><div class="branch"></div><div class="node" data-voie="4" data-niveau="1"><div class="label">1</div><div class="skill-name">Érudit</div></div></div>
+  <div class="kiff-radial-tree kiff-voie-5"><div class="center"></div><div class="branch"></div><div class="node" data-voie="5" data-niveau="1"><div class="label">1</div><div class="skill-name">Chasseur</div></div></div>
+  <div class="kiff-radial-tree kiff-voie-6"><div class="center"></div><div class="branch"></div><div class="node" data-voie="6" data-niveau="1"><div class="label">1</div><div class="skill-name">Cambrioleur</div></div></div>
+</section>
+  
+  
+  <!-- ========== FILAMENTS ENERGETIQUES ========== -->
+<svg class="filament-svg" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1;">
+  <defs>
+    <marker-id="arrow">M0,0L0,5L10,2.5Z</marker-id>
+  </defs>
+  <g class="filaments">
+    <!-- Filaments entre sections - exemples -->
+    <line class="filament" x1="200" y1="100" x2="300" y2="150" stroke="rgba(255,215,0,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+    <line class="filament" x1="400" y1 "200" x2="500" y2="250" stroke="rgba(138,43,226,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+    <line class="filament" x1="600" y1="150" x2="700" y2="200" stroke="rgba(0,212,255,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+  </g>
+</svg>
+  <!-- ========== PANNEAUX RPG RÉDUISSABLES ========== -->
+<section class="royal-panel" data-panel-type="encyclopedie" draggable="true">
+  <div class="royal-header">
+    <h3 class="royal-title">Encyclopédie ESO</h3>
+    <button class="panel-toggle" aria-label="Réduire le panneau">▲</button>
+  </div>
+  <div class="panel-content">
+    <!-- Contenu encyclopédie -->
+  </div>
+</section>
+
+<section class="royal-panel" data-panel-type="progression" draggable="true">
+  <div class="royal-header">
+    <h3 class="royal-title">Progression Saïvedge Usalem</h3>
+    <button class="panel-toggle" aria-label="Réduire le panneau">▲</button>
+  </div>
+  <div class="panel-content">
+    <!-- Barres de progression, Kiff XP, etc. -->
+  </div>
+</section>
+
+<section class="royal-panel" data-panel-type="inventaire" draggable="true">
+  <div class="royal-header">
+    <h3 class="royal-title">Inventaire</h3>
+    <button class="panel-toggle" aria-label="Réduire le panneau">▲</button>
+  </div>
+  <div class="panel-content">
+    <!-- Inventaire visuel -->
+  </div>
+</section>
+
+<section class="royal-panel" data-panel-type="museum" draggable="true">
+  <div class="royal-header">
+    <h3 class="royal-title">Musée Personnel</h3>
+    <button class="panel-toggle" aria-label="Réduire le panneau">▲</button>
+  </div>
+  <div class="panel-content">
+    <!-- Vitrines du musée -->
+  </div>
+</section>
+
+<section class="royal-panel" data-panel-type="netweb" draggable="true">
+  <div class="royal-header">
+    <h3 class="royal-title">L'Oracle de Tamriel</h3>
+    <button class="panel-toggle" aria-label="Réduire le panneau">▲</button>
+  </div>
+  <div class="panel-content">
+    <!-- Interface NetWeb ESO -->
+  </div>
+</section>
+  <!-- === BARRE RPG PERMANENTE EN HAUT === -->
+<div class="rpg-permanent-header">
+  <div class="rpg-header-left">
+    <div class="rpg-title-zone">
+      <h1 class="rpg-title" style="background: linear-gradient(90deg, var(--accent-cyan), var(--accent-amber)); 
+                                          -webkit-background-clip: text;
+                                          -webkit-text-fill-color: transparent;
+                                          background-clip: text;">KIFF STATION</h1>
+      <p class="rpg-subtitle" style="color: var(--fg-muted);">RP Leveling System - Saïvedge Usalem</p>
+    </div>
+  </div>
+  
+  <div class="rpg-header-center">
+    <!-- Kiff Global -->
+    <div class="rpg-xp-global">
+      <span class="rpg-xp-label">Kiff Global</span>
+      <div class="rpg-xp-bar-container">
+        <div class="rpg-xp-bar" id="rpg-xp-global-bar" style="width: 0%; background: var(--accent-cyan);"></div>
+      </div>
+      <span class="rpg-xp-value" id="rpg-xp-global-value">0</span> / 100
+    </div>
+  </div>
+  
+  <div class="rpg-header-center">
+    <!-- Kiff Solo -->
+    <div class="rpg-xp-solo">
+      <span class="rpg-xp-label">Kiff Solo</span>
+      <div class="rpg-xp-bar-container">
+        <div class="rpg-xp-bar" id="rpg-xp-solo-bar" style="width: 0%; background: var(--accent-amber);"></div>
+      </div>
+      <span class="rpg-xp-value" id="rpg-xp-solo-value">0</span> / 100
+    </div>
+  </div>
+  
+  <div class="rpg-header-center">
+    <!-- Kiff Sociableur -->
+    <div class="rpg-xp-social">
+      <span class="rpg-xp-label">Kiff Sociableur</span>
+      <div class="rpg-xp-bar-container">
+        <div class="rpg-xp-bar" id="rpg-xp-social-bar" style="width: 0%; background: var(--accent-magenta);"></div>
+      </div>
+      <span class="rpg-xp-value" id="rpg-xp-social-value">0</span> / 100
+    </div>
+  </div>
+  
+  <div class="rpg-header-center">
+    <!-- Kiff Loisirs -->
+    <div class="rpg-xp-loisirs">
+      <span class="rpg-xp-label">Kiff Loisirs</span>
+      <div class="rpg-xp-bar-container">
+        <div class="rpg-xp-bar" id="rpg-xp-loisirs-bar" style="width: 0%; background: var(--accent-cyan);"></div>
+      </div>
+      <span class="rpg-xp-value" id="rpg-xp-loisirs-value">0</span> / 100
+    </div>
+  </div>
+  
+  <div class="rpg-header-right">
+    <div class="rpg-character-info">
+      <div class="rpg-character-portrait">
+        <span class="rpg-character-icon" style="color: var(--accent-cyan); font-size: 1.5rem;">☾</span>
+        <span class="rpg-character-name" style="color: var(--fg-primary);">Saïvedge Usalem</span>
+      </div>
+      <div class="rpg-level-info">
+        <span class="rpg-eso-level" style="color: var(--fg-primary);">ESO Niveau: 1</span>
+        <span class="rpg-kiff-level" style="color: var(--fg-primary);">Kiff Niveau: 1</span>
+      </div>
+    </div>
+    
+    <!-- Theme selector compact -->
+    <div class="rpg-theme-compact">
+      <select class="rpg-theme-select" id="rpg-theme-select" aria-label="Sélectionner le thème graphique">
+        <option value="royal">Royal</option>
+        <option value="celte">Celte</option>
+        <option value="elfe">Elfe</option>
+        <option value="feerique">Féerique</option>
+        <option value="demoniaque">Démon</option>
+        <option value="orc">Orc</option>
+        <option value="troll">Troll</option>
+        <option value="dragon">Dragon</option>
+        <option value="divin">Divin</option>
+        <option value="astral">Astral</option>
+        <option value="wonderland">Wonderland</option>
+        <option value="multivers">Multivers</option>
+      </select>
+    </div>
+  </div>
+</div>
+<header class="hud-header">
     <div class="logo">Saïvedge Usalem</div>
     <nav class="main-nav">
       <ul>
@@ -99,7 +371,21 @@
   </header>
 
   <main class="hud-container">
-    <!-- Section Accueil -->
+    
+<!-- Page d'accueil dynamique -->
+<section id="accueil" class="royal-panel">
+  <div class="royal-header">
+    <h3 class="royal-title">Bienvenue, Saïvedge Usalem</h3>
+  </div>
+  <div class="panel-content">
+    <div class="astuces-carousel">
+      <div class="astuce-carousel-interieur">
+        <!-- Astuces chargées par JS -->
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Section Accueil -->
     <section id="accueil" class="card-panel">
       <h2>Bienvenue, Saïvedge Usalem</h2>
       <p class="subtle">Orc Templier | DPS Solo | Magie Solaire | Soins et Résistance</p>
@@ -245,5 +531,287 @@
 
   <script src="script.js"></script>
   <script src="data.js"></script>
+
+  <!-- Theme manager script -->
+<script>
+  // Theme system initialization
+  document.addEventListener('DOMContentLoaded', function() {
+    const themeBtns = document.querySelectorAll('.theme-btn');
+    const html = document.querySelector('html');
+    const body = document.querySelector('body');
+    
+    if (!themeBtns || !html || !body) return;
+    
+    // Set initial theme
+    const initialTheme = 'royal';
+    html.setAttribute('data-theme', initialTheme);
+    body.setAttribute('theme-mode', 'architectural');
+    
+    // Theme switcher
+    themeBtns.forEach(btn => {
+      btn.addEventListener('click', function() {
+        // Remove active class from all buttons
+        themeBtns.forEach(b => b.classList.remove('active'));
+        // Add active to clicked
+        this.classList.add('active');
+        
+        // Apply theme
+        const theme = this.getAttribute('data-theme');
+        html.setAttribute('data-theme', theme);
+        
+        // Update theme name display
+        const themeNames = {
+          'royal': 'Royal',
+          'celte': 'Celte',
+          'elfe': 'Elfe',
+          'feerique': 'Féerique',
+          'demoniaque': 'Démon',
+          'orc': 'Orc',
+          'troll': 'Troll',
+          'dragon': 'Dragon',
+          'nordique': 'Nordique',
+          'gyptien': 'Égyptien',
+          'grec': 'Grec',
+          'oriental': 'Oriental',
+          'solaire': 'Solaire',
+          'wonderland': 'Wonderland',
+          'multivers': 'Multivers'
+        };
+        
+        // Update button text to show selected theme
+        const btnTexts = document.querySelectorAll('.theme-btn');
+        btnTexts.forEach(b => b.textContent = themeNames[b.dataset.theme] || b.dataset.theme);
+      });
+    });
+    
+    // Theme persistence in localStorage
+    const savedTheme = localStorage.getItem('rpg-theme');
+    if (savedTheme) {
+      html.setAttribute('data-theme', savedTheme);
+      // Find and activate the corresponding button
+      themeBtns.forEach(btn => {
+        if (btn.dataset.theme === savedTheme) {
+          themeBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+        }
+      });
+    }
+    
+    // Save theme on change
+    themeBtns.forEach(btn => {
+      btn.addEventListener('click', function() {
+        localStorage.setItem('rpg-theme', this.dataset.theme);
+      });
+    }
+  });
+</script>
+
+  <script>
+    // Panel toggle functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      const toggles = document.querySelectorAll('.panel-toggle');
+      
+      toggles.forEach(toggle => {
+        toggle.addEventListener('click', function() {
+          const panel = toggle.parentElement.parentElement;
+          const isVisible = panel.style.display !== 'none';
+          panel.style.display = isVisible ? 'none' : 'block';
+          toggle.textContent = isVisible ? '▼' : '▲';
+        });
+      });
+      
+      // Drag functionality
+      const panels = document.querySelectorAll('.royal-panel');
+      panels.forEach(panel => {
+        let isDragging = false;
+        let startX, startY;
+        const header = panel.querySelector('.royal-header');
+        
+        if (header) {
+          header.addEventListener('mousedown', function(e) {
+            isDragging = true;
+            startX = e.clientX - panel.getBoundingClientRect().left;
+            startY = e.clientY - panel.getBoundingClientRect().top;
+            panel.style.transition = 'none';
+          });
+          
+          document.addEventListener('mousemove', function(e) {
+            if (!isDragging) return;
+            const x = e.clientX - startX;
+            const y = e.clientY - startY;
+            panel.style.left = x + 'px';
+            panel.style.top = y + 'px';
+            panel.style.right = 'auto';
+            panel.style.bottom = 'auto';
+          });
+          
+          document.addEventListener('mouseup', function() {
+            isDragging = false;
+            panel.style.transition = '0.3s ease';
+          });
+        }
+      });
+    });
+  </script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Make terms with data-tooltip interactive
+  const terms = document.querySelectorAll('.term-interactif');
+  terms.forEach(term => {
+    term.addEventListener('mouseover', function(e) {
+      const tooltip = document.createElement('div');
+      tooltip.className = 'tooltip';
+      tooltip.textContent = this.getAttribute('data-tooltip');
+      document.body.appendChild(tooltip);
+      tooltip.style.position = 'fixed';
+      tooltip.style.bottom = '20px';
+      tooltip.style.left = '50%';
+      tooltip.style.transform = 'translateX(-50%)';
+      tooltip.style.background = 'var(--bg-card)';
+      tooltip.style.border = '1px solid var(--theme-accent)';
+      tooltip.style.color = 'var(--fg-primary)';
+      tooltip.style.padding = '0.5rem 0.75rem';
+      tooltip.style.borderRadius = '4px';
+      tooltip.style.fontSize = '0.7rem';
+      tooltip.style.zIndex = '1000';
+      tooltip.style.pointerEvents = 'none';
+      
+      const rect = this.getBoundingClientRect();
+      tooltip.style.top = (rect.bottom + 10) + 'px';
+    });
+    
+    term.addEventListener('mouseout', function() {
+      const tooltip = document.querySelector('.tooltip');
+      if (tooltip) tooltip.remove();
+    });
+  });
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const astucesCatalogue = [
+    {titre: 'Astuce d'or : ', texte: 'Vendre les objets blancs en vrac rapport plus d'or que les vendre un par un.', niveau: 'Débutant', categorie: 'commerce'},
+    {titre: 'Raid Templier : ', texte: 'Utilisez Lumière Sacrée en priorité sur les cibles prioritaires pour maximiser vos soins.', niveau: 'Intermédiaire', categorie: 'combat'},
+    {titre: 'Farm de ressources : ', texte: 'Les zones vétérans offrent les meilleures ressources pour l'alchimie et l'enchantement.', niveau: 'Vétéran', categorie: 'artisanat'},
+    {titre: 'Monture rapide : ', texte: 'Terminez la quête principale pour débloquer votre première monture de vitesse.', niveau: 'Débutant', categorie: 'exploration'},
+    {titre: 'Glyphes gratuits : ', texte: 'Démonter vos équipements permet de récupérer des glyphes d'entraînement.', niveau: 'Intermédiaire', categorie: 'enchantement'}
+  ];
+  
+  const carousel = document.querySelector('.astuce-carousel-interieur');
+  if (!carousel) return;
+  
+  let indexActuel = 0;
+  
+  function afficherAstuce(index) {
+    const astuce = astucesCatalogue[index];
+    if (!astuce) return;
+    carousel.innerHTML = \`
+      <div class="astuce-card">
+        <h4>\${titre}\${astuce.texte}</h4>
+        <p><span class="niveau">Niveau \${astuce.niveau}</span> | <span class="categorie">\${astuce.categorie}</span></p>
+        <button class="btn-lire-plus">Lire plus</button>
+      </div>
+    \`;
+  }
+  
+  function prochaineAstuce() {
+    indexActuel = (indexActuel + 1) % astucesCatalogue.length;
+    afficherAstuce(indexActuel);
+  }
+  
+  // Auto-play toutes les 8 secondes
+  const intervalId = setInterval(prochaineAstuce, 8000);
+  
+  // Pause au survol
+  const carouselContainer = document.querySelector('.astuces-carousel');
+  if (carouselContainer) {
+    carouselContainer.addEventListener('mouseover', () => clearInterval(intervalId));
+    carouselContainer.addEventListener('mouseout', () => intervalId = setInterval(prochaineAstuce, 8000));
+  }
+  
+  // Afficher la première astuce
+  afficherAstuce(0);
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Galerie multimédia
+  const galerieImages = [
+    {src: 'https://images.elderscrolls-online.com/portfolio/templier-1.jpg', légende: 'Templier Orc en combat', légendeFr: 'Templier Orc en combat'},
+    {src: 'https://images.elderscrolls-online.com/portfolio/hache-foudre.jpg', légende: 'Hache à deux mains enchantée de foudre', légendeFr: 'Hache à deux mains enchantée de foudre'},
+    {src: 'https://images.elderscrolls-online.com/portfolio/musée.jpg', légende: 'Vitrines du musée personnel', légendeFr: 'Vitrines du musée personnel'}
+  ];
+  
+  const galerieGrid = document.querySelector('.galerie-grid');
+  if (!galerieGrid) return;
+  
+  galerieImages.forEach(img => {
+    const div = document.createElement('div');
+    div.className = 'galerie-item';
+    div.innerHTML = \`<img src="\${src}" alt="\${légende}">\<div class="légende">\${légende}</div>\`;
+    galerieGrid.appendChild(div);
+  });
+  
+  // Tableau des mises à jour
+  const miseAJourData = [
+    {version: '3.0.0', plateforme: 'PC/NA', date: '01/2026', templier: 'Buffs soins', nouveautés: 'Nouvelles compétences', conséquence: 'Nouvelle rotation'},
+    {version: '2.9.1', plateforme: 'Console', date: '12/2025', templier: 'Fixs bug', nouveautés: 'Correctifs', conséquence: 'Stabilité accrue'}
+  ];
+  
+  const tbody = document.querySelector('#mises-a-jour tbody');
+  if (tbody) {
+    miseAJourData.forEach(row => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = \`<td>\${row.version}</td><td>\${row.plateforme}</td><td>\${row.date}</td><td>\${row.templier}</td><td>\${row.nouveautés}</td><td>\${row.consequence}</td>\`;
+      tbody.appendChild(tr);
+    });
+  }
+});
+</script>
 </body>
 </html>
+<div class="grid-overlay" style="display: none;"></div>
+/* Black hole animation */
+.black-hole-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 400px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.black-hole-svg {
+  width: 100%;
+  height: 100%;
+  animation: black-hole-pulse 20s ease-in-out infinite;
+}
+
+@keyframes black-hole-pulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.8; }
+  50% { transform: translate(-50%, -50%) scale(1.05); opacity: 1; }
+}
+
+.orbits line {
+  stroke-dasharray: 4 4;
+  animation: orbit-move 15s linear infinite;
+}
+
+@keyframes orbit-move {
+  to { stroke-dashoffset: -30; }
+}
+
+/* Animation des particules d'accrétion */
+.accretion-particles circle {
+  animation: particle-drift 8s ease-in-out infinite;
+}
+
+@keyframes particle-drift {
+  0%, 100% { opacity: 0.6; transform: translate(0, 0); }
+  50% { opacity: 1; transform: translate(30px, -30px); }
+}

@@ -1,1014 +1,667 @@
-/* ========================================
-   Saïvedge Usalem - ESO Orc Templier Guide
-   Style Multiverse Arch-Royal avec thèmes personnalisables
-   ======================================== */
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saïvedge Usalem - Guide ESO Orc Templier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="royal" theme-mode="architectural">
+  <!-- Fond cosmique continu -- Layer 1: Nebuleuses translucides -->
+  <div class="cosmic-layer layer-1" aria-hidden="true">
+    <svg width="100%" height="100%" viewBox="0 0 100 100">
+      <defs>
+        <linearGradient id="nebulaGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#1a0a2e"/>
+          <stop offset="100%" style="stop-color:#0d051a"/>
+        </linearGradient>
+        <linearGradient id="nebulaGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#0f0723"/>
+          <stop offset="100%" style="stop-color:#080310"/>
+        </linearGradient>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#nebulaGrad1)"/>
+      <circle cx="20" cy="30" r="8" fill="rgba(173,20,87,0.15)" opacity="0.8"/>
+      <circle cx="45" cy="70" r="12" fill="rgba(138,43,226,0.1)" opacity="0.6"/>
+      <circle cx="80" cy="40" r="6" fill="rgba(255,215,0,0.08)" opacity="0.9"/>
+    </svg>
+  </div>
 
-:root {
-  --bg-dark: #0a0a0f;
-  --bg-card: #12121a;
-  --bg-hover: #1a1a24;
-  --fg-primary: #e0e0e8;
-  --fg-muted: #6b6b80;
-  --accent-cyan: #00d4ff;
-  --accent-amber: #ffc859;
-  --accent-magenta: #ff59d9;
-  --border-base: #2a2a3a;
-  --radius: 8px;
-  --transition: 0.2s ease;
-  --bg-overlay: rgba(10, 10, 15, 0.8);
-}
+  <!-- Layer 2: Étoiles et poussière stellaire -->
+  <div class="cosmic-layer layer-2" aria-hidden="true">
+    <svg width="100%" height="100%">
+      <defs>
+        <filter id="glow">
+          <feGaussianBlur stdDeviation="2" result="coloredBlurOuter"/>
+          <feMerge>
+            <feMergeNode/>
+            <feMergeNode-in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+      </defs>
+    </svg>
+  </div>
 
-/* ========== THEME VARIABLES ==========*/
-/* Royal */
-.theme-royal --accent-cyan: #00d4ff; --accent-amber: #ffc859; --accent-magenta: #ff59d9; --bg-card: #1a0a2e;
-/* Celte */
-.theme-celte --accent-cyan: #00a859; --accent-amber: #d4a50a; --accent-magenta: #8b3a3a; --bg-card: #0d1a0d;
-/* Elfe */
-.theme-elfe --accent-cyan: #00f5d4; --accent-amber: #ffd700; --accent-magenta: #9b59b6; --bg-card: #1a2b3c;
-/* Féerique */
-.theme-feerique --accent-cyan: #9b59b6; --accent-amber: #ff0080; --accent-magenta: #00e5ff; --bg-card: #1d0f2f;
-/* Démon */
-.theme-demoniaque --accent-cyan: #ff0040; --accent-amber: #ff6d00; --accent-magenta: #ff00ff; --bg-card: #0d0a0f;
-/* Orc */
-.theme-orc --accent-cyan: #00ff40; --accent-amber: #ffb800; --accent-magenta: #a55a2a; --bg-card: #1a140e;
-/* Troll */
-.theme-troll --accent-cyan: #00a800; --accent-amber: #ffff00; --accent-magenta: #00ff00; --bg-card: #1a2a1a;
-/* Dragon */
-.theme-dragon --accent-cyan: #ff00ff; --accent-amber: #ff6b6b; --accent-magenta: #4ecdc4; --bg-card: #1a0a2e;
-/* Divin */
-.theme-divin --accent-cyan: #00ffff; --accent-amber: #ffd700; --accent-magenta: #ff69b4; --bg-card: #1a1a2e;
-/* Astral */
-.theme-astral --accent-cyan: #009ffd; --accent-amber: #7c7c7c; --accent-magenta: #9b59b6; --bg-card: #050517;
-/* Wonderland */
-.theme-wonderland --accent-cyan: #bf40bf; --accent-amber: #e5e5e5; --accent-magenta: #ff0080; --bg-card: #1a0d2e;
-/* Multivers */
-.theme-multivers --accent-cyan: #00d4ff; --accent-amber: #ffc859; --accent-magenta: #ff59d9; --bg-card: #1f1f3f;
+  
+  
+  <!-- sélecteur de thèmes -- Layer 5 -->
+<div class="theme-selector" role="region" aria-label="Sélection des thèmes graphiques">
+  <button class="theme-btn active" data-theme="royal">Royal</button>
+  <button class="theme-btn" data-theme="celte">Celte</button>
+  <button class="theme-btn" data-theme="elfe">Elfe</button>
+  <button class="theme-btn" data-theme="feerique">Féa</button>
+  <button class="theme-btn" data-theme="demoniaque">Démon</button>
+  <button class="theme-btn" data-theme="orc">Orc</button>
+  <button class="theme-btn" data-theme="troll">Troll</button>
+  <button class="theme-btn" data-theme="dragon">Dragon</button>
+  <button class="theme-btn" data-theme="nordique">Nordique</button>
+  <button class="theme-btn" data-theme="gyptien">Égyptien</button>
+  <button class="theme-btn" data-theme="grec">Grec</button>
+  <button class="theme-btn" data-theme="oriental">Oriental</button>
+  <button class="theme-btn" data-theme="solaire">Solaire</button>
+  <button class="theme-btn" data-theme="wonderland">Wonderland</button>
+  <button class="theme-btn" data-theme="multivers">Multivers</button>
+</div>
+  <!-- Layer 4: Trou noir animé -- Layer 4 -->
+<div class="black-hole-container" aria-label="Trou noir animé de l'univers RPG" role="img">
+  <svg width="400" height="400" viewBox="0 0 400 400" class="black-hole-svg">
+    <defs>
+      <linearGradient id="accretionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1a0a2e"/>
+        <stop offset="40%" stop-color="#0d051a"/>
+        <stop offset="100%" stop-color="#000000"/>
+      </linearGradient>
+      <radialGradient id="eventHorizonGrad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffffff00"/>
+        <stop offset="30%" stop-color="#ffffff30"/>
+        <stop offset="50%" stop-color="#ffffff20"/>
+        <stop offset="70%" stop-color="#ffffff00"/>
+        <stop offset="100%" stop-color="#000000"/>
+      </radialGradient>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="4" result="blur"/>
+        <feMerge>
+          <feMergeNode/>
+          <feMergeNode-in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+    
+    <!-- Disque d'accrétion -->
+    <ellipse cx="200" cy="200" rx="180" ry="120" fill="url(#accretionGrad)" opacity="0.8"/>
+    
+    <!-- Trou noir (disque noir) -->
+    <circle cx="200" cy="200" r="80" fill="url(#eventHorizonGrad)"/>
+    
+    <!-- Anneaux énergétiques -->
+    <circle cx="200" cy="200" r="140" fill="none" stroke="rgba(255,215,0,0.4)" stroke-width="1" opacity="0.6"/>
+    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(255,105,180,0.3)" stroke-width="0.5" opacity="0.4"/>
+    
+    <!-- Étoiles en orbites elliptiques -->
+    <g class="orbits" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="0.5">
+    </g>
+    
+    <!-- Particules de l'accrétion -->
+    <g class="accretion-particles">
+      <circle cx="150" cy="200" r="2" fill="#ffd700" opacity="0.6"/>
+      <circle cx="250" cy="180" r="1.5" fill="#ff69b4" opacity="0.5"/>
+      <circle cx("300" cy"250" r="2" fill="#00ffff" opacity="0.5"/>
+    </g>
+  </svg>
+</div>
+  <!-- Layer 3: Constellations connectées -->
+  <div class="cosmic-layer layer-3" aria-hidden="true">
+    <svg width="100%" height="100%">
+      <g class="constellations" stroke="rgba(255,255,255,0.3)" stroke-width="0.5">
+      </g>
+    </svg>
+  </div>
+  <!-- Barre RPG Permanente en Haut -->
+  <div class="rpg-permanent-header">
+    <div class="rpg-header-left">
+      <div class="rpg-title-zone">
+        <h1 class="rpg-title">KIFF STATION</h1>
+        <p class="rpg-subtitle">RP Leveling System - Saïvedge Usalem</p>
+      </div>
+    </div>
+    <div class="rpg-header-center">
+      <div class="rpg-xp-global">
+        <span class="rpg-xp-label">Kiff Global</span>
+        <div class="rpg-xp-bar-container">
+          <div class="rpg-xp-bar" id="rpg-xp-global-bar" style="width: 0%;"></div>
+        </div>
+        <span class="rpg-xp-value" id="rpg-xp-global-value">0</span> / 100
+      </div>
+    </div>
+    <div class="rpg-header-center">
+      <div class="rpg-xp-roleplay-solo">
+        <span class="rpg-xp-label">Kiff Solo</span>
+        <div class="rpg-xp-bar-container">
+          <div class="rpg-xp-bar" id="rpg-xp-solo-bar" style="width: 0%;"></div>
+        </div>
+        <span class="rpg-xp-value" id="rpg-xp-solo-value">0</span> / 100
+      </div>
+    </div>
+    <div class="rpg-header-center">
+      <div class="rpg-xp-sociableur">
+        <span class="rpg-xp-label">Kiff Sociableur</span>
+        <div class="rpg-xp-bar-container">
+          <div class="rpg-xp-bar" id="rpg-xp-social-bar" style="width: 0%;"></div>
+        </div>
+        <span class="rpg-xp-value" id="rpg-xp-social-value">0</span> / 100
+      </div>
+    </div>
+    <div class="rpg-header-center">
+      <div class="rpg-xp-loisirs">
+        <span class="rpg-xp-label">Kiff Loisirs</span>
+        <div class="rpg-xp-bar-container">
+          <div class="rpg-xp-bar" id="rpg-xp-loisirs-bar" style="width: 0%;"></div>
+        </div>
+        <span class="rpg-xp-value" id="rpg-xp-loisirs-value">0</span> / 100
+      </div>
+    </div>
+    <div class="rpg-header-right">
+      <div class="rpg-character-info">
+        <div class="rpg-character-portrait">
+          <span class="rpg-character-icon">☾</span>
+          <span class="rpg-character-name">Saïvedge Usalem</span>
+        </div>
+        <div class="rpg-level-info">
+          <span class="rpg-eso-level">ESO Niveau: 1</span>
+          <span class="rpg-kiff-level">Kiff Niveau: 1</span>
+        </div>
+      </div>
+      <div class="rpg-theme-toggle">
+        <select class="rpg-theme-select" id="rpg-theme-select">
+          <option value="royal">Royal</option>
+          <option value="celte">Celte</option>
+          <option value="elfe">Elfe</option>
+          <option value="feerique">Féerique</option>
+          <option value="demoniaque">Démon</option>
+          <option value="orc">Orc</option>
+          <option value="troll">Troll</option>
+          <option value="dragon">Dragon</option>
+          <option value="divin">Divin</option>
+          <option value="astral">Astral</option>
+          <option value="wonderland">Wonderland</option>
+          <option value="multivers">Multivers</option>
+        </select>
+      </div>
+    </div>
+  </div>
 
-/* Micro-grille de fond */
-.grid-overlay {
-  position: fixed;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
-  pointer-events: none;
-  z-index: 0;
-}
+  <!-- Micro-grille de fond -->
+  
 
-/* Fond thématique animé (trou noir + étoiles) */
-.body-theme-bg {
-  position: fixed;
-  inset: 0;
-  background: var(--bg-dark);
-  z-index: -1;
-}
+  <!-- En-tête HUD -->
+  
+  <!-- ========== ARBRES DE COMPÉTENCES KIFF ========== -->
+<section class="kiff-radial-section">
+  <h2>Arbres de Compétences Kiff RP</h2>
+  <p class="subtle">12 voies radiales avec 100 niveaux chacune</p>
+  <div class="kiff-radial-tree kiff-voie-1"><div class="center"></div><div class="branch"></div><div class="node" data-voie="1" data-niveau="1"><div class="label">1</div><div class="skill-name">Guerrier</div></div><div class="node" data-voie="1" data-niveau="5"><div class="label">5</div><div class="skill-name">Maîtrise Arme</div></div><div class="node" data-voie="1" data-niveau="10"><div class="label">10</div><div class="skill-name">Vétéran</div></div></div></div>
+  <div class="kiff-radial-tree kiff-voie-2"><div class="center"></div><div class="branch"></div><div class="node" data-voie="2" data-niveau="1"><div class="label">1</div><div class="skill-name">Templier</div></div></div>
+  <div class="kiff-radial-tree kiff-voie-3"><div class="center"></div><div class="branch"></div><div class="node" data-voie="3" data-niveau="1"><div class="label">1</div><div class="skill-name">Explorateur</div></div></div>
+  <div class="kiff-radial-tree kiff-voie-4"><div class="center"></div><div class="branch"></div><div class="node" data-voie="4" data-niveau="1"><div class="label">1</div><div class="skill-name">Érudit</div></div></div>
+  <div class="kiff-radial-tree kiff-voie-5"><div class="center"></div><div class="branch"></div><div class="node" data-voie="5" data-niveau="1"><div class="label">1</div><div class="skill-name">Chasseur</div></div></div>
+  <div class="kiff-radial-tree kiff-voie-6"><div class="center"></div><div class="branch"></div><div class="node" data-voie="6" data-niveau="1"><div class="label">1</div><div class="skill-name">Cambrioleur</div></div></div>
+</section>
+  <!-- === BARRE RPG PERMANENTE EN HAUT === -->
+<div class="rpg-permanent-header">
+  <div class="rpg-header-left">
+    <div class="rpg-title-zone">
+      <h1 class="rpg-title" style="background: linear-gradient(90deg, var(--accent-cyan), var(--accent-amber)); 
+                                          -webkit-background-clip: text;
+                                          -webkit-text-fill-color: transparent;
+                                          background-clip: text;">KIFF STATION</h1>
+      <p class="rpg-subtitle" style="color: var(--fg-muted);">RP Leveling System - Saïvedge Usalem</p>
+    </div>
+  </div>
+  
+  <div class="rpg-header-center">
+    <!-- Kiff Global -->
+    <div class="rpg-xp-global">
+      <span class="rpg-xp-label">Kiff Global</span>
+      <div class="rpg-xp-bar-container">
+        <div class="rpg-xp-bar" id="rpg-xp-global-bar" style="width: 0%; background: var(--accent-cyan);"></div>
+      </div>
+      <span class="rpg-xp-value" id="rpg-xp-global-value">0</span> / 100
+    </div>
+  </div>
+  
+  <div class="rpg-header-center">
+    <!-- Kiff Solo -->
+    <div class="rpg-xp-solo">
+      <span class="rpg-xp-label">Kiff Solo</span>
+      <div class="rpg-xp-bar-container">
+        <div class="rpg-xp-bar" id="rpg-xp-solo-bar" style="width: 0%; background: var(--accent-amber);"></div>
+      </div>
+      <span class="rpg-xp-value" id="rpg-xp-solo-value">0</span> / 100
+    </div>
+  </div>
+  
+  <div class="rpg-header-center">
+    <!-- Kiff Sociableur -->
+    <div class="rpg-xp-social">
+      <span class="rpg-xp-label">Kiff Sociableur</span>
+      <div class="rpg-xp-bar-container">
+        <div class="rpg-xp-bar" id="rpg-xp-social-bar" style="width: 0%; background: var(--accent-magenta);"></div>
+      </div>
+      <span class="rpg-xp-value" id="rpg-xp-social-value">0</span> / 100
+    </div>
+  </div>
+  
+  <div class="rpg-header-center">
+    <!-- Kiff Loisirs -->
+    <div class="rpg-xp-loisirs">
+      <span class="rpg-xp-label">Kiff Loisirs</span>
+      <div class="rpg-xp-bar-container">
+        <div class="rpg-xp-bar" id="rpg-xp-loisirs-bar" style="width: 0%; background: var(--accent-cyan);"></div>
+      </div>
+      <span class="rpg-xp-value" id="rpg-xp-loisirs-value">0</span> / 100
+    </div>
+  </div>
+  
+  <div class="rpg-header-right">
+    <div class="rpg-character-info">
+      <div class="rpg-character-portrait">
+        <span class="rpg-character-icon" style="color: var(--accent-cyan); font-size: 1.5rem;">☾</span>
+        <span class="rpg-character-name" style="color: var(--fg-primary);">Saïvedge Usalem</span>
+      </div>
+      <div class="rpg-level-info">
+        <span class="rpg-eso-level" style="color: var(--fg-primary);">ESO Niveau: 1</span>
+        <span class="rpg-kiff-level" style="color: var(--fg-primary);">Kiff Niveau: 1</span>
+      </div>
+    </div>
+    
+    <!-- Theme selector compact -->
+    <div class="rpg-theme-compact">
+      <select class="rpg-theme-select" id="rpg-theme-select" aria-label="Sélectionner le thème graphique">
+        <option value="royal">Royal</option>
+        <option value="celte">Celte</option>
+        <option value="elfe">Elfe</option>
+        <option value="feerique">Féerique</option>
+        <option value="demoniaque">Démon</option>
+        <option value="orc">Orc</option>
+        <option value="troll">Troll</option>
+        <option value="dragon">Dragon</option>
+        <option value="divin">Divin</option>
+        <option value="astral">Astral</option>
+        <option value="wonderland">Wonderland</option>
+        <option value="multivers">Multivers</option>
+      </select>
+    </div>
+  </div>
+</div>
+<header class="hud-header">
+    <div class="logo">Saïvedge Usalem</div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#accueil" class="active">Accueil</a></li>
+        <li><a href="#encyclopedie">Encyclopédie</a></li>
+        <li><a href="#progression">Progression</a></li>
+        <li><a href="#kiff-xp">Kiff XP</a></li>
+        <li><a href="#forum">Forum</a></li>
+      </ul>
+    </nav>
+  </header>
 
-/* Animations du trou noir et étoiles */
-.black-hole-animation {
+  <main class="hud-container">
+    <!-- Section Accueil -->
+    <section id="accueil" class="card-panel">
+      <h2>Bienvenue, Saïvedge Usalem</h2>
+      <p class="subtle">Orc Templier | DPS Solo | Magie Solaire | Soins et Résistance</p>
+      <div class="intro-blocs">
+        <div class="intro-bloc">
+          <h3>Profil Character</h3>
+          <p>Race: Orc | Classe: Templier</p>
+          <p>Specialisation: Hache à deux mains & Doubles épées enchantées de foudre</p>
+          <p>Style: DPS solo avec capacités de soutien divine</p>
+        </div>
+        <div class="intro-bloc">
+          <h3>Niveau Actuel</h3>
+          <p>ESO Niveau: 1</p>
+          <p>Kiff Niveau: 1</p>
+          <p>Voie principale: Templier</p>
+        </div>
+        <div class="intro-bloc">
+          <h3>Objectifs</h3>
+          <p>Atteindre le niveau 50 ESO</p>
+          <p>Devenir Héros Templier</p>
+          <p>Maîtriser les ULTIMEs solaires</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Encyclopédie -->
+    <section id="encyclopedie" class="card-panel">
+      <h2>Encyclopédie ESA Interactive</h2>
+      <div class="encyclopedia-filtres">
+        <select id="encyclopedia-filter">
+          <option value="tout">Toutes rubriques</option>
+          <option value="creation">Création du personnage</option>
+          <option value="leveling">Leveling 1-50 + Champion</option>
+          <option value="competences">Compétences & Morphes</option>
+          <option value="armes">Armes & Enchantements</option>
+          <option value="armures">Armures & Ensembles</option>
+          <option value="histoire">Histoire & Quêtes</option>
+          <option value="exploration">Exploration & Cartes</option>
+          <option value="bibliothèque">Bibliothèque & Livres</option>
+          <option value="donjons">Donjons & Bosses</option>
+          <option value="collection">Collection & Monstres rares</option>
+          <option value="trésors">Trésors & Antiquités</option>
+          <option value="cambriolages">Cambriolages & Infiltration</option>
+          <option value="commerce">Commerce & Économie</option>
+          <option value="sociabilité">Sociabilité & Guildes</option>
+          <option value="peche">Pêche & Poissons</option>
+          <option value="cuisine">Cuisine & Recettes</option>
+          <option value="recolte">Récolte & Farm</option>
+          <option value="metiers">Métiers Artisanaux</option>
+          <option value="alchimie">Alchimie & Potions</option>
+          <option value="enchantement">Enchantement & Glyphes</option>
+        </select>
+      </div>
+      <div id="encyclopedia-content">
+        <!-- Contenu chargé par JS -->
+      </div>
+    </section>
+
+    <!-- Section Progression -->
+    <section id="progression" class="card-panel">
+      <h2>Plan de Progression Saïvedge Usalem</h2>
+      <p class="subtle">50 étapes en 10 chapitres du niveau 1 à 50, avec progression Kiff XP</p>
+      <div class="progression-grille">
+        <!-- Chapitres chargés par JS -->
+      </div>
+    </section>
+
+    <!-- Section Kiff XP -->
+    <section id="kiff-xp" class="card-panel">
+      <h2>Système Kiff XP - 12 Voies Independantes</h2>
+      <p class="subtle">12 chemins de progression avec 100 niveaux chacun, grades, médailles, titres</p>
+      <div class="kiff-voies-grid">
+        <!-- Voies Kiff chargées par JS -->
+      </div>
+      <div class="kiff-statistiques">
+        <h3>Statistiques Générales</h3>
+        <div class="kiff-stats-row">
+          <div class="kiff-stat">Kiff Global: <span id="kiff-global-stat">0</span>/100</div>
+          <div class="kiff-stat">Kiff Solo: <span id="kiff-solo-stat">0</span>/100</div>
+          <div class="kiff-stat">Kiff Sociableur: <span id="kiff-social-stat">0</span>/100</div>
+          <div class="kiff-stat">Kiff Loisirs: <span id="kiff-loisirs-stat">0</span>/100</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Forum -->
+    <section id="forum" class="card-panel">
+      <h2>Forum & Blog Saïvedge Usalem</h2>
+      <div class="forum-filtres">
+        <select id="forum-filter">
+          <option value="tout">Tous les sujets</option>
+          <option value="tutoriel">Tutoriels</option>
+          <option value="astuces">Astuces</option>
+          <option value="guide">Guides</option>
+          <option value="news">Nouvelles</option>
+          <option value="progression">Progression</option>
+        </select>
+      </div>
+      <div id="forum-content">
+        <!-- Contenu chargé par JS -->
+      </div>
+      <div class="forum-actions">
+        <button class="btn-new-post">Nouvel article</button>
+        <button class="btn-import">Importer sauvegarde</button>
+        <button class="btn-export">Exporter sauvegarde</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section NetWeb ESO -->
+<section id="netweb" class="card-panel">
+  <h2>L'Oracle de Tamriel — NetWeb ESO</h2>
+  <p class="subtle">Module de recherche documentaire connecté au profil Saïvedge Usalem et au système Kiff XP</p>
+  
+  <div class="netweb-controls">
+    <button class="btn-netweb-analyze" id="btn-netweb-analyze">
+      <span class="icon">🔍</span>Analyse NetWeb
+    </button>
+    <span class="netweb-status" id="netweb-status">Non initialisé</span>
+  </div>
+  
+  <div class="netweb-results" id="netweb-results" style="display: none; max-height: 400px; overflow: auto;">
+    <div class="netweb-loading" style="text-align: center; padding: 2rem; color: var(--fg-muted);">
+      Cliquez sur « Analyse NetWeb » pour commencer
+    </div>
+    <div class="netweb-results-content" id="netweb-results-content"></div>
+  </div>
+  
+  <div class="netweb-kiff-connection" style="margin-top: 1rem; padding: 1rem; background: var(--bg-hover); border-radius: var(--radius);">
+    <h4>Connexion Kiff XP</h4>
+    <p>Les activités de recherche découvertes ci-dessous peuvent attribuer des <strong>Kiff XP</strong> si vous les confirmez avoir accomplies.</p>
+    <div class="kiff-stats-mini">
+      <div class="kiff-stat">Kiff Global: <span id="kiff-global-mini">0</span>/100</div>
+      <div class="kiff-stat">Nouveaux: <span id="kiff-nouveaux">0</span></div>
+    </div>
+    <button class="btn-kiff-confirm" id="btn-kiff-confirm" style="width: 100%; margin-top: 0.5rem;">Confirmer attribution Kiff XP</button>
+  </div>
+</section>
+<footer class="hud-footer">
+    <p>Saïvedge Usalem - Guide ESO Orc Templier | Kiff RP System</p>
+    <p>Données sauvegardées dans localStorage | Export/JSON compatible | Sources: ESO, UESP, ESO-Hub, AlcastHQ, TTCC</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="data.js"></script>
+
+  <!-- Theme manager script -->
+<script>
+  // Theme system initialization
+  document.addEventListener('DOMContentLoaded', function() {
+    const themeBtns = document.querySelectorAll('.theme-btn');
+    const html = document.querySelector('html');
+    const body = document.querySelector('body');
+    
+    if (!themeBtns || !html || !body) return;
+    
+    // Set initial theme
+    const initialTheme = 'royal';
+    html.setAttribute('data-theme', initialTheme);
+    body.setAttribute('theme-mode', 'architectural');
+    
+    // Theme switcher
+    themeBtns.forEach(btn => {
+      btn.addEventListener('click', function() {
+        // Remove active class from all buttons
+        themeBtns.forEach(b => b.classList.remove('active'));
+        // Add active to clicked
+        this.classList.add('active');
+        
+        // Apply theme
+        const theme = this.getAttribute('data-theme');
+        html.setAttribute('data-theme', theme);
+        
+        // Update theme name display
+        const themeNames = {
+          'royal': 'Royal',
+          'celte': 'Celte',
+          'elfe': 'Elfe',
+          'feerique': 'Féerique',
+          'demoniaque': 'Démon',
+          'orc': 'Orc',
+          'troll': 'Troll',
+          'dragon': 'Dragon',
+          'nordique': 'Nordique',
+          'gyptien': 'Égyptien',
+          'grec': 'Grec',
+          'oriental': 'Oriental',
+          'solaire': 'Solaire',
+          'wonderland': 'Wonderland',
+          'multivers': 'Multivers'
+        };
+        
+        // Update button text to show selected theme
+        const btnTexts = document.querySelectorAll('.theme-btn');
+        btnTexts.forEach(b => b.textContent = themeNames[b.dataset.theme] || b.dataset.theme);
+      });
+    });
+    
+    // Theme persistence in localStorage
+    const savedTheme = localStorage.getItem('rpg-theme');
+    if (savedTheme) {
+      html.setAttribute('data-theme', savedTheme);
+      // Find and activate the corresponding button
+      themeBtns.forEach(btn => {
+        if (btn.dataset.theme === savedTheme) {
+          themeBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+        }
+      });
+    }
+    
+    // Save theme on change
+    themeBtns.forEach(btn => {
+      btn.addEventListener('click', function() {
+        localStorage.setItem('rpg-theme', this.dataset.theme);
+      });
+    }
+  });
+</script>
+</body>
+</html>
+<div class="grid-overlay" style="display: none;"></div>
+/* Black hole animation */
+.black-hole-container {
   position: fixed;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle at 30% 20%, rgba(0, 212, 255, 0.3) 0%, transparent 50%),
-               radial-gradient(circle at 70% 80%, rgba(255, 89, 217, 0.3) 0%, transparent 50%);
-  pointer-events: none;
   z-index: 1;
-  animation: pulsation-noire 20s ease-in-out infinite;
+  pointer-events: none;
 }
 
-@keyframes pulsation-noire {
+.black-hole-svg {
+  width: 100%;
+  height: 100%;
+  animation: black-hole-pulse 20s ease-in-out infinite;
+}
+
+@keyframes black-hole-pulse {
   0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.8; }
-  50% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+  50% { transform: translate(-50%, -50%) scale(1.05); opacity: 1; }
 }
 
-/* Étoiles orbitant */
-.stars-orbit {
+.orbits line {
+  stroke-dasharray: 4 4;
+  animation: orbit-move 15s linear infinite;
+}
+
+@keyframes orbit-move {
+  to { stroke-dashoffset: -30; }
+}
+
+/* Animation des particules d'accrétion */
+.accretion-particles circle {
+  animation: particle-drift 8s ease-in-out infinite;
+}
+
+@keyframes particle-drift {
+  0%, 100% { opacity: 0.6; transform: translate(0, 0); }
+  50% { opacity: 1; transform: translate(30px, -30px); }
+}
+
+/* ========== ANIMATIONS DE MONTÉE DE NIVEAU ========== */
+@keyframe level-up {
+  0% { transform: scale(1); opacity: 0; }
+  30% { transform: scale(1.3); opacity: 1; }
+  60% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+@keyframe ring-expansion {
+  0% { width: 0; opacity: 1; }
+  100% { width: 200px; opacity: 0; }
+}
+
+@keyframe particle-fall {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100px) rotate(360deg); opacity: 0; }
+}
+
+.level-up-notification {
   position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1;
-  animation: orbite-etoiles 30s linear infinite;
-}
-
-@keyframes orbite-etoiles {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-.star {
-  position: absolute;
-  width: 2px;
-  height: 2px;
-  background: var(--accent-cyan);
-  border-radius: 50%;
-  opacity: 0.8;
-}
-
-/* HUD Header */
-.hud-header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  background: var(--bg-dark);
-  border-bottom: 1px solid var(--border-base);
-  z-index: 100;
-  padding: 1rem 2rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  transition: var(--transition);
-  backdrop-filter: blur(10px);
-}
-
-.logo {
-  font-size: 1.2rem;
-  font-weight: bold;
-  letter-spacing: 1px;
-  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-magenta));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.main-nav ul {
-  display: flex;
-  gap: 1.5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.main-nav a {
-  color: var(--fg-muted);
-  text-decoration: none;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  position: relative;
-  transition: var(--transition);
-}
-
-.main-nav a:hover {
-  color: var(--accent-cyan);
-}
-
-.main-nav a:hover::after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: var(--accent-cyan);
-}
-
-/* Container principal */
-.hud-container {
-  padding: 100px 2rem 2rem;
-  max-width: 1200px;
-  margin: 0 auto;
-  position: relative;
-  z-index: 1;
-}
-
-/* Section styles */
-section {
-  margin-bottom: 4rem;
-}
-
-/* Card panels */
-.card-panel {
-  background: var(--bg-card);
-  border: 1px solid var(--border-base);
-  border-radius: var(--radius);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(135deg, var(--theme-accent), var(--theme-accent-hover));
+  color: var(--bg-dark);
   padding: 1.5rem 2rem;
-  margin-bottom: 2rem;
-  transition: var(--transition);
-}
-
-.card-panel:hover {
-  border-color: var(--accent-cyan);
-  box-shadow: 0 0 20px rgba(0, 212, 255, 0.1);
-}
-
-/* Headings */
-.card-panel h2 {
-  font-size: 1.4rem;
-  color: var(--accent-cyan);
-  margin-top: 0;
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border-base);
-}
-
-/* Subtle */
-.card-panel .subtle {
-  color: var(--fg-muted);
-  font-size: 0.9rem;
-  margin-bottom: 1.5rem;
-}
-
-/* Badges */
-.badge {
-  display: inline-block;
-  padding: 0.2rem 0.6rem;
-  background: var(--bg-hover);
-  border: 1px solid var(--border-base);
-  border-radius: 4px;
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-bottom: 1rem;
-}
-
-.badge.important {
-  background: rgba(255, 89, 217, 0.15);
-  border-color: var(--accent-magenta);
-  color: var(--accent-magenta);
-}
-
-/* Lists */
-.list-features {
-  color: var(--fg-muted);
-  line-height: 2;
-}
-
-.list-features li {
-  padding-left: 1rem;
-  position: relative;
-}
-
-.list-features li::before {
-  content: '▸';
-  color: var(--accent-cyan);
-  position: absolute;
-  left: 0;
-}
-
-/* Accueil intro-blocs */
-.intro-blocs {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1rem;
-}
-
-.intro-bloc {
-  background: var(--bg-hover);
-  padding: 1rem;
-  border-radius: var(--radius);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  z-index: 9999;
+  animation: level-up 0.5s ease;
+  min-width: 200px;
   text-align: center;
 }
 
-.intro-bloc h3 {
-  color: var(--accent-cyan);
-  margin-bottom: 0.5rem;
+.level-up-notification h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
 }
 
-.intro-bloc p {
-  color: var(--fg-muted);
-  font-size: 0.9rem;
-}
-
-/* Personnage cards */
-.personnage-card {
-  background: var(--bg-hover);
-  border: 1px solid var(--border-base);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
-  transition: var(--transition);
-}
-
-.personnage-card:hover {
-  border-color: var(--accent-cyan);
-}
-
-.personnage-card h3 {
-  color: var(--accent-cyan);
-  margin-bottom: 0.5rem;
+.level-up-notification .new-grade {
+  margin: 0.5rem 0;
   font-size: 1.2rem;
 }
 
-.personnage-card small {
-  color: var(--fg-muted);
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  display: block;
-  margin-bottom: 0.5rem;
-}
-
-.personnage-card .progression-stats {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-  gap: 0.5rem;
-  margin-bottom: 1rem;
-}
-
-.personnage-card .stat {
-  background: var(--bg-dark);
-  padding: 0.5rem;
-  border-radius: 4px;
-  text-align: center;
-}
-
-.personnage-card .stat .valeur {
-  color: var(--accent-cyan);
-  font-weight: bold;
-  display: block;
-  margin-bottom: 0.2rem;
-}
-
-.personnage-card .stat .libelle {
-  color: var(--fg-muted);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-}
-
-.personnage-card .description-card {
-  color: var(--fg-primary);
-  font-size: 0.85rem;
-  line-height: 1.4;
-}
-
-.personnage-card .btn-view {
-  width: 100%;
-  padding: 0.5rem;
-  background: var(--accent-cyan);
+.level-up-notification .kiff-gain {
   color: var(--bg-dark);
-  border: none;
-  cursor: pointer;
-  font-size: 0.8rem;
-  margin-top: 0.5rem;
-  border-radius: 4px;
 }
 
-.personnage-card .btn-view:hover {
-  background: var(--accent-amber);
-}
-
-/* ========== BARRE RPG PERMANENTE ========== */
-.rpg-permanent-header {
+.level-up-particles {
   position: fixed;
   top: 0;
   left: 0;
-  right: 0;
-  background: rgba(10, 10, 15, 0.95);
-  border-bottom: 1px solid var(--border-base);
-  z-index: 2000;
-  padding: 0.8rem 1.5rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  backdrop-filter: blur(15px);
-  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
-}
-
-.rpg-header-left {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.rpg-title-zone {
-  display: flex;
-  flex-direction: column;
-}
-
-.rpg-title {
-  font-size: 1.3rem;
-  font-weight: bold;
-  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-amber));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  margin: 0;
-}
-
-.rpg-subtitle {
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--fg-muted);
-  margin: 0;
-}
-
-.rpg-header-center {
-  display: flex;
-  gap: 1.5rem;
-  align-items: center;
-}
-
-.rpg-xp-global, .rpg-xp-roleplay-solo, .rpg-xp-sociableur, .rpg-xp-loisirs {
-  flex: 0 0 150px;
-}
-
-.rpg-xp-label {
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--fg-muted);
-  margin-bottom: 0.3rem;
-  display: block;
-}
-
-.rpg-xp-bar-container {
   width: 100%;
-  height: 0.8rem;
-  background: var(--bg-dark);
-  border-radius: 4px;
-  overflow: hidden;
-  margin-top: 0.2rem;
-}
-
-.rpg-xp-bar {
   height: 100%;
-  width: 0%;
-  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-amber));
-  transition: width 0.3s ease;
+  pointer-events: none;
+  z-index: 9998;
 }
 
-.rpg-xp-value {
-  font-size: 0.65rem;
-  color: var(--fg-primary);
-  min-width: 2.5rem;
-  text-align: right;
-  margin-left: 0.5rem;
+.level-up-particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--theme-accent);
+  border-radius: 50%;
+  animation: particle-fall 1.5s ease-out infinite;
 }
 
-.rpg-character-info {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.rpg-character-portrait {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.2rem;
-}
-
-.rpg-character-icon {
-  font-size: 1.5rem;
-  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-magenta));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.rpg-character-name {
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--fg-primary);
-}
-
-.rpg-level-info {
-  display: flex;
-  gap: 1rem;
-  font-size: 0.65rem;
-  color: var(--fg-muted);
-}
-
-.rpg-level-info .rpg-eso-level,
-.rpg-level-info .rpg-kiff-level {
-  color: var(--fg-primary);
-}
-
-.rpg-theme-toggle {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.rpg-theme-select {
-  padding: 0.3rem 0.5rem;
-  font-size: 0.65rem;
-  background: var(--bg-hover);
-  border: 1px solid var(--border-base);
-  color: var(--fg-primary);
-  border-radius: 4px;
-  cursor: pointer;
-  appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M7 10l5 5 5-5z'%3E%3C/path%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 0.5rem center;
-}
-
-/* ========== ENSEMBLE SECTIONS ========== */
-.encyclopedia-filtres {
-  margin-bottom: 1rem;
-}
-
-.encyclopedia-filtres select {
-  background: var(--bg-hover);
-  border: 1px solid var(--border-base);
-  color: var(--fg-primary);
-  padding: 0.5rem;
-  font-size: 0.8rem;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.encyclopedia-section {
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border-base);
-}
-
-.encyclopedia-section h3 {
-  color: var(--accent-cyan);
-  font-size: 1.1rem;
-  margin-bottom: 0.5rem;
-}
-
-/* Quest list */
-.quests-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.quests-list .quest-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0.5rem 0;
-  border-bottom: 1px solid var(--border-base);
-  font-size: 0.8rem;
-}
-
-.quests-list .quest-item:last-child {
-  border-bottom: none;
-}
-
-.quests-list .quest-name {
-  color: var(--fg-primary);
-}
-
-/* Économie */
-.economy-filtres {
-  margin-bottom: 1rem;
-}
-
-.economy-filtres select {
-  background: var(--bg-hover);
-  border: 1px solid var(--border-base);
-  color: var(--fg-primary);
-  padding: 0.5rem;
-  font-size: 0.8rem;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.economy-section {
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border-base);
-}
-
-.economy-section h3 {
-  color: var(--accent-cyan);
-  font-size: 1.1rem;
-  margin-bottom: 0.5rem;
-}
-
-.economy-section h4 {
-  color: var(--accent-amber);
-  font-size: 1rem;
-  margin-bottom: 0.5rem;
-}
-
-.economy-section p {
-  color: var(--fg-primary);
-  margin-bottom: 0.5rem;
-}
-
-.economy-section ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.economy-section li {
-  margin-bottom: 0.5rem;
-  color: var(--fg-primary);
-}
-
-/* Forum */
-.forum-filtres {
-  margin-bottom: 1rem;
-}
-
-.forum-filtres select {
-  background: var(--bg-hover);
-  border: 1px solid var(--border-base);
-  color: var(--fg-primary);
-  padding: 0.5rem;
-  font-size: 0.8rem;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.forum-sujet {
-  background: var(--bg-card);
-  padding: 1rem;
-  margin-bottom: 1rem;
-  border-radius: var(--radius);
-  border: 1px solid var(--border-base);
-}
-
-.forum-sujet h4 {
-  color: var(--accent-cyan);
-  margin-bottom: 0.5rem;
-}
-
-.forum-sujet p {
-  color: var(--fg-muted);
-  margin-bottom: 0.5rem;
-}
-
-.forum-sujet .vue {
-  color: var(--fg-muted);
-  font-size: 0.8rem;
-}
-
-.forum-actions {
-  margin-top: 1rem;
-  display: flex;
-  gap: 0.5rem;
-}
-
-.forum-actions .btn {
-  padding: 0.5rem 1rem;
-  border: 1px solid var(--fg-muted);
-  color: var(--fg-primary);
-  background: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  transition: var(--transition);
-}
-
-.forum-actions .btn:hover {
-  border-color: var(--accent-cyan);
-  color: var(--accent-cyan);
-}
-
-.forum-actions .btn-new-post {
-  background: var(--accent-cyan);
-  color: var(--bg-dark);
-  border: none;
-}
-
-.forum-actions .btn-new-post:hover {
-  background: var(--accent-amber);
-}
-
-.forum-actions .btn-import,
-.forum-actions .btn-export {
-  background: var(--bg-hover);
-  border-color: var(--fg-muted);
-  color: var(--fg-primary);
-}
+/* Filament connections */
 
-/* Forum nouveau post */
-.forum-new-post input,
-.forum-new-post textarea {
-  width: 100%;
-  padding: 0.5rem;
-  background: var(--bg-hover);
-  border: 1px solid var(--border-base);
-  color: var(--fg-primary);
-  margin-bottom: 0.5rem;
-  border-radius: 4px;
+.filament-svg { overflow: hidden; }
+.filament {
+  stroke-dasharray: 5 5;
+  animation: filament-pulse 3s ease-in-out infinite;
 }
 
-.forum-actions .btn-save {
-  background: var(--accent-cyan);
-  color: var(--bg-dark);
-  border: none;
-  padding: 0.5rem 1rem;
-  cursor: pointer;
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  border-radius: 4px;
-  margin-top: 0.5rem;
+@keyframes filament-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
 }
 
-.forum-actions .btn-save:hover {
-  background: var(--accent-amber);
-}
-
-/* Loisirs Communs */
-.loisirs-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 1rem;
-}
-
-.loisir-card {
-  background: var(--bg-hover);
-  padding: 1rem;
-  border-radius: var(--radius);
-  border: 1px solid var(--border-base);
-  text-align: center;
-}
-
-.loisir-card h3 {
-  color: var(--accent-cyan);
-  margin-bottom: 0.5rem;
-}
-
-.loisir-card p {
-  color: var(--fg-muted);
-  margin-bottom: 1rem;
-}
-
-.loisir-card .progression {
-  text-align: left;
-}
-
-.loisir-card .barre-progression {
-  width: 100%;
-  height: 0.5rem;
-  background: var(--bg-dark);
-  border-radius: 4px;
-  overflow: hidden;
-  margin-bottom: 0.2rem;
-}
-
-.loisir-card .remplissage {
-  height: 100%;
-  background: var(--accent-cyan);
-  width: 0%;
-  transition: width 0.3s ease;
-}
-
-.loisir-card .pourcentage {
-  color: var(--fg-muted);
-  font-size: 0.7rem;
-  margin-top: 0.2rem;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .hud-header {
-    padding: 0.5rem 1rem;
-  }
-  
-  .main-nav ul {
-    display: none;
-  }
-  
-  .card-panel {
-    padding: 1rem;
-  }
-  
-  .encyclopedia-filtres select,
-  .economy-filtres select,
-  .forum-filtres select {
-    width: 100%;
-  }
-  
-  .rpg-permanent-header {
-    padding: 0.5rem 1rem;
-    gap: 0.5rem;
-  }
-  
-  .rpg-xp-global, .rpg-xp-roleplay-solo, .rpg-xp-sociableur, .rpg-xp-loisirs {
-    flex: 0 0 120px;
-  }
-  
-  .rpg-xp-value {
-    display: none;
-  }
-}
-
-@media (max-width: 480px) {
-  .hud-container {
-    padding: 60px 1rem 1rem;
-  }
-  
-  section {
-    margin-bottom: 2rem;
-  }
-  
-  .card-panel {
-    padding: 0.8rem;
-  }
-  
-  .hud-header {
-    padding: 0.3rem;
-  }
-  
-  .hud-footer {
-    font-size: 0.7rem;
-  }
-}
-
-/* Focus states */
-*:focus {
-  outline: 2px solid var(--accent-cyan);
-  outline-offset: 2px;
-}
-
-/* Reduced motion preference */
-@media (prefers-reduced-motion: reduce) {
-  .rpg-xp-bar,
-  .rpg-xp-bar-container .remplissage,
-  .black-hole-animation {
-    transition: none !important;
-    animation: none !important;
-  }
-  
-  .stars-orbit {
-    animation: none;
-  }
-}
-
-
-
-/* ========== NETWEB ESO ========== */
-.section-netweb {
-  padding: 1rem 0;
-}
-
-.btn-netweb-analyze {
-  width: 100%;
-  padding: 0.75rem;
-  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-magenta));
-  color: var(--bg-dark);
-  border: none;
-  border-radius: var(--radius);
-  cursor: pointer;
-  font-size: 0.85rem;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-bottom: 1rem;
-  transition: var(--transition);
-  box-shadow: 0 2px 10px rgba(0, 212, 255, 0.3);
-}
-
-.btn-netweb-analyze:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 20px rgba(0, 212, 255, 0.4);
-  background: linear-gradient(90deg, var(--accent-amber), var(--accent-magenta));
-}
-
-.netweb-controls {
-  background: var(--bg-card);
-  padding: 1rem;
-  border-radius: var(--radius);
-  border: 1px solid var(--border-base);
-  margin-bottom: 1rem;
-}
-
-.netweb-status {
-  color: var(--fg-muted);
-  margin-bottom: 0.5rem;
-  font-size: 0.8rem;
-}
-
-.netweb-results {
-  background: var(--bg-card);
-  border: 1px solid var(--border-base);
-  border-radius: var(--radius);
-  overflow: hidden;
-  margin-bottom: 1rem;
-}
-
-.netweb-loading {
-  padding: 2rem;
-  text-align: center;
-  color: var(--fg-muted);
-}
-
-.netweb-results-content {
-  padding: 1rem;
-}
-
-.netweb-result-item {
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--border-base);
-}
-
-.netweb-result-item:last-child {
-  border-bottom: none;
-}
-
-.netweb-result-item h4 {
-  color: var(--accent-cyan);
-  margin: 0 0 0.25rem 0;
-  font-size: 0.9rem;
-}
-
-.netweb-result-item .netweb-source {
-  color: var(--fg-muted);
-  font-size: 0.75rem;
-  margin-bottom: 0.25rem;
-}
-
-.netweb-result-item .netweb-date {
-  color: var(--fg-muted);
-  font-size: 0.7rem;
-  margin-bottom: 0.5rem;
-}
-
-.netweb-result-item .netweb-contenu {
-  color: var(--fg-primary);
-  font-size: 0.8rem;
-  line-height: 1.4;
-  margin: 0.25rem 0;
-}
-
-.netweb-result-item .btn-visite {
-  display: inline-block;
-  margin-top: 0.25rem;
-  padding: 0.3rem 0.5rem;
-  background: var(--accent-cyan);
-  color: var(--bg-dark);
-  border: none;
-  border-radius: 4px;
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  text-decoration: none;
-}
-
-.netweb-result-item .btn-visite:hover {
-  background: var(--accent-amber);
-  color: var(--bg-dark);
-}
-
-.netweb-kiff-connection {
-  background: var(--bg-hover);
-  padding: 1rem;
-  border-radius: var(--radius);
-  border: 1px solid var(--border-base);
-  margin-top: 1rem;
-}
-
-.netweb-kiff-connection h4 {
-  color: var(--accent-cyan);
-  margin: 0 0 0.5rem 0;
-  font-size: 0.9rem;
-}
-
-.netweb-kiff-connection .kiff-stats-mini {
-  margin: 0.5rem 0;
-  display: flex;
-  justify-content: space-between;
-}
-
-.netweb-kiff-connection .kiff-stat {
-  color: var(--fg-primary);
-  font-size: 0.8rem;
-}
-
-.btn-kiff-confirm {
-  width: 100%;
-  padding: 0.75rem;
-  background: var(--accent-amber);
-  color: var(--bg-dark);
-  border: none;
-  border-radius: var(--radius);
-  cursor: pointer;
-  font-size: 0.85rem;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-top: 0.5rem;
-  transition: var(--transition);
-}
-
-.btn-kiff-confirm:hover {
-  background: #ffb347;
-  box-shadow: 0 2px 10px rgba(255, 200, 89, 0.4);
-}
+/* Recalcul on resize */
+window.addEventListener('resize', recalcFilaments);
 
-/* Mode réduit */
-@media (max-width: 768px) {
-  .btn-netweb-analyze {
-    font-size: 0.75rem;
-    padding: 0.5rem;
-  }
-  
-  .netweb-kiff-connection {
-    padding: 0.75rem;
-  }
-  
-  .netweb-result-item .btn-visite {
-    display: block;
-    width: 100%;
-    margin-top: 0.5rem;
-  }
+function recalcFilaments() {
+  const filaments = document.querySelectorAll('.filament');
+  // Recalculate positions based on section positions
+  // This is a simplified version
+  const sections = document.querySelectorAll('.royal-panel');
+  sections.forEach((section, i) => {
+    const rect = section.getBoundingClientRect();
+    // Update filament connected to this section
+  });
 }

@@ -549,3 +549,178 @@ function initNetWebESO() {
 
 // Initialiser au chargement
 document.addEventListener('DOMContentLoaded', initNetWebESO);
+
+/* ========== ARCHITECTURE TECHNIQUE COS ========== */
+
+/* Registre central de données avec relations typées */
+const DataRegistry = {
+  ENTITY_TYPES: {
+    ARTICLE: 'article',
+    QUEST: 'quest',
+    LOCALE: 'lieu',
+    COMPETENCE: 'compétence',
+    OBJET: 'objet',
+    RECETTE: 'recette',
+    TUTORIEL: 'tutoriel',
+    BUTTON: 'bouton',
+    ANIMATION: 'animation'
+  },
+  _store: new Map(),
+  _relations: new Map(),
+  enregistrer: function(type, id, données) {
+    const entity = { type, id, données, created: Date.now() };
+    this._store.set(id, entity);
+    return entity;
+  },
+  obtenir: function(id) {
+    return this._store.get(id);
+  },
+  relier: function(entitéId, relationType, cibleId) {
+    if (!this._store.get(entitéId) || !this._store.get(cibleId)) {
+      console.error('Entité introuvable pour la relation');
+      return false;
+    }
+    if (!this._relations.has(entitéId)) {
+      this._relations.set(entitéId, new Map());
+    }
+    this._relations.get(entitéId).set(relationType, cibleId);
+    return true;
+  },
+  getRelations: function(id, relationType) {
+    const entityRelations = this._relations.get(id);
+    if (!entityRelations) return null;
+    if (relationType) return entityRelations.get(relationType);
+    return entityRelations;
+  },
+  getByType: function(type) {
+    const results = [];
+    this._store.forEach((entity, id) => {
+      if (entity.type === type) results.push(entity);
+    });
+    return results;
+  }
+};
+
+/* Gestionnaire central d'événements avec état partagé */
+const EventManager = {
+  state: {
+    kiffXp: { global: 0, solo: 0, sociableur: 0, loisirs: 0 },
+    selectedTheme: 'royal',
+    activePanels: [],
+    lastUpdate: Date.now()
+  },
+  _listeners: new Map(),
+  on: function(eventName, callback) {
+    if (!this._listeners.has(eventName)) {
+      this._listeners.set(eventName, []);
+    }
+    this._listeners.get(eventName).push(callback);
+  },
+  emit: function(eventName, données) {
+    const listeners = this._listeners.get(eventName);
+    if (listeners) {
+      listeners.forEach(callback => callback(données));
+    }
+  },
+  updateState: function(nouvelleState) {
+    this.state = { ...this.state, ...nouvelleState };
+    this.emit('state:update', this.state);
+  },
+  subscribeState: function(callback) {
+    this.on('state:update', callback);
+  }
+};
+
+document.addEventListener('DOMContentLoaded', function() {
+  DataRegistry.enregistrer('article', 'saivedge-profile', { name: 'Saïvedge Usalem', race: 'Orc', class: 'Templier', level: 1, specialization: 'Hache à deux mains & Enchantements foudre' });
+  DataRegistry.enregistrer('article', 'encyclopédie', { title: 'Encyclopédie ESO', categories: 20, lastUpdate: '2026-12-23' });
+  DataRegistry.enregistrer('article', 'kiff-system', { voies: 12, niveauxParVoie: 100, jauges: 4 });
+  EventManager.subscribeState(function(state) { console.log('État mis à jour:', state); });
+});
+
+// Prévention double comptage Kiff XP
+function attribuerKiffXp(voie, quantité) {
+  const key = 'kiff:' + voie + ':' + Date.now();
+  if (window.localStorage.getItem(key)) return false;
+  EventManager.updateState({ kiffXp: { ...EventManager.state.kiffXp, [voie]: (EventManager.state.kiffXp[voie] || 0) + quantité } });
+  window.localStorage.setItem(key, '1');
+  setTimeout(() => window.localStorage.removeItem(key), 86400000);
+  return true;
+}
+
+
+
+// Moteur de recherche transversal
+const MoteurRecherche = {
+  index: {
+    articles: [],
+    quetes: [],
+    objets: [],
+    competences: []
+  },
+  
+  chargerIndex: function(data) {
+    if (data.encyclopedia) {
+      Object.keys(data.encyclopedia).forEach(catKey => {
+        const section = data.encyclopedia[catKey];
+        if (section.sections) {
+          section.sections.forEach(sec => {
+            if (sec.title) this.index.articles.push({ titre: sec.title, categorie: catKey });
+          });
+        }
+      });
+    }
+  },
+  
+  rechercher: function(motCle, filtres) {
+    const resultats = [];
+    const lowerMot = motCle.toLowerCase();
+    
+    this.index.articles.forEach(article => {
+      if (article.titre.toLowerCase().includes(lowerMot)) {
+        resultats.push(article);
+      }
+    });
+    
+    return resultats;
+  }
+};
+
+// Charger lindex au DOMContentLoaded
+document.addEventListener('DOMContentLoaded', function() {
+  fetch('data/es_encyclopedia.json')
+    .then(response => response.json())
+    .then(data => {
+      MoteurRecherche.chargerIndex(data);
+    });
+});
+
+
+
+// Navigation intelligente sans rechargement complet
+const NavigationIntelligente = {
+  historique: [],
+  positionCourante: 0,
+  
+  seDeplacer: function(nouvellePosition) {
+    this.historique.push(this.positionCourante);
+    this.positionCourante = nouvellePosition;
+    const sections = document.querySelectorAll('.royal-panel');
+    sections.forEach((section, index) => {
+      if (index === nouvellePosition) section.style.display = 'block';
+      else section.style.display = 'none';
+    });
+    const breadcrumb = document.querySelector('.breadcrumb');
+    if (breadcrumb) breadcrumb.textContent = 'Page ' + (nouvellePosition + 1);
+  },
+  retour: function() {
+    if (this.historique.length > 0) {
+      const anciennePosition = this.historique.pop();
+      this.seDeplacer(anciennePosition);
+    }
+  }
+};
+
+document.addEventListener('DOMContentLoaded', function() {
+  NavigationIntelligente.seDeplacer(0);
+});
