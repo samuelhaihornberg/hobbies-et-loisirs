@@ -47,27 +47,27 @@
 
         <!-- Saï usalem (Argonien, Sorcier) -->
         <div class="rp-card">
-          <h4>Saï usalem <small>(Argonien, Sorcier, niv. 19-20)</small></h4>
+          <h4>Saï usalem <small>(Argonien, Sorcier, niv. 1-50)</small></h4>
           <div class="rp-fields">
             <div class="field">
               <label>Spécialité</label>
-              <span>Magie, exploration, combattre la magie par la magie</span>
+              <span>Maître en art magique, histoire de Tamriel</span>
             </div>
             <div class="field">
               <label>Centre d'intérêt</label>
-              <span>Ésotérisme, fantastique, Wonderland, recherche de trésors magiques/stats</span>
+              <span>Histoire ancienne, exploration des lieux magiques, Wonderland, étude des vestiges</span>
             </div>
             <div class="field">
-              <label>Enchantement & glyphes</label>
-              <span>Renforcement permanent</span>
+              <label>Recherche & Glyphes</label>
+              <span>Tout apprendre sur la magie, la quête de connaissances, statistiques magiques</span>
             </div>
           </div>
           <button class="btn-edit">Modifier</button>
         </div>
 
-        <!-- Saïvage samintox (Khajiit, Lame noire) -->
+        <!-- Saïvage samintox (Dragon Knight) -->
         <div class="rp-card">
-          <h4>Saïvage samintox <small>(Khajiit, Lame noire)</small></h4>
+          <h4>Saïvage samintox <small>(Dragon Knight)</small></h4>
           <div class="rp-fields">
             <div class="field">
               <label>Style</label>
@@ -85,21 +85,21 @@
           <button class="btn-edit">Modifier</button>
         </div>
 
-        <!-- Usalem leherault (Nordique, Templier) -->
+        <!-- Usalem leherault - Dragon Knight (remplacement) -->
         <div class="rp-card">
-          <h4>Usalem leherault <small>(Nordique, Templier)</small></h4>
+          <h4>Usalem leherault <small>(Nordique, Dragon Knight)</small></h4>
           <div class="rp-fields">
             <div class="field">
-              <label>Rôle</label>
-              <span>Solo de packs, arène PvE vétéran, hybride Tank/DPS équilibré</span>
+              <label>Style</label>
+              <span>Épreuves de force et combat pur, solo de packs, arène PvE vétéran</span>
             </div>
             <div class="field">
-              <label>Peut de magie</label>
-              <span>Peu de magie/cambriolage</span>
+              <label>Rôle Dragon Knight</label>
+              <span>Équipement 2H + Bouclier secondaire, focus boost stats et trésors vétérans</span>
             </div>
             <div class="field">
-              <label>Niveau 15 recommandé</label>
-              <span>Arme à une main + Bouclier en set secondaire (complémentaire à l'Arme à deux mains principale)</span>
+              <label>Veteran & Trésors</label>
+              <span>Amélioration continue stats, découverte trésors vétérans, boost puissance</span>
             </div>
           </div>
           <button class="btn-edit">Modifier</button>
@@ -112,7 +112,7 @@
         <div class="filters">
           <select class="filter-char">
             <option value="all">Tous les personnages</option>
-            <option value="Saï usalem">Saï usalem</option>
+            <option value="saï-usalem">Saï usalem</option>
             <option value="saïveg-samantox">Saïvage samintox</option>
             <option value="Usalem leherault">Usalem leherault</option>
           </select>
@@ -213,7 +213,7 @@
         <label for="perso-select">Personnage :</label>
         <select id="perso-select">
           <option value="Saï usalem">Saï usalem (Argonien, Sorcier)</option>
-          <option value="saïveg-samantox">Saïvage samintox (Khajiit, Lame noire)</option>
+          <option value="saïveg-samantox">Saïvage samintox (Dragon Knight)</option>
           <option value="Usalem leherault">Usalem leherault (Nordique, Templier)</option>
         </select>
       </div>
@@ -300,7 +300,71 @@
     </section>
   </main>
 
-  <footer class="hud-footer">
+  <!-- Section Collection ESO -->
+<section id="collection-system" class="card-panel">
+  <h2>Ma Collection ESO</h2>
+  
+  <!-- Résumé par personnage -->
+  <div class="collection-summary">
+    <div class="char-summary" data-persona="Saï usalem">
+      <h4>Saï usalem</h4>
+      <p>Gardés : <span class="kept-count">0</span></p>
+      <p>Vendus : <span class="sold-count">0</span></p>
+      <p>Utilisés : <span class="used-count">0</span></p>
+      <p>Total XP : <span class="xp-total">0</span></p>
+    </div>
+    
+    <div class="char-summary" data-persona="Saïvage samintox">
+      <h4>Saïvage samintox</h4>
+      <p>Gardés : <span class="kept-count">0</span></p>
+      <p>Vendus : <span class="sold-count">0</span></p>
+      <p>Utilisés : <span class="used-count">0</span></p>
+      <p>Total XP : <span class="xp-total">0</span></p>
+    </div>
+    
+    <div class="char-summary" data-persona="Usalem leherault">
+      <h4>Usalem leherault</h4>
+      <p>Gardés : <span class="kept-count">0</span></p>
+      <p>Vendus : <span class="sold-count">0</span></p>
+      <p>Utilisés : <span class="used-count">0</span></p>
+      <p>Total XP : <span class="xp-total">0</span></p>
+    </div>
+  </div>
+  
+  <!-- Onglets de catégorie -->
+  <div class="collection-tabs">
+    <button class="tab active" data-category="weapons">Armes</button>
+    <button class="tab" data-category="armor">Armures</button>
+    <button class="tab" data-category="materials">Matériaux</button>
+    <button class="tab" data-category="mounts">Montures</button>
+  </div>
+  
+  <!-- Liste par catégorie -->
+  <div class="collection-lists">
+    <div class="collection-list" data-category="weapons">
+      <h3>Armes <span class="collection-progress">0/50</span></h3>
+      <ul class="collection-items">
+        <!-- Items générés par JS -->
+      </ul>
+    </div>
+    
+    <div class="collection-list" data-category="armor">
+      <h3>Armures <span class="collection-progress">0/40</span></h3>
+      <ul class="collection-items"></ul>
+    </div>
+    
+    <div class="collection-list" data-category="materials">
+      <h3>Matériaux <span class="collection-progress">0/100</span></h3>
+      <ul class="collection-items"></ul>
+    </div>
+    
+    <div class="collection-list" data-category="mounts">
+      <h3>Montures <span class="collection-progress">0/50</span></h3>
+      <ul class="collection-items"></ul>
+    </div>
+  </div>
+</section>
+<footer class="hud-footer">
     <p>Hobbies & Loisirs — Suivi ESO & Gaming Personnel</p>
     <p>Données sauvegardées dans localStorage</p>
   </footer>
