@@ -8,6 +8,8 @@ document.addEventListener('DOMContentLoaded', function () {
   loadCharacters();
   loadEncyclopedia();
   loadEconomy();
+  loadRPLeveling();
+  loadCommonHobbies();
 });
 
 // === Données des Personnages (JSON Modulaire) ===
@@ -56,7 +58,6 @@ function displayEncyclopedia(encyclopedia) {
   const filter = document.getElementById('encyclopedia-filter');
   if (!filter) return;
   
-  // Afficher tout au départ
   let currentCategory = 'tout';
   
   filter.addEventListener('change', function () {
@@ -66,7 +67,7 @@ function displayEncyclopedia(encyclopedia) {
   
   // Render initial
   renderEncyclopediaCategory(encyclopedia, currentCategory);
-});
+}
 
 function renderEncyclopediaCategory(encyclopedia, category) {
   const content = document.getElementById('encyclopedia-content');
@@ -75,7 +76,6 @@ function renderEncyclopediaCategory(encyclopedia, category) {
   content.innerHTML = '';
   
   if (category === 'tout') {
-    // Afficher toutes les catégories
     const categories = Object.keys(encyclopedia);
     categories.forEach(catKey => {
       const section = encyclopedia[catKey];
@@ -204,20 +204,30 @@ function renderEconomyCategory(economy, category) {
         const h4 = document.createElement('h4');
         h4.textContent = section.systemes.title;
         div.appendChild(h4);
-        const p = document.createElement('p');
-        p.innerHTML = section.systemes.description;
-        div.appendChild(p);
-        const ul = document.createElement('ul');
-        Object.keys(section.systemes.marchands_pnj).forEach(key => {
-          const li = document.createElement('li');
-          li.innerHTML = `<strong>${key}:</strong> ${section.systemes.marchands_pnj[key]} <em>(limites: ${section.systemes.marchands_pnj[key].limites})</em>`;
-          ul.appendChild(li);
-        });
-        Object.keys(section.systemes.guildes_marchandes).forEach(key => {
-          const li = document.createElement('li');
-          li.innerHTML = `<strong>${key}:</strong> ${section.systemes.guildes_marchandes[key]} <em>(condition: ${section.systemes.guildes_marchandes[key].condition})</em>`;
-          ul.appendChild(li);
-        });
+        if (section.systemes.marchands_pnj) {
+          const p = document.createElement('p');
+          p.innerHTML = section.systemes.marchands_pnj.description;
+          div.appendChild(p);
+          const ul = document.createElement('ul');
+          Object.keys(section.systemes.marchands_pnj).forEach(key => {
+            const li = document.createElement('li');
+            li.innerHTML = `<strong>${key}:</strong> ${section.systemes.marchands_pnj[key]} <em>(limites: ${section.systemes.marchands_pnj[key].limites})</em>`;
+            ul.appendChild(li);
+          });
+          div.appendChild(ul);
+        }
+        if (section.systemes.guildes_marchandes) {
+          const p = document.createElement('p');
+          p.innerHTML = section.systemes.guildes_marchandes.description;
+          div.appendChild(p);
+          const ul = document.createElement('ul');
+          Object.keys(section.systemes.guildes_marchandes).forEach(key => {
+            const li = document.createElement('li');
+            li.innerHTML = `<strong>${key}:</strong> ${section.systemes.guildes_marchandes[key]} <em>(condition: ${section.systemes.guildes_marchandes[key].condition})</em>`;
+            ul.appendChild(li);
+          });
+          div.appendChild(ul);
+        }
         const h5 = document.createElement('h5');
         h5.textContent = "Système équivalent hôtel des ventes";
         div.appendChild(h5);
@@ -403,59 +413,219 @@ function renderEconomyCategory(economy, category) {
   }
 }
 
-// === Forum & Blog ESO ===
-document.addEventListener('DOMContentLoaded', function () {
-  loadForum();
-});
+// === Système de Leveling Roleplay ===
+function loadRPLeveling() {
+  fetch('data/rp_leveling.json')
+    .then(response => response.json())
+    .then(data => {
+      displayRPLeveling(data.rp_leveling);
+    })
+    .catch(error => console.error('Erreur chargement RP Leveling:', error));
+}
 
-function loadForum() {
-  // Donnéesforum simulées - en production, chargement depuis API ou fichier JSON
-  const forumsSujets = [
-    { id: 1, titre: "Guide Nightblade Vétéran", auteur: "PlayerX", date: "Hier", vue: 125, contenu: "Guide complet Nightblade en mode vétéran avec build DPS..." },
-    { id: 2, titre: "Meilleures builds Sorcier", auteur: "MageMaster", date: "2 jours avant", vue: 234, contenu: "Les meilleures builds Sorcier pour le PvE et le PvP..." },
-    { id: 3, titre": "Farm donjons vétéran efficacement", auteur: "FarmerPro", date: "3 jours avant", vue: 89, contenu: "Comment farmers les donjons vétéran rapidement avec un groupe..." }
-  ];
+function displayRPLeveling(rpLeveling) {
+  // Initialiser le système XP Roleplay
+  initRPLevelingSystem(rpLeveling);
   
-  const forumContent = document.getElementById('forum-content');
-  const forumFilter = document.getElementById('forum-filter');
+  // Afficher les arbres de progression par personnage
+  displayRPCharacters(rpLeveling);
+}
+
+// Initialiser le système XP Roleplay
+function initRPLevelingSystem(rpLeveling) {
+  const general = rpLeveling.general;
   
-  if (!forumContent || !forumFilter) return;
+  // Stocker les données dans localStorage
+  const storageKey = 'rpg_leveling_system';
+  const storedData = localStorage.getItem(storageKey);
+  let systemData = storedData ? JSON.parse(storedData) : {
+    xp: 0,
+    niveau: 1,
+    palier: "apprenti",
+    medaille: "Apprenti",
+    objectifs: [],
+    checkpoints: [],
+    grades: general.xp_base_par_niveau,
+    gradesNames: general.joueur,
+    objectifsParPalier: general.objectifs_par_palier
+  };
   
-  function afficherSujets(sujets) {
-    forumContent.innerHTML = '';
-    sujets.forEach(sujet => {
-      const div = document.createElement('div');
-      div.className = 'forum-sujet';
-      div.innerHTML = `
-        <h4>${sujet.titre}</h4>
-        <p><auteur>${sujet.auteur}</em>, <date>${sujet.date}</em>, <vue>${sujet.vue} vues</p>
-        <p>${sujet.contenu.substring(0, 200)}...</p>
-        <button class="btn-lire-plus">Lire plus</button>
-      `;
-      forumContent.appendChild(div);
-    });
+  // Si des données existent, les merged avec les nouvelles
+  if (storedData) {
+    // Fusionner les progrès existants
+    if (storedData.xp !== undefined) systemData.xp = storedData.xp;
+    if (storedData.niveau !== undefined) systemData.niveau = storedData.niveau;
+    if (storedData.palier !== undefined) systemData.palier = storedData.palier;
+    if (storedData.medaille !== undefined) systemData.medaille = storedData.medaille;
+    if (storedData.checkpoints !== undefined) systemData.checkpoints = storedData.checkpoints;
   }
   
-  afficherSujets(forumsSujets);
+  // Sauvegarder
+  localStorage.setItem(storageKey, JSON.stringify(systemData));
   
-  forumFilter.addEventListener('change', function () {
-    // Filtre simulé - en production, filtre réel sur les données
-    afficherSujets(forumsSujets);
+  // Mettre à jour l'interface
+  updateRPLevelingUI(systemData);
+  
+  // Retourner le système pour utilisation
+  window.rpLevelingSystem = systemData;
+  return systemData;
+}
+
+// Afficher les arbres de progression par personnage
+function displayRPCharacters(rpLeveling) {
+  const container = document.querySelector('.rp-zone');
+  if (!container) return;
+  
+  container.innerHTML = '';
+  
+  // Pour chaque personnage, afficher les paliers
+  const personnages = {
+    'saï-usalem': rpLeveling.personnages['saï-usalem'],
+    'saïvage-samintox': rpLeveling.personnages['saïvage-samintox'],
+    'usalem-leherault': rpLeveling.personnages['usalem-leherault']
+  };
+  
+  Object.values(personnages).forEach(personnage => {
+    const personnageDiv = document.createElement('div');
+    personnageDiv.className = 'rp-personnage';
+    personnageDiv.innerHTML = `
+      <h3>${personnage.name} <small>${personnage.race} ${personnage.class}</small></h3>
+      <p class="rp-focus">Focus: ${personnage.rp_focus}</p>
+      ${personnage.paliers.map(palier => `
+        <div class="rp-palier">
+          <h4>Palier ${palier.palier}: ${palier.titre}</h4>
+          <p>Niveaux: ${palier.niveaux}</p>
+          <ul>
+            ${palier.objectifs.map(obj => `<li><input type="checkbox" class="rp-objectif" data-palier="${palier.palier}" data-objectif="${obj}">${obj}</li>`).join('')}
+          </ul>
+          <div class="rp-recompenses">
+            <strong>XP Roleplay:</strong> ${palier.xp_roleplay}<br>
+            <strong>XP Officiel ESO:</strong> ${palier.xp_officiel_eso}<br>
+            <strong>Récompenses:</strong> ${palier.recompenses.xp} XP, ${palier.recompenses.or} Or
+          </div>
+        </div>
+      `).join('')}
+    `;
+    container.appendChild(personnageDiv);
+  });
+  
+  // Ajouter les écouteurs d'événements pour les checkboxes
+  setupRPChecklist();
+}
+
+// Mettre à jour l'interface XP Roleplay
+function updateRPLevelingUI(systemData) {
+  const xpBar = document.querySelector('.xp-bar');
+  const xpText = document.querySelector('.xp-text');
+  const grade = document.querySelector('.grade');
+  const medaille = document.querySelector('.medaille');
+  const objectifs = document.querySelector('.xp-objectifs');
+  const checklist = document.querySelector('.xp-checklist');
+  
+  if (!xpBar || !xpText || !grade || !medaille || !objectifs || !checklist) return;
+  
+  // Calculer le pourcentage de progression
+  const progression = (systemData.xp / 100) * 100;
+  xpBar.style.width = `${progression}%`;
+  xpText.textContent = `XP: ${systemData.xp} / 100`;
+  
+  // Déterminer le grade et la médaille
+  const gradeName = systemData.palier || "apprenti";
+  const medalName = systemData.medaille || "Apprenti";
+  grade.textContent = `Grade: ${gradeName}`;
+  medaille.textContent = `Médaille: ${medalName}`;
+  
+  // Afficher les objectifs
+  objectifs.innerHTML = `<strong>Objectif: ${systemData.objectifs.length} / ${5} objets</strong>`;
+  
+  // Vider et afficher la checklist
+  checklist.innerHTML = '';
+  systemData.objectifs.forEach((objectif, index) => {
+    const div = document.createElement('div');
+    div.innerHTML = `<input type="checkbox" class="rp-checklist-item" data-index="${index}" ${systemData.objectifs.includes(index) ? 'checked' : ''} data-objectif="${objectif}">${objectif}`;
+    checklist.appendChild(div);
   });
 }
 
-// Export/Import fonctionnalités
+// Setup checklist événements
+function setupRPChecklist() {
+  const checkboxes = document.querySelectorAll('.rp-objectif');
+  checkboxes.forEach(cb => {
+    cb.addEventListener('change', function() {
+      // Mettre à jour le système XP
+      const palier = this.dataset.palier;
+      const objectif = this.dataset.objectif;
+      
+      // Dans une implémentation complète, ceci mettrait à jour
+      // le système XP global et sauvegarderait dans localStorage
+      console.log(`Palier ${palier}, Objectif: ${objectif}, ${this.checked ? 'coché' : 'décoché'}`);
+    });
+  });
+  
+  //Checkboxes de la checklist XP
+  const xpCheckboxes = document.querySelectorAll('.rp-checklist-item');
+  xpCheckboxes.forEach(cb => {
+    cb.addEventListener('change', function() {
+      // Mettre à jour le système XP
+      const index = this.dataset.index;
+      console.log(`Checklist XP index: ${index}, ${this.checked ? 'coché' : 'décoché'}`);
+    });
+  });
+}
+
+// Charger les loisirs communs
+function loadCommonHobbies() {
+  const hobbies = [
+    { name: "Sociableur", progress: 0 },
+    { name: "Pêcheur", progress: 0 },
+    { name: "Cuisinier", progress: 0 },
+    { name: "Récolteur", progress: 0 },
+    { name: "Alchimiste", progress: 0 },
+    { name: "Enchanteur", progress: 0 }
+  ];
+  
+  // Sauvegarder dans localStorage
+  localStorage.setItem('common_hobbies', JSON.stringify(hobbies));
+  
+  // Afficher les progressions
+  displayCommonHobbies(hobbies);
+}
+
+// Afficher les loisirs communs
+function displayCommonHobbies(hobbies) {
+  const container = document.querySelector('.loisirs-grid');
+  if (!container) return;
+  
+  container.innerHTML = '';
+  
+  hobbies.forEach(hobby => {
+    const card = document.createElement('div');
+    card.className = 'loisir-card';
+    card.innerHTML = `
+      <h3>${hobby.name}</h3>
+      <p>Progression: 0%</p>
+      <div class="progression">
+        <div class="barre-progression">
+          <div class="remplissage" style="width: 0%;"></div>
+        </div>
+        <span class="pourcentage">0%</span>
+      </div>
+    `;
+    container.appendChild(card);
+  });
+}
+
+// Exporter les données de sauvegarde
 function exportDonnees() {
   const donnees = {
-    personnages: CHARACTER_DB,
-    progression: PROGRESSION_DB,
-    collection: COLLECTION_DB
+    rpLeveling: window.rpLevelingSystem,
+    commonHobbies: JSON.parse(localStorage.getItem('common_hobbies') || '[]')
   };
   const blob = new Blob([JSON.stringify(donnees, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = 'hobbies-eso-sauvegarde.json';
+  a.download = 'hobbies-eso-rp-sauvegarde.json';
   a.click();
   URL.revokeObjectURL(url);
 }

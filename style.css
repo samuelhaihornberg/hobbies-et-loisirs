@@ -279,6 +279,104 @@ section {
   background: var(--accent-amber);
 }
 
+/* RP Leveling */
+.rp-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+}
+
+.rp-tab {
+  background: var(--bg-hover);
+  border: 1px solid var(--border-base);
+  color: var(--fg-primary);
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+  border-radius: 4px 4px 0 0;
+}
+
+.rp-tab.active {
+  border-bottom: none;
+  background: var(--bg-dark);
+}
+
+.rp-zone {
+  min-height: 400px;
+  background: var(--bg-card);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0 var(--radius) var(--radius) var(--radius);
+  border: 1px solid var(--border-base);
+}
+
+.rp-xp-system {
+  background: var(--bg-hover);
+  padding: 1rem;
+  border-radius: var(--radius);
+  margin-top: 1rem;
+}
+
+.xp-progress {
+  width: 100%;
+  height: 1.5rem;
+  background: var(--bg-dark);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.xp-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-amber));
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.xp-text {
+  text-align: center;
+  padding: 0.2rem 0;
+  color: var(--fg-primary);
+  font-size: 0.7rem;
+}
+
+.xp-details {
+  color: var(--fg-muted);
+  font-size: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+
+.xp-checklist {
+  margin-top: 0.5rem;
+}
+
+.xp-checklist input {
+  margin-right: 0.2rem;
+}
+
+.xp-checklist label {
+  color: var(--fg-primary);
+  font-size: 0.7rem;
+}
+
+.btn-save-xp {
+  width: 100%;
+  padding: 0.5rem;
+  background: var(--accent-cyan);
+  color: var(--bg-dark);
+  border: none;
+  cursor: pointer;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+}
+
+.btn-save-xp:hover {
+  background: var(--accent-amber);
+}
+
 /* Encyclopédie */
 .encyclopedia-filtres {
   margin-bottom: 1rem;
@@ -465,6 +563,57 @@ section {
 
 .forum-actions .btn-save:hover {
   background: var(--accent-amber);
+}
+
+/* Loisirs Communs */
+.loisirs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.loisir-card {
+  background: var(--bg-hover);
+  padding: 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-base);
+  text-align: center;
+}
+
+.loisir-card h3 {
+  color: var(--accent-cyan);
+  margin-bottom: 0.5rem;
+}
+
+.loisir-card p {
+  color: var(--fg-muted);
+  margin-bottom: 1rem;
+}
+
+.loisir-card .progression {
+  text-align: left;
+}
+
+.loisir-card .barre-progression {
+  width: 100%;
+  height: 0.5rem;
+  background: var(--bg-dark);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.2rem;
+}
+
+.loisir-card .remplissage {
+  height: 100%;
+  background: var(--accent-cyan);
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.loisir-card .pourcentage {
+  color: var(--fg-muted);
+  font-size: 0.7rem;
+  margin-top: 0.2rem;
 }
 
 /* Responsive */

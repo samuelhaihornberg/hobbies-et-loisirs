@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" dir="tltr">
+<html lang="fr" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,9 +16,11 @@
       <ul>
         <li><a href="#accueil" class="active">Accueil</a></li>
         <li><a href="#personnages">Personnages</a></li>
+        <li><a href="#rp-leveling">RP Leveling</a></li>
         <li><a href="#encyclopedie">Encyclopédie</a></li>
         <li><a href="#economie">Économie</a></li>
         <li><a href="#forum">Forum & Blog</a></li>
+        <li><a href="#loisirs">Loisirs Communs</a></li>
       </nav>
     </nav>
   </header>
@@ -28,7 +30,7 @@
     <section id="accueil" class="card-panel">
       <h2>Bienvenue sur le Guide ESO Interactif</h2>
       <p class="subtle">Guide RPG complet du niveau 1 à 50 pour vos trois personnages</p>
-      <div class "intro-blocs">
+      <div class="intro-blocs">
         <div class="intro-bloc">
           <h3>Saï Usalem</h3>
           <p>Argonian | Sorcier | Apprenti</p>
@@ -53,8 +55,8 @@
       
       <!-- Saï usalem -->
       <div class="personnage-card" data-personnage="saï-usalem">
-        <h3>Saï Usalem <small>(Argonian, Sorcier, Apprenti)</small></small></h3>
-        <div class "progression-stats">
+        <h3>Saï Usalem <small>(Argonian, Sorcier, Apprenti)</small></h3>
+        <div class="progression-stats">
           <div class="stat">
             <span class="valeur">1-50</span>
             <span class="libelle">Niveaux</span>
@@ -92,7 +94,7 @@
           </div>
         </div>
         <div class="description-card">
-          <p>Mode fufu : chasse au trésor épique, donjons direct vers trésors cachés, mobs ciblés, bestioles à chasser, but: collectionner l'épic même s'il kill ce qu'il a kill avec son chevalier dragon en épreuve de force.</p>
+          <p>Mode fufu : chasse au trésor épique, donjons direct vers trésors cachés, mobs ciblés, bestioles à chasser</p>
         </div>
         <button class="btn-view" data-charge="saïvage-samintox">Voir la progression détaillée</button>
       </div>
@@ -115,9 +117,47 @@
           </div>
         </div>
         <div class="description-card">
-          <p>Épreuves de force vétérans, combat rapproché, boss, donjons, forge, équipement lourd et maîtrise des armes. Guerrier DPS résistant, combat rapproché.</p>
+          <p>Épreuves de force vétérans, combat rapproché, boss, donjons, forge, équipement lourd et maîtrise des armes</p>
         </div>
         <button class="btn-view" data-charge="usalem-leherault">Voir la progression détaillée</button>
+      </div>
+    </section>
+
+    <!-- Section RP Leveling -->
+    <section id="rp-leveling" class="card-panel">
+      <h2>Système de Leveling Roleplay</h2>
+      <p class="subtle">XP Roleplay personnalisé, distinct de l'XP officielle ESO, avec grades, médailles, objectifs, statistiques et cases à cocher</p>
+      
+      <!-- Onglets personnages -->
+      <div class="rp-tabs">
+        <button class="rp-tab active" data-personnage="saï-usalem">Saï Usalem</button>
+        <button class="rp-tab" data-personnage="saïvage-samintox">Saïvage Samintox</button>
+        <button class="rp-tab" data-personnage="usalem-leherault">Usalem leherault</button>
+      </div>
+      
+      <!-- Zone de affichage RP -->
+      <div class="rp-zone">
+        <!-- Contenu chargé par JS -->
+      </div>
+      
+      <!-- Système XP Roleplay -->
+      <div class="rp-xp-system">
+        <h3>Système XP Roleplay</h3>
+        <div class="xp-progress">
+          <div class="xp-bar" style="width: 0%;" aria-valuenow="0" aria-min="0" aria-max="100"></div>
+          <span class="xp-text">XP: 0 / 100</span>
+        </div>
+        <div class="xp-details">
+          <span class="grade">Grade: Apprenti</span>
+          <span class="medaille">Médaille: Apprenti</span>
+        </div>
+        <div class="xp-objectifs">
+          <span class="objectif">Objectif: 0 / 5 objets</span>
+        </div>
+        <div class="xp-checklist">
+          <!-- Checkboxes chargées par JS -->
+        </div>
+        <button class="btn-save-xp">Sauvegarder XP</button>
       </div>
     </section>
 
@@ -156,7 +196,7 @@
     <!-- Section Économie -->
     <section id="economie" class="card-panel">
       <h2>Encyclopédie Économique ESO</h2>
-      <div class "economy-filtres">
+      <div class="economy-filtres">
         <select id="economy-filter">
           <option value="tout">Tout afficher</option>
           <option value="quest-rewards">Récompenses de quêtes</option>
@@ -189,7 +229,7 @@
       <div id="forum-content">
         <!-- Contenu chargé par JS -->
       </div>
-      <div class "forum-actions">
+      <div class="forum-actions">
         <button class="btn-new-post">Nouvel article</button>
         <button class="btn-import">Importer sauvegarde</button>
         <button class="btn-export">Exporter sauvegarde</button>
@@ -197,12 +237,80 @@
     </section>
   </main>
 
-  <footer class="hud-footer">
-    <p>Hobbies & Loisirs - Guide ESO Interactif</p>
-    <p>Données sauvegardées dans localStorage | Export/JSON compatible</p>
-  </footer>
+  <!-- Section Loisirs Communs -->
+  <section id="loisirs" class="card-panel">
+    <h2>Six Loisirs Communs</h2>
+    <div class "loisirs-grid">
+      <div class="loisir-card">
+        <h3>Sociableur</h3>
+        <p>Rejoindre guildes, événements communautaires, activités sociales</p>
+        <div class="progression">
+          <div class="barre-progression">
+            <div class="remplissage" style="width: 0%;"></div>
+          </div>
+          <span class="pourcentage">0%</span>
+        </div>
+      </div>
+      <div class="loisir-card">
+        <h3>Pêcheur</h3>
+        <p>Fishing spots, espèces de poissons, techniques, conservation</div>
+        <div class="progression">
+          <div class="barre-progression">
+            <div class="remplissage" style="width: 0%;"></div>
+          </div>
+          <span class="pourcentage">0%</span>
+        </div>
+      </div>
+      <div class="loisir-card">
+        <h3>Cuisinier</h3>
+        <p>Recettes, ingrédients, effets des plats, conservation</div>
+        <div class="progression">
+          <div class="barre-progression">
+            <div class="remplissage" style="width: 0%;"></div>
+          </div>
+          <span class="pourcentage">0%</span>
+        </div>
+      </div>
+      <div class="loisir-card">
+        <h3>Récolteur</h3>
+        <p>Mines, herbes, ressources naturelles, circuits de farm</div>
+        <div class="progression">
+          <div class="barre-progression">
+            <div class="remplissage" style="width: 0%;"></div>
+          </div>
+          <span class="pourcentage">0%</span>
+        </div>
+      </div>
+      <div class="loisir-card">
+        <h3>Alchimiste</h3>
+        <p>Potions, consommables, recettes, ingrédients, effets</div>
+        <div class="progression">
+          <div class="barre-progression">
+            <div class="remplissage" style="width: 0%;"></div>
+          </div>
+          <span class="pourcentage">0%</span>
+        </div>
+      </div>
+      <div class="loisir-card">
+        <h3>Enchanteur</h3>
+        <p>Enchantements, glyphes, runes, amélioration équipement</div>
+        <div class="progression">
+          <div class="barre-progression">
+            <div class="remplissage" style="width: 0%;"></div>
+          </div>
+          <span class="pourcentage">0%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-  <script src="script.js"></script>
-  <script src="data.js"></script>
+<footer class="hud-footer">
+  <p>Hobbies & Loisirs - Guide ESO Interactif</p>
+  <p>Données sauvegardées dans localStorage | Export/JSON compatible</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="data.js"></script>
 </body>
 </html>
