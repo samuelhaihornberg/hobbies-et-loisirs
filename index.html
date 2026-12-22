@@ -10,6 +10,87 @@
   <!-- Micro-grille de fond -->
   <div class="grid-overlay"></div>
 
+  <!-- === BARRE RP IMPERMANENT EN HAUT === -->
+  <div class="rpg-header">
+    <div class="rpg-header-left">
+      <div class="rpg-header-title">
+        <span class="rpg-title-text">KIFF STATION</span>
+        <span class="rpg-subtitle">RP Leveling System</span>
+      </div>
+      <div class="rpg-header-identity">
+        <span class="rpg-player-name">Saï Usalem</span>
+        <span class="rpg-level-indicator">Niveau 1</span>
+      </div>
+    </div>
+    <div class="rpg-header-center">
+      <!-- Kiff XP Global -->
+      <div class="rpg-xp-global">
+        <span class="rpg-xp-label">Kiff XP Global</span>
+        <div class="rpg-xp-bar-container">
+          <div class="rpg-xp-bar" id="rpg-xp-global-bar" style="width: 0%;"></div>
+        </div>
+        <span class="rpg-xp-value" id="rpg-xp-global-value">0</span> / 100
+      </div>
+    </div>
+    <div class="rpg-header-center">
+      <!-- Kiff XP Roleplay Solo -->
+      <div class="rpg-xp-solo">
+        <span class="rpg-xp-label">Kiff XP Solo</span>
+        <div class="rpg-xp-bar-container">
+          <div class="rpg-xp-bar" id="rpg-xp-solo-bar" style="width: 0%;"></div>
+        </div>
+        <span class="rpg-xp-value" id="rpg-xp-solo-value">0</span> / 100
+      </div>
+    </div>
+    <div class="rpg-header-center">
+      <!-- Kiff XP Sociableur -->
+      <div class="rpg-xp-social">
+        <span class="rpg-xp-label">Kiff XP Sociableur</span>
+        <div class="rpg-xp-bar-container">
+          <div class="rpg-xp-bar" id="rpg-xp-social-bar" style="width: 0%;"></div>
+        </div>
+        <span class="rpg-xp-value" id="rpg-xp-social-value">0</span> / 100
+      </div>
+    </div>
+    <div class="rpg-header-center">
+      <!-- Kiff XP Loisirs -->
+      <div class="rpg-xp-loisirs">
+        <span class="rpg-xp-label">Kiff XP Loisirs</span>
+        <div class="rpg-xp-bar-container">
+          <div class="rpg-xp-bar" id="rpg-xp-loisirs-bar" style="width: 0%;"></div>
+        </div>
+        <span class="rpg-xp-value" id="rpg-xp-loisirs-value">0</span> / 100
+      </div>
+    </div>
+    <div class="rpg-header-right">
+      <div class="rpg-character-badge" id="rpg-character-badge">
+        <span class="rpg-character-icon">☆</span>
+        <span class="rpg-character-name">Saï Usalem</span>
+      </div>
+      <div class="rpg-theme-toggle">
+        <select class="rpg-theme-select" id="rpg-theme-select">
+          <option value="royal">Royal</option>
+          <option value="celte">Celte</option>
+          <option value="elfe">Elfe</option>
+          <option value="feerique">Féerique</option>
+          <option value="demoniaque">Démon</option>
+          <option value="orc">Orc</option>
+          <option value="troll">Troll</option>
+          <option value="dragon">Dragon</option>
+          <option value="divin">Divin</option>
+          <option value="astral">Astral</option>
+          <option value="wonderland">Wonderland</option>
+          <option value="multivers">Multivers</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- === FIN BARRE RP === -->
+
+  <!-- Micro-grille de fond -->
+  <div class="grid-overlay"></div>
+
   <header class="hud-header">
     <div class="logo">Hobbies & Loisirs</div>
     <nav class="main-nav">
@@ -20,8 +101,8 @@
         <li><a href="#encyclopedie">Encyclopédie</a></li>
         <li><a href="#economie">Économie</a></li>
         <li><a href="#forum">Forum & Blog</a></li>
-        <li><a href="#loisirs">Loisirs Communs</a></li>
-      </nav>
+        <li><a href="#loisirs">Loisirs</a></li>
+      </ul>
     </nav>
   </header>
 
@@ -34,17 +115,14 @@
         <div class="intro-bloc">
           <h3>Saï Usalem</h3>
           <p>Argonian | Sorcier | Apprenti</p>
-          <p>Exploration, magie ancestrale, histoire de Tamriel</p>
         </div>
         <div class="intro-bloc">
           <h3>Saïvage Samintox</h3>
           <p>Khajiit | Lame noire | Vétéran/Vestige</p>
-          <p>Mode fufu, chasseur de trésors, monstres épiques</p>
         </div>
         <div class="intro-bloc">
           <h3>Usalem leherault</h3>
           <p>Nordique | Dragon Chevalier | Vétéran/Vestige</p>
-          <p>Épreuves de force, boss, donjons, forge</p>
         </div>
       </div>
     </section>
@@ -111,7 +189,7 @@
             <span class="valeur">10 chapitres</span>
             <span class="libelle">Progression</span>
           </div>
-          <div class="stat">
+          <div class-ckeckpoint>
             <span class="valeur">Vétéran/Vestige</span>
             <span class="libelle">Difficulté</span>
           </div>
@@ -144,7 +222,7 @@
       <div class="rp-xp-system">
         <h3>Système XP Roleplay</h3>
         <div class="xp-progress">
-          <div class="xp-bar" style="width: 0%;" aria-valuenow="0" aria-min="0" aria-max="100"></div>
+          <div class="xp-bar" id="rpg-xp-progress-bar" style="width: 0%;"></div>
           <span class="xp-text">XP: 0 / 100</span>
         </div>
         <div class="xp-details">
@@ -240,7 +318,7 @@
   <!-- Section Loisirs Communs -->
   <section id="loisirs" class="card-panel">
     <h2>Six Loisirs Communs</h2>
-    <div class "loisirs-grid">
+    <div class="loisirs-grid">
       <div class="loisir-card">
         <h3>Sociableur</h3>
         <p>Rejoindre guildes, événements communautaires, activités sociales</p>
@@ -257,8 +335,7 @@
         <div class="progression">
           <div class="barre-progression">
             <div class="remplissage" style="width: 0%;"></div>
-          </div>
-          <span class="pourcentage">0%</span>
+          </span><span class="pourcentage">0%</span>
         </div>
       </div>
       <div class="loisir-card">
@@ -267,8 +344,7 @@
         <div class="progression">
           <div class="barre-progression">
             <div class="remplissage" style="width: 0%;"></div>
-          </div>
-          <span class="pourcentage">0%</span>
+          </span><span class="pourcentage">0%</span>
         </div>
       </div>
       <div class="loisir-card">
@@ -277,8 +353,7 @@
         <div class="progression">
           <div class="barre-progression">
             <div class="remplissage" style="width: 0%;"></div>
-          </div>
-          <span class="pourcentage">0%</span>
+          </span><span class="pourcentage">0%</span>
         </div>
       </div>
       <div class="loisir-card">
@@ -287,8 +362,7 @@
         <div class="progression">
           <div class="barre-progression">
             <div class="remplissage" style="width: 0%;"></div>
-          </div>
-          <span class="pourcentage">0%</span>
+          </span><span class="pourcentage">0%</span>
         </div>
       </div>
       <div class="loisir-card">
@@ -297,20 +371,87 @@
         <div class="progression">
           <div class="barre-progression">
             <div class="remplissage" style="width: 0%;"></div>
-          </div>
-          <span class="pourcentage">0%</span>
+          </span><span class="pourcentage">0%</span>
         </div>
       </div>
     </div>
   </section>
-</main>
 
+  <!-- Footer -->
+  <!-- Section Loisirs Communs -->
+<section id="loisirs" class="card-panel">
+  <h2>Six Loisirs Communs</h2>
+  <div class="loisirs-grid">
+    <!-- Sociableur -->
+    <div class="loisir-card">
+      <h3>Sociableur</h3>
+      <p>Rencontres entre joueurs, guildes, tavernes, discussions, emotes, événements communautaires, entraide, commerce et activités collectives.</div>
+      <div class="progression">
+        <div class="barre-progression">
+          <div class="remplissage" style="width: 0%;"></div>
+        </div>
+        <span class="pourcentage">0%</span>
+      </div>
+    </div>
+    <!-- Pêcheur -->
+    <div class="loisir-card">
+      <h3>Pêcheur</h3>
+      <p>Lieux de pêche, types d'eau, appâts, poissons rares, collections, succès, circuits de pêche et rentabilité des poissons.</div>
+      <div class="progression">
+        <div class="barre-progression">
+          <div class="remplissage" style="width: 0%;"></div>
+        </div>
+        <span class="pourcentage">0%</span>
+      </div>
+    </div>
+    <!-- Cuisinier -->
+    <div class="loisir-card">
+      <h3>Cuisinier</h3>
+      <p>Recettes, ingrédients, nourriture, boissons, bonus statistiques, recettes rares et rentabilité.</div>
+      <div class="progression">
+        <div class="barre-progression">
+          <div class="remplissage" style="width: 0%;"></div>
+        </span><span class="pourcentage">0%</span>
+      </div>
+    </div>
+    <!-- Récolteur -->
+    <div class="loisir-card">
+      <h3>Récolteur</h3>
+      <p>Plantes, minerais, bois, fibres, runes, matériaux rares, circuits de récolte et optimisation du farm.</div>
+      <div class="progression">
+        <div class="barre-progression">
+          <div class="remplissage" style="width: 0%;"></div>
+        </span><span class="pourcentage">0%</span>
+      </div>
+    </div>
+    <!-- Alchimiste -->
+    <div class="loisir-card">
+      <h3>Alchimiste</h3>
+      <p>Fabrication de potions et poisons, propriétés des ingrédients, combinaisons, découverte des effets et rentabilité.</div>
+      <div class="progression">
+        <div class="barre-progression">
+          <div class="remplissage" style="width: 0%;"></div>
+        </span><span class="pourcentage">0%</span>
+      </div>
+    </div>
+    <!-- Enchanteur -->
+    <div class="loisir-card">
+      <h3>Enchanteur</h3>
+      <p>Collecte de runes, fabrication de glyphes, combinaisons, amélioration des armes, armures et bijoux.</div>
+      <div class="progression">
+        <div class="barre-progression">
+          <div class="remplissage" style="width: 0%;"></div>
+        </span><span class="pourcentage">0%</span>
+      </div>
+    </div>
+  </div>
+</section>
 <footer class="hud-footer">
-  <p>Hobbies & Loisirs - Guide ESO Interactif</p>
-  <p>Données sauvegardées dans localStorage | Export/JSON compatible</p>
-</footer>
+    <p>Hobbies & Loisirs - Guide ESO Interactif</p>
+    <p>Données sauvegardées dans localStorage | Export/JSON compatible</p>
+  </footer>
 
-<script src="script.js"></script>
-<script src="data.js"></script>
+  <script src="script.js"></script>
+  <script src="data.js"></script>
 </body>
 </html>
