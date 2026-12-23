@@ -1,5 +1,5 @@
-/* ========== STYLE MINIMAL FONCTIONNEL ========== */
-/* Interface sombre simple - pas de gradients complexes, pas d'animations, pas d'overlays */
+/* ========== STYLE RESPONSIF ESO ========== */
+/* Interface sombre - couleurs nuit médiéval : bleu midnight, or, argent, rouge */
 
 :root {
   --bg-dark: #1a1a2e;
@@ -7,24 +7,30 @@
   --fg-primary: #e8e8e8;
   --fg-muted: #a8d5ff;
   --accent: #e94560;
+  --accent-gold: #d4af37;
+  --accent-silver: #c0c0c0;
   --border: #0f3460;
+  --red-medieval: #8b0000;
+  --royal-blue: #0a0a2e;
 }
 
-/* Reset de base */
+/* Reset */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+/* Body */
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background: var(--bg-dark);
   color: var(--fg-primary);
-  min-height: 100%;
+  min-height: 100vh;
   margin: 0;
+  line-height: 1.6;
 }
 
-/* Conteneur principal */
-.max-width { max-width: 1200px; margin: 0 auto; padding: 1rem; }
+/* Conteneur */
+.max-width { max-width: 1200px; margin: 0 auto; padding: 1rem; width: 100%; }
 
-/* ========== EN-TÊTE RPG FIXE ========== */
+/* En-tête fixe */
 .rpg-header {
   position: fixed;
   top: 0;
@@ -36,34 +42,50 @@ body {
   border-radius: 0 0 8px 8px;
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
 
 .rpg-header h1 { margin: 0; color: var(--accent); font-size: 1.5rem; }
 
 .rpg-header p { margin: 0; color: var(--fg-muted); font-size: 0.8rem; }
 
-/* ========== NAVIGATION ========== */
+.rpg-header select {
+  padding: 0.5rem;
+  background: var(--fg-muted);
+  color: var(--bg-dark);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+/* Navigation */
 nav {
   background: var(--fg-muted);
   color: var(--fg-primary);
   padding: 0.5rem 1rem;
   border-radius: 6px;
-  margin: 1rem 0 1rem 0;
+  margin: 1rem 0;
   font-size: 0.8rem;
 }
 
 nav a {
   color: var(--fg-primary);
-  margin-right: 1rem;
+  margin-right: 0.5rem;
   text-decoration: none;
   font-weight: bold;
   padding: 0.3rem 0.5rem;
   border-radius: 4px;
+  transition: background 0.3s;
 }
 
 nav a:hover { background: var(--bg-dark); }
 
-/* ========== SECTIONS ========== */
+/* Sections */
 section {
   background: var(--bg-card);
   padding: 1.5rem;
@@ -76,7 +98,18 @@ section h2 { color: var(--accent); margin: 0 0 1rem 0; font-size: 1.2rem; }
 
 section p { color: var(--fg-primary); font-size: 1rem; line-height: 1.6; }
 
-/* ========== BARRE KIFF XP ========== */
+/* Grid responsive */
+.grid-1col { grid-template-columns: 1fr; }
+.grid-2col { grid-template-columns: repeat(2, 1fr); }
+.grid-3col { grid-template-columns: repeat(3, 1fr); }
+.grid-4col { grid-template-columns: repeat(4, 1fr); }
+
+/* Grid responsive */
+@media (max-width: 900px) { .grid-2col { grid-template-columns: 1fr; } }
+@media (max-width: 768px) { .grid-3col { grid-template-columns: 1fr; } }
+@media (max-width: 500px) { .grid-4col { grid-template-columns: 1fr; } }
+
+/* Barre Kiff XP */
 .rpg-permanent-header {
   background: var(--bg-card);
   padding: 0.8rem;
@@ -89,10 +122,7 @@ section p { color: var(--fg-primary); font-size: 1rem; line-height: 1.6; }
   border: 1px solid var(--border);
 }
 
-.rpg-permanent-header > div {
-  flex: 1;
-  min-width: 80px;
-}
+.rpg-permanent-header > div { flex: 1; min-width: 80px; }
 
 .rpg-permanent-header .rpg-xp-bar {
   height: 8px;
@@ -107,82 +137,7 @@ section p { color: var(--fg-primary); font-size: 1rem; line-height: 1.6; }
   font-weight: bold;
 }
 
-/* ========== INVENTAIRE ========== */
-.loisir-card {
-  background: var(--fg-muted);
-  color: var(--bg-dark);
-  padding: 0.8rem;
-  border-radius: 6px;
-  margin: 0.25rem 0;
-  font-size: 0.8rem;
-}
-
-/* ========== FOOTER ========== */
-footer {
-  margin-top: 2rem;
-  padding: 0.5rem;
-  text-align: center;
-  color: var(--fg-muted);
-  font-size: 0.7rem;
-  background: var(--bg-card);
-  border-radius: 0 0 8px 8px;
-  margin: 1rem -1rem -1rem -1rem;
-  border-top: 1px solid var(--border);
-}
-
-/* ========== RESPONSIVE ========== */
-@media (max-width: 600px) {
-  section { margin: 0.5rem 0; padding: 0.5rem; }
-  nav a { display: block; margin: 0.5rem 0; }
-  .rpg-permanent-header { font-size: 0.7rem; }
-}
-
-/* ========== CLASS DATA.JS COMPATIBILITÉ ========== */
-/* Ces styles assurent la compatibilité avec les sélecteurs data.js */
-
-.hud-header { position: fixed; top: 0; left: 0; right: 0; z-index: 2000; background: var(--bg-card); padding: 0.8rem 1rem; border-bottom: 1px solid var(--border); }
-
-.logo { color: var(--accent); font-size: 1.5rem; margin-right: 1rem; }
-
-.rpg-character-name { color: var(--fg-primary); font-weight: bold; font-size: 1rem; }
-
-.rpg-level-info { color: var(--fg-muted); font-size: 0.8rem; display: flex; gap: 1rem; }
-
-.rpg-eso-level { color: var(--accent); }
-
-.rpg-theme-select {
-  padding: 0.5rem;
-  background: var(--bg-card);
-  color: var(--fg-primary);
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.rpg-permanent-header { 
-  background: var(--bg-card); 
-  padding: 0.8rem; 
-  border-radius: 6px; 
-  margin: -1rem -1rem 1rem -1rem;
-  display: flex;
-  gap: 1rem;
-  align-items: center;
-  flex-wrap: wrap;
-  border: 1px solid var(--border);
-}
-
-.kiff-stat { color: var(--fg-primary); font-size: 0.7rem; margin: 0 0.5rem; }
-
-.kiff-voies-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; margin-top: 1rem; }
-
-.loisir-card { 
-  background: var(--bg-card); 
-  padding: 0.8rem; 
-  border-radius: 6px; 
-  color: var(--fg-primary); 
-  margin: 0.25rem 0; 
-}
-
+/* Boutons */
 .btn-import, .btn-export {
   padding: 0.5rem 1rem;
   background: var(--accent);
@@ -196,15 +151,194 @@ footer {
 
 .btn-import:hover, .btn-export:hover { background: var(--fg-muted); }
 
-.encyclopedia-filter { 
-  padding: 0.5rem 1rem; 
-  background: var(--bg-card); 
-  color: var(--fg-primary); 
-  border: none; 
-  border-radius: 4px; 
-  cursor: pointer; 
-  margin-right: 0.5rem; 
+/* Cartes loisir */
+.loisir-card {
+  background: var(--fg-muted);
+  color: var(--bg-dark);
+  padding: 0.8rem;
+  border-radius: 6px;
+  margin: 0.25rem 0;
+  font-size: 0.8rem;
+  min-height: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
-/* Navigation intelligente */
-.breadcrumb { color: var(--fg-muted); font-size: 0.8rem; margin: 1rem 0; }
+.loisir-card strong { color: var(--accent); }
+
+/* Personnage card */
+.personnage-card {
+  margin-top: 1rem;
+  background: var(--bg-card);
+  padding: 1rem;
+  border-radius: 6px;
+  color: var(--fg-primary);
+  display: none;
+}
+
+.personnage-card .stat { margin: 0.2rem 0; }
+
+/* Footer */
+footer {
+  margin-top: 2rem;
+  padding: 0.5rem;
+  text-align: center;
+  color: var(--fg-muted);
+  font-size: 0.7rem;
+  background: var(--bg-card);
+  border-radius: 0 0 8px 8px;
+  margin: 1rem -1rem -1rem -1rem;
+  border-top: 1px var(--border);
+}
+
+/* === ENCYCOPÉDIE RESPONSIVE CARDS ===== */
+
+.encyclopedia-search {
+  width: 100%;
+  padding: 0.5rem;
+  background: var(--fg-muted);
+  color: var(--bg-dark);
+  border: none;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.encyclopedia-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.5rem;
+  min-height: 200px;
+}
+
+.encyclopedia-card {
+  background: var(--bg-card);
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 0.1rem 0;
+  border: 1px solid var(--border);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.encyclopedia-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.encyclopedia-card h3 {
+  color: var(--accent);
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+.encyclopedia-card p {
+  color: var(--fg-muted);
+  font-size: 0.75rem;
+  margin: 0.2rem 0;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.encyclopedia-card .btn-visite {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  background: var(--accent);
+  color: var(--bg-dark);
+  border: none;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  align-self: flex-end;
+}
+
+/* === ACCORDÉONS POUR SOUS-CATÉGORIES === */
+
+.accordion {
+  background: var(--bg-card);
+  color: var(--fg-primary);
+  cursor: pointer;
+  padding: 0.8rem 1rem;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  transition: background 0.3s;
+}
+
+.accordion:hover { background: var(--fg-muted); }
+
+.accordion .accordion-content {
+  padding: 0.5rem 1rem;
+  background: var(--fg-muted);
+  color: var(--bg-dark);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+.accordion.active .accordion-content { max-height: 200px; }
+
+.accordion .accordion-content p {
+  margin: 0.2rem 0;
+  font-size: 0.8rem;
+}
+
+/* === BOUTONS TATTACTILES 44px MINIMUM === */
+
+.btn-tactile {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+/* === RESPONSIVE TABLETTE/MOBILE === */
+
+@media (max-width: 900px) {
+  .rpg-header { padding: 0.6rem; }
+  .rpg-header h1 { font-size: 1.3rem; }
+  nav { margin: 0.5rem 0; }
+  section { padding: 1rem; }
+  .loisir-card { padding: 0.6rem; font-size: 0.7rem; }
+  .encyclopedia-card { padding: 0.7rem; }
+  .encyclopedia-card h3 { font-size: 0.8rem; }
+  .encyclopedia-card p { font-size: 0.65rem; }
+}
+
+@media (max-width: 768px) {
+  body { font-size: 14px; }
+  .rpg-header { padding: 0.5rem; }
+  .rpg-header h1 { font-size: 1.2rem; }
+  nav a { margin: 0 0.2rem; padding: 0.2rem 0.3rem; font-size: 0.7rem; }
+  section { margin-bottom: 0.5rem; }
+  .btn-import, .btn-export { padding: 0.4rem 0.8rem; font-size: 0.7rem; }
+  .loisir-card { padding: 0.5rem; font-size: 0.7rem; }
+  .personnage-card { padding: 0.5rem; }
+  footer { font-size: 0.6rem; }
+}
+
+@media (max-width: 500px) {
+  .rpg-header { flex-direction: column; gap: 0.5rem; }
+  .rpg-header h1 { width: 100%; text-align: center; }
+  .rpg-character-name { margin-top: 0.5rem; }
+  nav { order: 2; width: 100%; }
+  nav a { width: 100%; text-align: center; margin: 0.2rem 0; }
+  section { margin-bottom: 0.3rem; }
+  .grid-1col, .grid-2col, .grid-3col, .grid-4col { grid-template-columns: 1fr!important; }
+  .encyclopedia-search { font-size: 0.8rem; }
+  .encyclopedia-card { margin: 0.05rem 0; padding: 0.5rem; }
+  .encyclopedia-card h3 { font-size: 0.7rem; }
+  .encyclopedia-card p { font-size: 0.55rem; -webkit-line-clamp: 2; }
+  .footer { display: none; }
+}

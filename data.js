@@ -63,45 +63,45 @@ function loadEncyclopedia() {
 }
 
 function displayEncyclopedia(encyclopedia) {
-  const content = document.getElementById('encyclopedia-content');
-  const filter = document.getElementById('encyclopedia-filter');
+  const grid = document.getElementById('encyclopedia-grid');
+  const search = document.getElementById('encyclopedia-search');
   
-  if (!content || !filter) return;
+  if (!grid) return;
   
-  let currentCategory = 'tout';
+  // Afficher tous les catégories dans la grille
+  let categories = Object.keys(encyclopedia);
   
-  filter.addEventListener('change', function () {
-    currentCategory = this.value;
-    renderEncyclopediaCategory(encyclopedia, currentCategory);
+  grid.innerHTML = '';
+  
+  categories.forEach(catKey => {
+    const section = encyclopedia[catKey];
+    const card = document.createElement('div');
+    card.className = 'encyclopedia-card';
+    
+    // Extraire un extrait pour l'aperçu
+    const contentExcerpt = section.content.substring(0, 300);
+    
+    card.innerHTML = `
+      <h3>${section.title}</h3>
+      <p>${contentExcerpt}...</p>
+      <div style="margin-top: 0.5rem; text-align: right;">
+        <a href="#" class="btn-visite" onclick="event.preventDefault(); window.alert('Article: ${section.title}')" style="color: var(--accent); text-decoration: none; font-size: 0.7rem;">Voir détails</a>
+      </div>
+    `;
+    grid.appendChild(card);
   });
   
-  // Render initial
-  renderEncyclopediaCategory(encyclopedia, currentCategory);
-}
-
-function renderEncyclopediaCategory(encyclopedia, category) {
-  const content = document.getElementById('encyclopedia-content');
-  if (!content) return;
-  
-  content.innerHTML = '';
-  
-  if (category === 'tout') {
-    const categories = Object.keys(encyclopedia);
-    categories.forEach(catKey => {
-      const section = encyclopedia[catKey];
-      const div = document.createElement('div');
-      div.className = 'encyclopedia-section';
-      div.innerHTML = `<h3>${section.title}</h3>`;
-      div.innerHTML += `<p>${section.content.substring(0, 500)}...</p><a href="#" class="read-more">Lire la suite</a>`;
-      content.appendChild(div);
+  // Activer la recherche si un champ existe
+  if (search) {
+    search.addEventListener('input', function() {
+      const filter = this.value.toLowerCase();
+      const cards = grid.querySelectorAll('.encyclopedia-card');
+      cards.forEach(card => {
+        const titre = card.querySelector('h3')?.innerText.toLowerCase() || '';
+        const contenu = card.querySelector('p')?.innerText.toLowerCase() || '';
+        card.style.display = (titre.includes(filter) || contenu.includes(filter)) ? 'block' : 'none';
+      });
     });
-  } else if (encyclopedia[category]) {
-    const section = encyclopedia[category];
-    const div = document.createElement('div');
-    div.className = 'encyclopedia-section';
-    div.innerHTML = `<h3>${section.title}</h3>`;
-    div.innerHTML += `<p>${section.content}</p>`;
-    content.appendChild(div);
   }
 }
 
